@@ -76,7 +76,8 @@ nav:
       - Fortgeschrittene Themen: nuggets/7-fortgeschrittene-themen.md
   - Tutorials:
       - tutorials/index.md
-      - "Schnellstart: Claude Code": tutorials/claude-code-schnellstart.md
+      - "Schnellstart: Claude Code (Terminal)": tutorials/claude-code-schnellstart.md
+      - "Schnellstart: Claude Code (Desktop-App)": tutorials/claude-desktop-schnellstart.md
       - Vorlage für neue Tutorials: tutorials/_vorlage.md
   - Rechtliches:
       - Impressum: impressum.md

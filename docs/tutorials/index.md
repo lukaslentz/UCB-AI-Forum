@@ -6,6 +6,7 @@ und endet mit einem **lauffähigen Ergebnis**.
 | Tutorial | Für wen? | Dauer | Ergebnis |
 |---|---|---|---|
 | [Schnellstart: Claude Code & agentisches Arbeiten](claude-code-schnellstart.md) | Einsteiger:innen ohne Programmiererfahrung | 30 min | Claude Code läuft und hat eine erste Lehraufgabe erledigt |
+| [Schnellstart mit der Desktop-App: Claude Code ohne Terminal](claude-desktop-schnellstart.md) | Einsteiger:innen ohne Terminal-Erfahrung | 30 min | Desktop-App läuft, Agent hat eine erste Lehraufgabe erledigt |
 
 ## Geplant (Wünsche willkommen!)
 

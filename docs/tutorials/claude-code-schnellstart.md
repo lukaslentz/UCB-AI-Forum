@@ -17,6 +17,9 @@ legt neue an, führt Programme aus und prüft sein eigenes Ergebnis – Schritt 
 erledigt ist. Claude Code ist ein solcher Agent von Anthropic. Sie beschreiben das Ziel in normaler Sprache,
 der Agent erledigt die Arbeit in einem Ordner auf Ihrem Rechner und **fragt vor jeder Änderung um Erlaubnis**.
 
+!!! tip "Lieber ohne Terminal?"
+    Dieselbe Übung mit Fenstern und Schaltflächen: [Schnellstart mit der Desktop-App](claude-desktop-schnellstart.md).
+
 !!! danger "Bevor Sie anfangen: Datenschutz"
     Arbeiten Sie in einem eigenen **Übungsordner** mit **eigenen** Materialien.
     Keine Studierendendaten, keine Noten, keine personenbezogenen Daten.
