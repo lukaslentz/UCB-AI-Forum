@@ -2,3 +2,4 @@ site/
 __pycache__/
 nuggets/tools/node_modules/
 nuggets/tools/voices/
+.venv/

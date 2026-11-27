@@ -2,15 +2,16 @@
 """Baut aus den Marp-Quellen der Nuggets: HTML-Folien, PDF, vertonte Videos und die Übersichtsseiten.
 
 Aufruf (aus nuggets/):
-    python3 tools/build.py                 # alles bauen, bereits aktuelle Nuggets überspringen
-    python3 tools/build.py --only 1-einstieg/01
-    python3 tools/build.py --no-video      # nur Folien + Seiten
-    python3 tools/build.py --force
+    python tools/build.py                 # alles bauen, bereits aktuelle Nuggets überspringen
+    python tools/build.py --only 1-einstieg/01
+    python tools/build.py --no-video      # nur Folien + Seiten
+    python tools/build.py --pages-only    # nur Übersichtsseiten aus vorhandenen JSON-Dateien
+    python tools/build.py --force
 
 Voraussetzungen: Node (npx @marp-team/marp-cli), ffmpeg, piper-tts mit deutscher Stimme
 (Pfad über PIPER_VOICE, Standard: tools/voices/de-kerstin-low.onnx), Chromium (CHROME_PATH).
 """
-import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, wave
+import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, urllib.error, urllib.request, wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]          # nuggets/
@@ -58,8 +59,30 @@ DIREKTIVEN = (r"(?:theme|style|headingDivider|size|math|title|description|author
               r"paginate|header|footer|class|backgroundColor|backgroundImage|backgroundPosition|"
               r"backgroundRepeat|backgroundSize|color|transition)")
 
+VOICE_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/kerstin/low/de_DE-kerstin-low.onnx"
+
+def stimme_sicherstellen():
+    """Lädt die deutsche Piper-Stimme (kerstin, low), falls sie fehlt – auch unter Windows."""
+    if VOICE.exists():
+        return
+    if "PIPER_VOICE" in os.environ:
+        sys.exit(f"Stimme {VOICE} (PIPER_VOICE) nicht gefunden")
+    VOICE.parent.mkdir(parents=True, exist_ok=True)
+    print("Lade deutsche Stimme (~60 MB) …")
+    with tempfile.TemporaryDirectory() as td:
+        try:
+            for url, ziel in ((VOICE_URL + ".json", VOICE.name + ".json"), (VOICE_URL, VOICE.name)):
+                urllib.request.urlretrieve(url, Path(td) / ziel)
+        except urllib.error.URLError as e:
+            sys.exit(f"Download der Stimme fehlgeschlagen ({e}). macOS mit python.org-Python: "
+                     f"'Install Certificates.command' ausführen; sonst bash tools/get_voice.sh.")
+        # erst nach vollständigem Download verschieben (keine halben Dateien), .onnx zuletzt
+        for f in sorted(Path(td).iterdir(), key=lambda f: f.suffix == ".onnx"):
+            shutil.move(str(f), str(VOICE.parent / f.name))
+
 def sh(cmd, **kw):
-    r = subprocess.run(cmd, capture_output=True, text=True, stdin=subprocess.DEVNULL, **kw)
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       stdin=subprocess.DEVNULL, **kw)
     if r.returncode:
         sys.exit(f"Fehler bei {' '.join(map(str, cmd))}:\n{r.stdout}\n{r.stderr}")
     return r.stdout
@@ -163,9 +186,9 @@ def build_deck(md: Path, args):
     out.mkdir(parents=True, exist_ok=True)
     clips = "".join((KLICK / f"{klick_name(k)}.json").read_text(encoding="utf-8")
                     for k in klicks if k and (KLICK / f"{klick_name(k)}.json").exists())
-    digest = hashlib.sha1((text + THEME.read_text() + json.dumps(AUSSPRACHE) + clips).encode()).hexdigest()[:12]
+    digest = hashlib.sha1((text + THEME.read_text(encoding="utf-8").replace("\r\n", "\n") + json.dumps(AUSSPRACHE) + clips).encode()).hexdigest()[:12]
     info_p = out / f"{slug}.json"
-    info = json.loads(info_p.read_text()) if info_p.exists() else {}
+    info = json.loads(info_p.read_text(encoding="utf-8")) if info_p.exists() else {}
     marp = [NPX, "--prefix", str(TOOLS), "marp", "--no-stdin", "--html", "--allow-local-files", "--theme", str(THEME)]
     # Marp-Quelle mit eingesetzten Vorschaubildern neben die Ausgabe legen (relative Bildpfade passen dann online)
     quelle = out / f".{slug}.src.md"
@@ -187,40 +210,41 @@ def build_deck(md: Path, args):
         quelle.unlink(missing_ok=True)
     info.update(hash=digest, titel=meta.get("title", slug), beschreibung=meta.get("description", ""),
                 folien=len(notes), dauer=dauer, skript=notes, klick=[k for k in klicks if k])
-    info_p.write_text(json.dumps(info, ensure_ascii=False, indent=1))
+    info_p.write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"✓ {bereich}/{slug}" + (f" ({dauer:.0f} s)" if dauer else ""))
 
 def build_video(md, quelle, notes, klicks, out, slug, marp):
-        with tempfile.TemporaryDirectory() as td:
-            td = Path(td)
-            sh(marp + ["--images", "png", str(quelle), "-o", str(td / "s.png")])
-            pngs = sorted(td.glob("s.*.png"))
-            if len(pngs) != len(notes):
-                sys.exit(f"{md}: {len(pngs)} Folien, aber {len(notes)} Notizblöcke")
-            segs, vtt, t0 = [], ["WEBVTT", ""], 0.0
-            for i, (png, note, klick) in enumerate(zip(pngs, notes, klicks)):
-                if not note:
-                    sys.exit(f"{md}: Folie {i+1} hat keinen Sprechertext")
-                if klick:
-                    s, v, t0 = seg_klick(klick, note, td, i, t0)
-                    segs += s
-                    vtt += v
-                    continue
-                wav = td / f"a{i:02}.wav"
-                d = tts(note, wav) + 1.2
-                vtt += untertitel(note, t0 + 0.5, t0 + d - 0.6)
-                t0 += d
-                seg = td / f"v{i:02}.mp4"
-                seg_folie(png, wav, d, seg)
-                segs.append(seg)
-            lst = td / "list.txt"
-            lst.write_text("".join(f"file '{s}'\n" for s in segs))
-            sh(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
-                "-c", "copy", "-movflags", "+faststart", str(out / f"{slug}.mp4")])
-            dauer = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
-                              "csv=p=0", str(out / f"{slug}.mp4")]))
-            (out / f"{slug}.vtt").write_text("\n".join(vtt), encoding="utf-8")
-            return dauer
+    stimme_sicherstellen()
+    with tempfile.TemporaryDirectory() as td:
+        td = Path(td)
+        sh(marp + ["--images", "png", str(quelle), "-o", str(td / "s.png")])
+        pngs = sorted(td.glob("s.*.png"))
+        if len(pngs) != len(notes):
+            sys.exit(f"{md}: {len(pngs)} Folien, aber {len(notes)} Notizblöcke")
+        segs, vtt, t0 = [], ["WEBVTT", ""], 0.0
+        for i, (png, note, klick) in enumerate(zip(pngs, notes, klicks)):
+            if not note:
+                sys.exit(f"{md}: Folie {i+1} hat keinen Sprechertext")
+            if klick:
+                s, v, t0 = seg_klick(klick, note, td, i, t0)
+                segs += s
+                vtt += v
+                continue
+            wav = td / f"a{i:02}.wav"
+            d = tts(note, wav) + 1.2
+            vtt += untertitel(note, t0 + 0.5, t0 + d - 0.6)
+            t0 += d
+            seg = td / f"v{i:02}.mp4"
+            seg_folie(png, wav, d, seg)
+            segs.append(seg)
+        lst = td / "list.txt"
+        lst.write_text("".join(f"file '{s.as_posix()}'\n" for s in segs), encoding="utf-8")
+        sh(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+            "-c", "copy", "-movflags", "+faststart", str(out / f"{slug}.mp4")])
+        dauer = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                          "csv=p=0", str(out / f"{slug}.mp4")]))
+        (out / f"{slug}.vtt").write_text("\n".join(vtt), encoding="utf-8")
+        return dauer
 
 def vtt_zeit(s):
     return f"{int(s // 3600):02}:{int(s % 3600 // 60):02}:{s % 60:06.3f}"
@@ -257,7 +281,7 @@ def build_pages():
             ip = MEDIA / key / f"{md.stem}.json"
             if not ip.exists():
                 continue
-            i = json.loads(ip.read_text())
+            i = json.loads(ip.read_text(encoding="utf-8"))
             page += [f"## {i['titel']}", "", f"*{i['beschreibung']}* · {i['folien']} Folien · {fmt(i.get('dauer'))}", ""]
             if i.get("video"):
                 track = (f'<track kind="captions" srclang="de" label="Deutsch" src="../media/{key}/{i["vtt"]}" default>'
@@ -272,20 +296,28 @@ def build_pages():
         (DOCS / f"{key}.md").write_text("\n".join(page), encoding="utf-8")
     idx += ["", "## Selbst ein Nugget erstellen", "",
             "Nuggets sind Markdown-Dateien (Marp-Format) unter `nuggets/src/`. Der Sprechertext steht als",
-            "Kommentar `<!-- … -->` unter jeder Folie. `python3 tools/build.py` erzeugt daraus Folien, PDF und Video.",
+            "Kommentar `<!-- … -->` unter jeder Folie. `python tools/build.py` erzeugt daraus Folien, PDF und Video.",
             "Details: `nuggets/README.md`."]
     (DOCS / "index.md").write_text("\n".join(idx), encoding="utf-8")
 
 def main():
+    # Windows: Ausgabe und Kindprozesse in UTF-8 (sonst cp1252-Fehler bei „✓“ oder Sonderzeichen)
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    os.environ.setdefault("PYTHONIOENCODING", "utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--only"); ap.add_argument("--force", action="store_true"); ap.add_argument("--no-video", action="store_true")
     ap.add_argument("--pages-only", action="store_true")
     args = ap.parse_args()
     if not args.pages_only:
+        treffer = 0
         for md in sorted(SRC.glob("*/*.md")):
             if args.only and not md.relative_to(SRC).as_posix().startswith(args.only.replace("\\", "/")):
                 continue
+            treffer += 1
             build_deck(md, args)
+        if args.only and not treffer:
+            sys.exit(f"--only {args.only}: kein Nugget gefunden")
     build_pages()
 
 if __name__ == "__main__":

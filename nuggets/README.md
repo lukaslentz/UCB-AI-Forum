@@ -49,15 +49,18 @@ description: "<ein Satz, max. 110 Zeichen>"
 
 ## Bauen
 
+Funktioniert unter Windows, macOS und Linux. Voraussetzungen: Python 3, Node.js, `ffmpeg` (inkl. `ffprobe`) und ein
+Chrome/Chromium/Edge. Empfohlen ist eine virtuelle Python-Umgebung im Repo-Hauptordner (siehe `CLAUDE.md`).
+
 ```bash
+python -m pip install piper-tts             # einmalig: Sprachsynthese (Windows ggf. py, macOS/Linux ggf. python3)
 cd nuggets
 npm ci --prefix tools                       # einmalig: Marp CLI
-pip install piper-tts                       # einmalig: Sprachsynthese
-bash tools/get_voice.sh                     # einmalig: deutsche Stimme (~60 MB)
-python3 tools/build.py                      # alles bauen (unveränderte Nuggets werden übersprungen)
-python3 tools/build.py --only 3-ki-verstehen/02 --force
-python3 tools/build.py --no-video           # nur Folien/PDF/Seiten
+python tools/build.py                       # alles bauen (unveränderte Nuggets werden übersprungen)
+python tools/build.py --only 3-ki-verstehen/02 --force
+python tools/build.py --no-video            # nur Folien/PDF/Seiten
 ```
+Die deutsche Stimme lädt `build.py` beim ersten Videobau selbst (~60 MB; alternativ `bash tools/get_voice.sh`).
 
 Vorschau einzelner Folien als Bilder: `npx --prefix tools marp --no-stdin --html --theme theme/nugget.css --images png src/…/datei.md -o /tmp/x.png`
 

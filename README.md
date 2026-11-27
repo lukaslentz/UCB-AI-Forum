@@ -12,8 +12,7 @@ mkdocs serve          # http://127.0.0.1:8000
 ## Veröffentlichen
 
 - **GitHub Pages:** Workflow `.github/workflows/pages.yml` baut bei jedem Push auf `main` und veröffentlicht
-  die Seite auf dem Branch `gh-pages` (inkl. `.nojekyll`). Voraussetzung: GitHub Pages ist einmalig unter
-  *Settings → Pages* auf Branch `gh-pages` / `(root)` eingestellt (siehe Checkliste).
+  die Seite auf dem Branch `gh-pages` (inkl. `.nojekyll`); GitHub Pages ist auf diesen Branch eingestellt.
   Adresse: <https://lukaslentz.github.io/UCB-AI-Forum/>.
 - **Checkliste vor dem Livegang:**
     - [x] Repository-Adresse eingetragen (`lukaslentz/UCB-AI-Forum`), `site_url` gesetzt.
@@ -24,7 +23,7 @@ mkdocs serve          # http://127.0.0.1:8000
     - [ ] [Impressum](docs/impressum.md), [Datenschutz](docs/datenschutz.md) und
       [Barrierefreiheit](docs/barrierefreiheit.md) ausfüllen und mit
       Justiziariat bzw. Datenschutzbeauftragten abstimmen.
-    - [ ] **Einmalig nötig:** *Settings → Pages*: Source „Deploy from a branch“, Branch `gh-pages`, Ordner `/ (root)` wählen und speichern; danach den Workflow unter *Actions* per „Run workflow“ erneut starten. (Ein Push mit `GITHUB_TOKEN` aktiviert Pages nicht zuverlässig von selbst.)
+    - [x] GitHub Pages ist aktiv (Branch `gh-pages` / `(root)`). Falls die Seite nach einer Neueinrichtung fehlt: *Settings → Pages* auf diesen Branch stellen und den Workflow unter *Actions* per „Run workflow“ erneut starten.
     - [ ] *Settings → General → Features*: *Discussions* aktivieren.
 - **Hochschulserver:** `mkdocs build` und den Ordner `site/` auf den Webserver kopieren.
 
