@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.035
+Willkommen zu diesem Nugget.
+
+00:00:02.035 --> 00:00:05.871
+Chatbots wirken oft, als würden sie wirklich verstehen und nachdenken.
+
+00:00:05.871 --> 00:00:08.118
+Was passiert aber tatsächlich im Inneren?
+
+00:00:08.118 --> 00:00:17.381
+In den nächsten Minuten sehen Sie, wie ein Sprachmodell trainiert wird, wie es eine Antwort Stück für Stück erzeugt und warum es sich im Gespräch so hilfsbereit verhält.
+
+00:00:17.381 --> 00:00:20.560
+Sie brauchen dafür keinerlei Vorwissen aus der Informatik.
+
+00:00:21.660 --> 00:00:24.606
+Ein Sprachmodell entsteht in zwei Trainingsphasen.
+
+00:00:24.606 --> 00:00:30.203
+Im Vortraining verarbeitet es enorme Mengen an Text aus Büchern, Webseiten und anderen Quellen.
+
+00:00:30.203 --> 00:00:32.029
+Die Aufgabe ist immer dieselbe:
+
+00:00:32.029 --> 00:00:34.032
+das nächste Wortstück vorhersagen.
+
+00:00:34.032 --> 00:00:39.394
+Im Nachtraining wird das Modell dann gezielt zu einem hilfreichen Gesprächspartner geformt.
+
+00:00:39.394 --> 00:00:40.749
+Danach wird es genutzt.
+
+00:00:40.749 --> 00:00:41.220
+Wichtig:
+
+00:00:41.220 --> 00:00:44.755
+Während Sie chatten, verändert sich das Modell selbst nicht.
+
+00:00:44.755 --> 00:00:47.524
+Es lernt nicht einfach aus Ihrem Gespräch dazu.
+
+00:00:48.624 --> 00:00:49.421
+Ein Beispiel.
+
+00:00:49.421 --> 00:00:50.402
+Der Satz lautet:
+
+00:00:50.402 --> 00:00:53.468
+Die Vorlesung beginnt heute um acht Uhr im großen.
+
+00:00:53.468 --> 00:00:58.250
+Das Modell berechnet nun für jedes mögliche Wortstück eine Wahrscheinlichkeit.
+
+00:00:58.250 --> 00:01:01.377
+Hörsaal ist sehr wahrscheinlich, Garten eher nicht.
+
+00:01:01.377 --> 00:01:06.098
+Eines davon wird ausgewählt, oft mit etwas Zufall, und an den Text angehängt.
+
+00:01:06.098 --> 00:01:07.814
+Dann beginnt alles von vorn.
+
+00:01:07.814 --> 00:01:10.696
+So entsteht eine ganze Antwort Stück für Stück.
+
+00:01:10.696 --> 00:01:16.214
+Der Zufall erklärt übrigens, warum dieselbe Frage unterschiedliche Antworten liefern kann.
+
+00:01:17.314 --> 00:01:23.302
+Nach dem Vortraining kann ein Modell zwar Texte fortsetzen, ist aber noch kein guter Gesprächspartner.
+
+00:01:23.302 --> 00:01:25.121
+Deshalb folgt das Nachtraining.
+
+00:01:25.121 --> 00:01:29.935
+Menschen vergleichen dabei verschiedene Antworten und bewerten, welche besser ist.
+
+00:01:29.935 --> 00:01:34.396
+Das Modell wird so angepasst, dass es bevorzugte Antworten häufiger erzeugt.
+
+00:01:34.396 --> 00:01:36.920
+Daher kommt der höfliche, hilfsbereite Ton.
+
+00:01:36.920 --> 00:01:37.977
+Beachten Sie aber:
+
+00:01:37.977 --> 00:01:42.732
+Eine Antwort, die gut klingt und Menschen gefällt, ist nicht automatisch richtig.
+
+00:01:43.832 --> 00:01:44.547
+Zum Mitnehmen:
+
+00:01:44.547 --> 00:01:49.651
+Ein Sprachmodell setzt Text Stück für Stück so fort, wie es nach seinem Training wahrscheinlich ist.
+
+00:01:49.651 --> 00:01:56.747
+Das Nachtraining mit menschlichem Feedback macht es zu einem hilfsbereiten Gesprächspartner, aber nicht zu einer unfehlbaren Wissensquelle.
+
+00:01:56.747 --> 00:02:05.016
+Im nächsten Nugget schauen wir genauer auf die Wortstücke selbst, die sogenannten Token, und darauf, wie viel Text ein Modell gleichzeitig im Blick behalten kann.

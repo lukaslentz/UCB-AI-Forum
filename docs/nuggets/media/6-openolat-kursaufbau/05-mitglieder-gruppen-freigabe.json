@@ -1,0 +1,16 @@
+{
+ "video": "05-mitglieder-gruppen-freigabe.mp4",
+ "vtt": "05-mitglieder-gruppen-freigabe.vtt",
+ "dauer": 126.82322,
+ "hash": "5f9a4b608966",
+ "titel": "Mitglieder, Gruppen und Freigabe",
+ "beschreibung": "Rollen vergeben, Gruppen bilden, Zugang einrichten – und den Kurs geprüft veröffentlichen.",
+ "folien": 5,
+ "skript": [
+  "Willkommen zum fünften und letzten Nugget im Bereich OpenOLAT-Kursaufbau. Ihr Kurs steht, nun sollen die Studierenden hinein. Sie erfahren, welche Rollen es gibt, wann sich Gruppen lohnen, wie Sie den Zugang über ein Angebot einrichten und warum Sie den Kurs vor der Freigabe unbedingt mit einem Testkonto prüfen sollten.",
+  "In der Mitgliederverwaltung sehen Sie drei Rollen. Besitzerinnen und Besitzer bearbeiten den Kurs, das sind in der Regel Sie als Lehrende. Betreuerinnen und Betreuer, auch Coaches genannt, sind zum Beispiel Ihre Tutorinnen und Tutoren. Sie bewerten Abgaben, ändern aber nicht die Struktur. Teilnehmende sind die Studierenden. Gruppen lohnen sich für Tutorien und Gruppenaufgaben. Tragen Sie dort die jeweiligen Coaches ein.",
+  "Damit Studierende in den Kurs kommen, richten Sie in den Einstellungen ein Angebot ein. Häufig nutzen Sie dafür einen Zugangscode, den Sie in der ersten Sitzung bekannt geben. Für offene Kurse gibt es das Angebot Frei verfügbar. Feste Listen tragen Sie dagegen ohne Angebot direkt in der Mitgliederverwaltung ein oder importieren sie. Wichtig: Erst publizieren, dann freigeben, sonst sehen Studierende Ihre Änderungen nicht.",
+  "So gehen Sie typischerweise vor. Erstens: Öffnen Sie in der Administration des Kurses die Einstellungen und dort den Bereich Freigabe. Zweitens: Stellen Sie den Zugang für Teilnehmerinnen und Teilnehmer auf buchbare und offene Angebote und fügen Sie dann ein Angebot hinzu, zum Beispiel einen Zugangscode. In älteren Versionen heißt das Buchungsmethode. Drittens: Setzen Sie den Status auf veröffentlicht. Viertens: Melden Sie sich mit einem Testkonto an und klicken Sie den Kurs aus Studierendensicht durch. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.",
+  "Zum Mitnehmen: Publizieren, freigeben, prüfen. Klicken Sie Ihren Kurs einmal mit den Augen Ihrer Studierenden durch, bevor das Semester startet. So finden Sie fehlende Freischaltungen und unklare Titel rechtzeitig. Damit ist der Kursaufbau abgeschlossen. Wenn Sie tiefer einsteigen möchten, geht es im Bereich Fortgeschrittene Themen weiter."
+ ]
+}

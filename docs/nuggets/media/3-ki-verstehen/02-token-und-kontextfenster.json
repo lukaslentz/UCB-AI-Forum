@@ -1,0 +1,16 @@
+{
+ "video": "02-token-und-kontextfenster.mp4",
+ "hash": "fc75b101b78b",
+ "titel": "Token und Kontextfenster",
+ "beschreibung": "Warum Sprachmodelle in Wortstücken rechnen und lange Chats scheinbar vergessen.",
+ "folien": 5,
+ "dauer": 128.583008,
+ "skript": [
+  "Willkommen zu diesem Nugget. Vielleicht haben Sie es schon erlebt: In einem langen Chat ignoriert die KI plötzlich eine Vorgabe, die Sie am Anfang gemacht haben. Das hat einen technischen Grund. In diesem Nugget erfahren Sie, was ein Token ist, was das Kontextfenster bedeutet und wie Sie im Alltag klug damit umgehen.",
+  "Ein Sprachmodell zerlegt jeden Text zunächst in sogenannte Token. Das sind Wortstücke. Häufige, kurze Wörter sind oft ein einziges Token. Lange oder seltene Wörter werden in mehrere Teile zerlegt, wie hier das Wort Hochschullehrenden. Weil die meisten Modelle überwiegend mit englischen Texten trainiert wurden, braucht deutscher Text meist etwas mehr Token. Wichtig ist das, weil sowohl Kosten als auch Grenzen in Token gemessen werden.",
+  "Das Kontextfenster ist so etwas wie der Arbeitsspeicher des Modells. Hinein gehört alles, was im Gespräch steht: Ihre Fragen, die Antworten, hochgeladene Dokumente und Vorgaben des Anbieters im Hintergrund. Das Fenster ist begrenzt. Wird es voll, fallen ältere Teile heraus oder werden zusammengefasst, je nach Anwendung. Auch in sehr langen Texten werden Details leichter übersehen. Einen neuen Chat beginnt das Modell grundsätzlich ohne Erinnerung, außer eine Gedächtnisfunktion ist eingeschaltet.",
+  "Ein typisches Beispiel. Erstens: Zu Beginn legen Sie fest, dass alle Aufgaben auf Bachelorniveau und ohne Lösungen erstellt werden sollen. Zweitens: Nach vielen Runden und einem langen hochgeladenen Skript tauchen plötzlich doch Lösungen auf. Die frühe Vorgabe ist untergegangen. Drittens, die Abhilfe: Wiederholen Sie wichtige Vorgaben. Oder lassen Sie sich den Stand zusammenfassen und starten Sie damit einen neuen Chat. Ein Thema pro Chat ist eine gute Faustregel.",
+  "Zum Mitnehmen: Von Ihrem Gespräch sieht das Modell nur, was gerade in seinem Kontextfenster steht. Was dort nicht mehr steht, kennt es nicht. Deshalb gilt: ein Thema pro Chat, wichtige Vorgaben bei Bedarf wiederholen und bei langen Arbeiten lieber mit einer Zusammenfassung neu beginnen. Im nächsten Nugget geht es um ein Phänomen, das Sie unbedingt kennen sollten: Halluzinationen, also überzeugend klingende, aber falsche Antworten."
+ ],
+ "vtt": "02-token-und-kontextfenster.vtt"
+}

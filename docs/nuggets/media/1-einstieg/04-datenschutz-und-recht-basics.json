@@ -1,0 +1,16 @@
+{
+ "video": "04-datenschutz-und-recht-basics.mp4",
+ "hash": "fc484e079da7",
+ "titel": "Was darf ich? Datenschutz und Recht in Kürze",
+ "beschreibung": "Die wichtigsten Regeln zu Datenschutz, Urheberrecht und KI-Kompetenz für den Lehralltag.",
+ "folien": 5,
+ "dauer": 143.88322,
+ "skript": [
+  "Viele Lehrende fragen sich: Was darf ich mit KI eigentlich tun? In diesem Nugget erhalten Sie vier Grundregeln zu Datenschutz, Hochschulzugängen, Urheberrecht und KI-Kompetenz. Damit sind Sie für die ersten Schritte gut gerüstet. Bitte beachten Sie: Das ist keine Rechtsberatung. Maßgeblich sind immer die Leitlinien, Prüfungsordnungen und Datenschutzvorgaben Ihrer eigenen Hochschule.",
+  "Die erste Regel lautet: Keine personenbezogenen Daten in KI-Dienste, die Ihre Hochschule nicht freigegeben hat. Dazu gehören Namen, Matrikelnummern, Noten und Texte von Studierenden, die Rückschlüsse auf Personen zulassen. Die zweite Regel: Nutzen Sie bevorzugt den Zugang Ihrer Hochschule. Dort ist der Datenschutz in der Regel vertraglich geregelt. Und verpflichten Sie Studierende nicht, private Konten bei kommerziellen Anbietern anzulegen.",
+  "Die dritte Regel betrifft das Urheberrecht. Wenn Sie fremde geschützte Werke, zum Beispiel Lehrbuchkapitel oder Arbeiten von Studierenden, in einen externen KI-Dienst hochladen, kann das problematisch sein. Eigene Materialien sind meist unkritisch, solange sie keine Zitate oder Abbildungen Dritter enthalten. Rein KI-generierte Ergebnisse sind in der Regel nicht geschützt. Unabhängig vom Urheberrecht ist es gute Praxis, offenzulegen, wenn Sie Materialien mit KI erstellt haben, etwa mit einem kurzen Hinweis auf der Folie.",
+  "Die vierte Regel kommt aus der europäischen KI-Verordnung. Nach Artikel 4 gilt seit Februar 2025 eine Pflicht zur KI-Kompetenz. Seit einer Änderung im Sommer 2026 bedeutet das: Einrichtungen, die KI-Systeme einsetzen, müssen Maßnahmen ergreifen, um die KI-Kompetenz ihres Personals zu fördern. Diese Nuggets sind ein Baustein dafür. Systeme, die Lernergebnisse bewerten, gelten als Hochrisiko-Systeme. Verboten sind sie nicht, ab Dezember 2027 gelten dafür aber besondere Pflichten. Nutzen Sie nur freigegebene Systeme. Die Bewertungsentscheidung verantworten Sie.",
+  "Zum Mitnehmen: Geben Sie personenbezogene Daten nur in Dienste ein, die Ihre Hochschule geprüft und freigegeben hat, nutzen Sie bevorzugt den Zugang Ihrer Hochschule und achten Sie auf das Urheberrecht. Wenn Sie unsicher sind, fragen Sie bei der Datenschutzbeauftragten oder der Rechtsabteilung Ihrer Hochschule nach. Im nächsten Nugget wird es praktisch: KI in der ersten eigenen Veranstaltung."
+ ],
+ "vtt": "04-datenschutz-und-recht-basics.vtt"
+}

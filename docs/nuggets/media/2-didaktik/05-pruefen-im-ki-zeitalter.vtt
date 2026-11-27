@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.296
+Willkommen zum letzten Nugget dieses Bereichs.
+
+00:00:03.296 --> 00:00:06.275
+Es geht um Prüfungen im Zeitalter generativer KI.
+
+00:00:06.275 --> 00:00:20.073
+Sie erfahren, warum die Frage der Validität im Mittelpunkt steht, wie Sie erlaubte KI-Nutzung mit einer Stufenskala klar kommunizieren, warum KI-Detektoren keine Lösung sind und welche Prüfungsformate sich stattdessen anbieten.
+
+00:00:20.073 --> 00:00:20.802
+Los geht es.
+
+00:00:21.902 --> 00:00:24.103
+Die zentrale Frage ist die Validität.
+
+00:00:24.103 --> 00:00:29.099
+Eine Prüfung ist valide, wenn sie das misst, was sie messen soll, also das Lernziel.
+
+00:00:29.099 --> 00:00:35.464
+Wenn ein Chatbot eine Hausarbeit oder einen unbeaufsichtigten Online-Test gut lösen kann, ist das fraglich.
+
+00:00:35.464 --> 00:00:36.653
+Sie haben zwei Wege:
+
+00:00:36.653 --> 00:00:42.423
+KI gezielt ausschließen, etwa durch Aufsicht oder mündliche Anteile, oder KI bewusst einbeziehen.
+
+00:00:42.423 --> 00:00:48.074
+Klären Sie in jedem Fall, was Ihre Prüfungsordnung und die Leitlinie Ihrer Hochschule vorsehen.
+
+00:00:49.174 --> 00:00:53.425
+Bewährt hat sich, die erlaubte KI-Nutzung je Aufgabe als Stufe anzugeben.
+
+00:00:53.425 --> 00:01:00.297
+Die AI Assessment Scale nach Perkins und Kollegen reicht von Stufe 1, keine KI, bis Stufe 5, uneingeschränkte Nutzung.
+
+00:01:00.297 --> 00:01:08.682
+Dazwischen liegen etwa KI für Ideen und Planung, für die Überarbeitung oder für Teilaufgaben, deren Ergebnis die Studierenden kritisch bewerten.
+
+00:01:08.682 --> 00:01:09.148
+Wichtig:
+
+00:01:09.148 --> 00:01:16.660
+Nennen Sie die Stufe schriftlich in der Aufgabe und lassen Sie die Nutzung dokumentieren, zum Beispiel mit den Prompts im Anhang.
+
+00:01:17.760 --> 00:01:21.590
+Liegt es nahe, KI-Texte einfach mit einem Detektor aufzuspüren?
+
+00:01:21.590 --> 00:01:21.894
+Nein.
+
+00:01:21.894 --> 00:01:26.696
+Untersuchungen zeigen, dass solche Werkzeuge weder genau noch zuverlässig sind.
+
+00:01:26.696 --> 00:01:34.294
+Texte von Menschen, die nicht in ihrer Muttersprache schreiben, werden sogar häufiger fälschlich als KI-generiert eingestuft.
+
+00:01:34.294 --> 00:01:36.908
+Als Beweis taugen Detektoren deshalb nicht.
+
+00:01:36.908 --> 00:01:38.671
+Besser sind passende Formate:
+
+00:01:38.671 --> 00:01:47.850
+mündliche Prüfungen oder Verteidigungen, Portfolios mit Dokumentation des Arbeitsprozesses oder Aufgaben, in denen die KI-Nutzung selbst bewertet wird.
+
+00:01:48.950 --> 00:01:49.762
+Zum Mitnehmen:
+
+00:01:49.762 --> 00:01:51.849
+Versuchen Sie nicht, KI aufzuspüren.
+
+00:01:51.849 --> 00:01:54.110
+Denken Sie stattdessen die Prüfung neu.
+
+00:01:54.110 --> 00:02:02.633
+Klären Sie das Lernziel, legen Sie die erlaubte KI-Nutzung transparent fest und wählen Sie ein Format, das das Lernziel tatsächlich sichtbar macht.
+
+00:02:02.633 --> 00:02:05.358
+Damit endet der Bereich Didaktische Grundlagen.
+
+00:02:05.358 --> 00:02:12.258
+Weiter geht es im Bereich KI verstehen, wo wir uns ansehen, wie Sprachmodelle funktionieren und wo ihre Grenzen liegen.

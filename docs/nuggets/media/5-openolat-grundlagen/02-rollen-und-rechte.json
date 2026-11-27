@@ -1,0 +1,16 @@
+{
+ "video": "02-rollen-und-rechte.mp4",
+ "vtt": "02-rollen-und-rechte.vtt",
+ "dauer": 117.02301,
+ "hash": "47356715e29c",
+ "titel": "Rollen und Rechte",
+ "beschreibung": "Besitzer, Betreuer, Teilnehmende: wer in einem OpenOLAT-Kurs was sehen und tun darf.",
+ "folien": 5,
+ "skript": [
+  "In diesem Nugget geht es um Rollen und Rechte in OpenOLAT. Sie erfahren, welche Rollen es in einem Kurs gibt, was die jeweilige Rolle sehen und bearbeiten darf und wie Sie Kolleginnen, Tutoren und Studierende in Ihren Kurs eintragen. Das ist wichtig, damit niemand versehentlich zu viel oder zu wenig Zugriff hat.",
+  "In einem Kurs gibt es drei grundlegende Rollen. Besitzer sind in der Regel die Lehrenden. Sie dürfen alles, also den Kurseditor nutzen, Einstellungen ändern und Mitglieder verwalten. Betreuer, oft auch Coach genannt, sind typischerweise Tutorinnen und Tutoren. Sie betreuen Teilnehmende, bewerten Abgaben und moderieren Foren, ändern aber nicht den Aufbau. Teilnehmer sind die Studierenden. Sie nutzen die Inhalte, geben Aufgaben ab und diskutieren mit.",
+  "Neben den Rollen im Kurs gibt es Rollen im gesamten System. Wichtig für Sie ist die Rolle Autor. Nur damit sehen Sie den Autorenbereich und können neue Kurse und Lernressourcen erstellen. Diese Rolle vergibt Ihre Hochschule. Wenn Sie den Autorenbereich nicht sehen, wenden Sie sich an den E-Learning-Support. Alternativ kann Sie jemand als Mitbesitzer in einen bestehenden Kurs eintragen.",
+  "So tragen Sie Personen typischerweise ein. Erstens: Öffnen Sie im Kurs die Mitgliederverwaltung, meist über das Menü Administration. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Namen oder E-Mail-Adresse. Viertens: Wählen Sie die passende Rolle und bestätigen Sie. Studierende kommen oft über ein Angebot in den Kurs, zum Beispiel mit Zugangscode. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.",
+  "Zum Mitnehmen: Vergeben Sie so viele Rechte wie nötig, aber so wenige wie möglich. Tutorinnen und Tutoren tragen Sie als Betreuer ein, nicht als Besitzer. So können sie gut unterstützen, ohne versehentlich den Kursaufbau zu verändern. Im nächsten Nugget legen wir gemeinsam einen eigenen Kurs an."
+ ]
+}

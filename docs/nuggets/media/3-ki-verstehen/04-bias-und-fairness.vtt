@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:01.937
+Willkommen zu diesem Nugget.
+
+00:00:01.937 --> 00:00:05.631
+Künstliche Intelligenz wirkt neutral, schließlich ist sie eine Maschine.
+
+00:00:05.631 --> 00:00:10.299
+Doch Sprachmodelle übernehmen die Muster aus ihren Daten, und damit auch deren Schieflagen.
+
+00:00:10.299 --> 00:00:19.842
+In diesem Nugget erfahren Sie, woher solche Verzerrungen stammen, wie sie sich zeigen, welche Folgen sie in Prüfungen haben können und wie Sie das Thema produktiv in Ihre Lehre einbauen.
+
+00:00:20.942 --> 00:00:23.156
+Bias bedeutet systematische Verzerrung.
+
+00:00:23.156 --> 00:00:25.768
+Die wichtigste Quelle sind die Trainingsdaten.
+
+00:00:25.768 --> 00:00:32.184
+Sie stammen aus menschlichen Texten und spiegeln damit auch Stereotype und Ungleichgewichte unserer Gesellschaft.
+
+00:00:32.184 --> 00:00:38.487
+Außerdem sind bestimmte Sprachen und Perspektiven überrepräsentiert, vor allem englischsprachige und westliche.
+
+00:00:38.487 --> 00:00:42.632
+Im Nachtraining fließen zudem die Vorlieben der bewertenden Menschen ein.
+
+00:00:42.632 --> 00:00:47.912
+Und schließlich entsteht Schaden oft erst dadurch, dass Ausgaben ungeprüft übernommen werden.
+
+00:00:49.012 --> 00:00:52.007
+Ein Beispiel mit direkter Bedeutung für Prüfungen.
+
+00:00:52.007 --> 00:00:55.602
+Eine Studie von Liang und Kollegen aus dem Jahr 2023 zeigte:
+
+00:00:55.602 --> 00:01:03.450
+Mehrere gängige Detektoren stuften englische Aufsätze von Nicht-Muttersprachlern deutlich häufiger fälschlich als KI-generiert ein.
+
+00:01:03.450 --> 00:01:04.049
+Der Grund:
+
+00:01:04.049 --> 00:01:09.201
+Ein einfacherer Wortschatz wirkt für den Detektor vorhersagbar, also maschinenähnlich.
+
+00:01:09.201 --> 00:01:12.796
+Der Verdacht trifft damit gerade internationale Studierende.
+
+00:01:12.796 --> 00:01:17.888
+Detektoren eignen sich deshalb nicht als alleiniger Beleg in einem Prüfungsverfahren.
+
+00:01:18.988 --> 00:01:21.513
+Bias ist auch ein hervorragendes Lernthema.
+
+00:01:21.513 --> 00:01:25.623
+Lassen Sie Studierende KI-Ausgaben gezielt auf Stereotype untersuchen.
+
+00:01:25.623 --> 00:01:26.973
+Ein einfacher Einstieg:
+
+00:01:26.973 --> 00:01:32.609
+Lassen Sie ein Bild zum Begriff Professor erzeugen und diskutieren Sie, wer darauf zu sehen ist.
+
+00:01:32.609 --> 00:01:34.253
+Für Ihre eigene Arbeit gilt:
+
+00:01:34.253 --> 00:01:38.657
+Überlassen Sie Entscheidungen über Menschen, etwa über Noten, nicht der KI.
+
+00:01:38.657 --> 00:01:40.947
+Nutzen Sie Detektoren nicht als Beweis.
+
+00:01:40.947 --> 00:01:44.998
+Und lesen Sie KI-erzeugte Materialien gegen, bevor Sie sie einsetzen.
+
+00:01:46.098 --> 00:01:46.909
+Zum Mitnehmen:
+
+00:01:46.909 --> 00:01:49.282
+Künstliche Intelligenz ist nicht neutral.
+
+00:01:49.282 --> 00:01:55.246
+Sie übernimmt die Schieflagen ihrer Daten und kann bestimmte Gruppen benachteiligen, auch in Prüfungen.
+
+00:01:55.246 --> 00:02:01.962
+Diese Ausgaben kritisch zu prüfen ist Ihre Verantwortung und zugleich ein wertvolles Lernziel für Ihre Studierenden.
+
+00:02:01.962 --> 00:02:04.336
+Im nächsten Nugget blicken wir nach vorn:
+
+00:02:04.336 --> 00:02:08.157
+Was passiert, wenn KI nicht nur antwortet, sondern selbst handelt?
+
+00:02:08.157 --> 00:02:10.878
+Es geht um den Schritt vom Chatbot zum Agenten.

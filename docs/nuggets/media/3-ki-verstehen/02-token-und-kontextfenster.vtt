@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.009
+Willkommen zu diesem Nugget.
+
+00:00:02.009 --> 00:00:04.004
+Vielleicht haben Sie es schon erlebt:
+
+00:00:04.004 --> 00:00:09.071
+In einem langen Chat ignoriert die KI plötzlich eine Vorgabe, die Sie am Anfang gemacht haben.
+
+00:00:09.071 --> 00:00:10.796
+Das hat einen technischen Grund.
+
+00:00:10.796 --> 00:00:17.426
+In diesem Nugget erfahren Sie, was ein Token ist, was das Kontextfenster bedeutet und wie Sie im Alltag klug damit umgehen.
+
+00:00:18.526 --> 00:00:22.266
+Ein Sprachmodell zerlegt jeden Text zunächst in sogenannte Token.
+
+00:00:22.266 --> 00:00:23.417
+Das sind Wortstücke.
+
+00:00:23.417 --> 00:00:26.294
+Häufige, kurze Wörter sind oft ein einziges Token.
+
+00:00:26.294 --> 00:00:31.818
+Lange oder seltene Wörter werden in mehrere Teile zerlegt, wie hier das Wort Hochschullehrenden.
+
+00:00:31.818 --> 00:00:38.896
+Weil die meisten Modelle überwiegend mit englischen Texten trainiert wurden, braucht deutscher Text meist etwas mehr Token.
+
+00:00:38.896 --> 00:00:43.384
+Wichtig ist das, weil sowohl Kosten als auch Grenzen in Token gemessen werden.
+
+00:00:44.484 --> 00:00:48.542
+Das Kontextfenster ist so etwas wie der Arbeitsspeicher des Modells.
+
+00:00:48.542 --> 00:00:51.108
+Hinein gehört alles, was im Gespräch steht:
+
+00:00:51.108 --> 00:00:56.657
+Ihre Fragen, die Antworten, hochgeladene Dokumente und Vorgaben des Anbieters im Hintergrund.
+
+00:00:56.657 --> 00:00:58.149
+Das Fenster ist begrenzt.
+
+00:00:58.149 --> 00:01:03.400
+Wird es voll, fallen ältere Teile heraus oder werden zusammengefasst, je nach Anwendung.
+
+00:01:03.400 --> 00:01:07.040
+Auch in sehr langen Texten werden Details leichter übersehen.
+
+00:01:07.040 --> 00:01:13.902
+Einen neuen Chat beginnt das Modell grundsätzlich ohne Erinnerung, außer eine Gedächtnisfunktion ist eingeschaltet.
+
+00:01:15.002 --> 00:01:16.401
+Ein typisches Beispiel.
+
+00:01:16.401 --> 00:01:16.887
+Erstens:
+
+00:01:16.887 --> 00:01:23.272
+Zu Beginn legen Sie fest, dass alle Aufgaben auf Bachelorniveau und ohne Lösungen erstellt werden sollen.
+
+00:01:23.272 --> 00:01:23.820
+Zweitens:
+
+00:01:23.820 --> 00:01:29.475
+Nach vielen Runden und einem langen hochgeladenen Skript tauchen plötzlich doch Lösungen auf.
+
+00:01:29.475 --> 00:01:31.664
+Die frühe Vorgabe ist untergegangen.
+
+00:01:31.664 --> 00:01:33.002
+Drittens, die Abhilfe:
+
+00:01:33.002 --> 00:01:35.069
+Wiederholen Sie wichtige Vorgaben.
+
+00:01:35.069 --> 00:01:40.238
+Oder lassen Sie sich den Stand zusammenfassen und starten Sie damit einen neuen Chat.
+
+00:01:40.238 --> 00:01:42.914
+Ein Thema pro Chat ist eine gute Faustregel.
+
+00:01:44.014 --> 00:01:44.794
+Zum Mitnehmen:
+
+00:01:44.794 --> 00:01:49.420
+Von Ihrem Gespräch sieht das Modell nur, was gerade in seinem Kontextfenster steht.
+
+00:01:49.420 --> 00:01:51.761
+Was dort nicht mehr steht, kennt es nicht.
+
+00:01:51.761 --> 00:01:52.486
+Deshalb gilt:
+
+00:01:52.486 --> 00:01:59.787
+ein Thema pro Chat, wichtige Vorgaben bei Bedarf wiederholen und bei langen Arbeiten lieber mit einer Zusammenfassung neu beginnen.
+
+00:01:59.787 --> 00:02:04.078
+Im nächsten Nugget geht es um ein Phänomen, das Sie unbedingt kennen sollten:
+
+00:02:04.078 --> 00:02:07.868
+Halluzinationen, also überzeugend klingende, aber falsche Antworten.

@@ -1,0 +1,16 @@
+{
+ "video": "03-halluzinationen.mp4",
+ "hash": "20c3644e8352",
+ "titel": "Halluzinationen erkennen und vermeiden",
+ "beschreibung": "Warum KI überzeugend Falsches sagt – und wie Sie Antworten wirksam prüfen.",
+ "folien": 5,
+ "dauer": 125.992981,
+ "skript": [
+  "Willkommen zu diesem Nugget. Sprachmodelle formulieren fast immer flüssig und selbstbewusst, auch dann, wenn der Inhalt schlicht falsch ist. Man spricht dann von Halluzinationen. In diesem Nugget sehen Sie, woher sie kommen, an welchem typischen Beispiel man sie erkennt und mit welchen einfachen Strategien Sie sich im Lehralltag davor schützen.",
+  "Warum passiert das? Ein Sprachmodell erzeugt Text, der wahrscheinlich und plausibel klingt. Ob er stimmt, prüft es dabei nicht automatisch. Es hat auch keinen eingebauten Schalter, der sicheres Wissen von bloß gut klingenden Formulierungen trennt. Hinzu kommt: Das Wissen aus dem Training endet an einem Stichtag. Besonders anfällig sind genaue Zahlen, wörtliche Zitate, Personennamen und Themen, über die es wenig Text gibt.",
+  "Das bekannteste Beispiel sind erfundene Quellen. Erstens: Sie bitten um Studien zu einem Fachthema. Zweitens: Sie erhalten Angaben mit Autorennamen, Jahr, Zeitschrift, Heft und Seitenzahlen. Alles sieht korrekt aus. Drittens: Bei der Suche im Bibliothekskatalog stellt sich heraus, dass der Artikel nicht existiert. Manchmal gibt es die Autoren oder die Zeitschrift wirklich, nur der Artikel ist erfunden. Gerade diese Mischung macht solche Fehler so schwer erkennbar.",
+  "Was hilft? Prüfen Sie Quellen immer am Original, also im Katalog oder über die Verlagsseite. Gleichen Sie Zahlen und Zitate ab, und nutzen Sie Ihr eigenes Fachwissen. Vorbeugend hilft es, wenn das Modell im Web suchen oder in Ihren eigenen Dokumenten nachschlagen kann. Bitten Sie es außerdem, Unsicherheit offen zu benennen. Aber Vorsicht: Auch mit Websuche können Inhalte falsch wiedergegeben werden. Das Risiko sinkt, verschwindet aber nicht.",
+  "Zum Mitnehmen: Flüssige Formulierungen sind kein Beleg für Richtigkeit. Je überzeugender eine Angabe klingt und je wichtiger sie für Sie ist, desto sorgfältiger sollten Sie sie am Original prüfen. Das ist übrigens auch eine wertvolle Kompetenz für Ihre Studierenden. Im nächsten Nugget geht es um eine weitere Schwäche von Sprachmodellen, die weniger offensichtlich ist: Verzerrungen, also Bias, und die Frage nach Fairness."
+ ],
+ "vtt": "03-halluzinationen.vtt"
+}

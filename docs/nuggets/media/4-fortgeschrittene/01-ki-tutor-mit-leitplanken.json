@@ -1,0 +1,16 @@
+{
+ "video": "01-ki-tutor-mit-leitplanken.mp4",
+ "vtt": "01-ki-tutor-mit-leitplanken.vtt",
+ "dauer": 129.31322,
+ "hash": "57f3e850b522",
+ "titel": "Einen KI-Tutor mit Leitplanken bauen",
+ "beschreibung": "Wie Sie mit einem Systemprompt aus einem Chatbot einen Tutor machen, der Lernen fördert statt ersetzt.",
+ "folien": 5,
+ "skript": [
+  "Willkommen zu diesem Nugget. Ein Chatbot beantwortet jede Frage sofort und vollständig. Für das Lernen ist das nicht immer gut. In den nächsten Minuten sehen Sie, wie Sie einem Chatbot feste Regeln mitgeben, sodass er wie ein geduldiger Tutor arbeitet. Er stellt Rückfragen, gibt Hinweise in Stufen und verrät die Lösung nicht einfach. Am Ende wissen Sie, wie Sie so einen Tutor selbst einrichten.",
+  "Warum dieser Aufwand? Eine Studie von Bastani und Kollegen aus dem Jahr 2025 liefert einen deutlichen Hinweis. In einem Feldexperiment mit rund tausend Schülerinnen und Schülern im Fach Mathematik verbesserte freier Zugang zu einem Sprachmodell zwar die Leistungen in den Übungen. In der späteren Prüfung ohne KI schnitten diese Lernenden aber schlechter ab. Eine Variante mit didaktischen Leitplanken milderte diesen Effekt weitgehend ab. Die Regeln machen also den Unterschied.",
+  "Das Herzstück ist der Systemprompt, also eine dauerhafte Anweisung, die vor jedem Gespräch gilt. Er beschreibt zuerst die Rolle, hier ein Tutor für Statistik. Dann folgen klare Regeln: keine fertige Lösung, erst nachfragen, in Stufen helfen, Rechenschritte selbst machen lassen. Testen Sie Ihren Tutor gründlich, bevor Studierende ihn nutzen. Versuchen Sie ruhig, ihm die Lösung zu entlocken. Ganz dicht sind solche Regeln nie.",
+  "So richten Sie den Tutor ein. Viele Chatbots bieten dafür Projekte oder eigene Assistenten an. Erstens: Klicken Sie in der Seitenleiste auf Neues Projekt oder Assistent erstellen. Zweitens: Vergeben Sie einen Namen. Drittens: Fügen Sie Ihren Systemprompt in das Feld für Anweisungen ein. Viertens: Speichern Sie und testen Sie mit einer echten Übungsaufgabe. Nutzen Sie für Studierende bevorzugt einen Zugang, den Ihre Hochschule freigegeben hat.",
+  "Zum Mitnehmen: Ein guter KI-Tutor fragt mehr, als er verrät. Die Leitplanken legen Sie im Systemprompt fest, mit Rolle, Regeln und gestuften Hinweisen. Und bevor Studierende den Tutor nutzen, probieren Sie ihn selbst aus. Im nächsten Nugget geht es darum, wie Sie einem Chatbot Ihre eigenen Materialien mitgeben: Mit eigenen Materialien arbeiten."
+ ]
+}

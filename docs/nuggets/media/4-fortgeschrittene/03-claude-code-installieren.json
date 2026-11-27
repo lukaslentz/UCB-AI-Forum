@@ -1,0 +1,16 @@
+{
+ "video": "03-claude-code-installieren.mp4",
+ "vtt": "03-claude-code-installieren.vtt",
+ "dauer": 131.663025,
+ "hash": "ede2458ebb87",
+ "titel": "Claude Code in zehn Minuten installieren",
+ "beschreibung": "Schritt für Schritt vom Terminal zum laufenden KI-Agenten – ohne Programmierkenntnisse.",
+ "folien": 5,
+ "skript": [
+  "Willkommen zu diesem Nugget. Claude Code ist ein KI-Agent von Anthropic. Er beantwortet nicht nur Fragen, sondern erledigt Aufgaben in einem Ordner auf Ihrem Rechner. In diesem Nugget installieren wir Claude Code gemeinsam. Sie brauchen dafür keine Programmierkenntnisse, nur ein Terminal und etwa zehn Minuten Zeit. Am Ende läuft der Agent in einem eigenen Übungsordner.",
+  "Zwei Dinge vorab. Sie brauchen einen Zugang, entweder ein kostenpflichtiges Claude-Abo, Pro oder höher, oder ein Konto mit Abrechnung nach Verbrauch. Dann öffnen Sie das Terminal. Unter Windows suchen Sie im Startmenü nach PowerShell. Auf dem Mac drücken Sie Command und Leertaste und tippen Terminal. Unter Linux hilft meist Steuerung, Alt und T. Und wichtig: Arbeiten Sie nur mit eigenen Übungsmaterialien, nie mit Studierendendaten.",
+  "Jetzt die Installation. Erstens: Kopieren Sie den Installationsbefehl für Ihr Betriebssystem aus der offiziellen Anleitung, fügen Sie ihn ins Terminal ein und drücken Sie Enter. Für Windows gibt es einen eigenen Befehl, für Mac und Linux einen gemeinsamen. Zweitens: Schließen Sie das Terminal und öffnen Sie es neu. Tippen Sie dann den Befehl claude mit dem Zusatz version. Erscheint eine Versionsnummer, hat alles geklappt.",
+  "Nun tippen Sie drei kurze Befehle, wie auf der Folie gezeigt. Der erste legt einen Übungsordner an, der zweite wechselt in diesen Ordner, der dritte startet Claude Code. Beim ersten Start fragt Claude Code im Terminal nach der Darstellung und der Anmeldeart, also Claude-Abo oder Anthropic Console. Danach öffnet sich der Browser, dort melden Sie sich an. Danach fragt Claude Code, ob Sie diesem Ordner vertrauen. Bestätigen Sie das, es ist ja Ihr leerer Übungsordner. Sehen Sie ein Eingabefeld, sind Sie startklar.",
+  "Zum Mitnehmen: Installieren, Terminal neu öffnen, Version prüfen und im eigenen Übungsordner starten. Mehr braucht es nicht. Falls der Befehl claude nicht gefunden wird, öffnen Sie das Terminal noch einmal neu oder schauen Sie in die offizielle Anleitung. Im nächsten Nugget geben wir dem Agenten seine erste echte Aufgabe: Agentisch arbeiten, also Ziel beschreiben, Plan prüfen, Ergebnis prüfen."
+ ]
+}

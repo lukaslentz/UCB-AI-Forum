@@ -1,0 +1,84 @@
+site_name: KI in der Lehre – Austauschforum
+site_description: Austausch, Wiki, Leitfäden und Tutorials zum Einsatz von KI in der Hochschullehre
+site_url: https://lukaslentz.github.io/ucb-ai-forum/
+docs_dir: docs
+# Für den "Bearbeiten"-Stift auf jeder Seite einkommentieren und anpassen:
+# repo_url: https://github.com/lukaslentz/ucb-ai-forum   # Achtung: löst Abruf von api.github.com aus (siehe Datenschutz)
+# edit_uri: edit/main/docs/
+theme:
+  name: material
+  language: de
+  font: false   # keine Google Fonts (Datenschutz)
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle: { icon: material/weather-night, name: Dunkles Design }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle: { icon: material/weather-sunny, name: Helles Design }
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed: { alternate_style: true }
+  - pymdownx.tasklist: { custom_checkbox: true }
+  - attr_list
+  - md_in_html
+  - tables
+  - abbr
+  - def_list
+  - toc: { permalink: true }
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+nav:
+  - Start: index.md
+  - Konzept: konzept.md
+  - Community:
+      - community/index.md
+      - Diskussion: community/diskussion.md
+      - Dateien & Material: community/dateien.md
+      - Wünsche & Anregungen: community/wuensche.md
+      - Links: community/links.md
+      - Mitglieder: community/mitglieder.md
+  - Wiki:
+      - wiki/index.md
+      - Glossar digitale Lehre: wiki/glossar.md
+  - Leitfaden KI:
+      - leitfaden/index.md
+      - Literatur: leitfaden/literatur.md
+  - OpenOLAT:
+      - openolat/index.md
+      - Kursaufbau Schritt für Schritt: openolat/kursaufbau.md
+      - Kursvorlage KI-Kurs: openolat/vorlage.md
+      - Checkliste: openolat/checkliste.md
+  - Nuggets:
+      - nuggets/index.md
+      - Einstieg: nuggets/1-einstieg.md
+      - Didaktische Grundlagen: nuggets/2-didaktik.md
+      - KI verstehen: nuggets/3-ki-verstehen.md
+      - Fortgeschrittene: nuggets/4-fortgeschrittene.md
+      - OpenOLAT-Grundlagen: nuggets/5-openolat-grundlagen.md
+      - Aufbau von OpenOLAT-Kursen: nuggets/6-openolat-kursaufbau.md
+      - Fortgeschrittene Themen: nuggets/7-fortgeschrittene-themen.md
+  - Tutorials:
+      - tutorials/index.md
+      - "Schnellstart: Claude Code": tutorials/claude-code-schnellstart.md
+      - Vorlage für neue Tutorials: tutorials/_vorlage.md
+  - Rechtliches:
+      - Impressum: impressum.md
+      - Datenschutz: datenschutz.md
+      - Barrierefreiheit: barrierefreiheit.md

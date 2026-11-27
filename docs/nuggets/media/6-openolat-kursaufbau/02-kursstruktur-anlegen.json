@@ -1,0 +1,16 @@
+{
+ "video": "02-kursstruktur-anlegen.mp4",
+ "vtt": "02-kursstruktur-anlegen.vtt",
+ "dauer": 114.632995,
+ "hash": "28c52f4b99d0",
+ "titel": "Kursstruktur Woche für Woche anlegen",
+ "beschreibung": "Mit Struktur-Bausteinen und einem festen Muster je Einheit einen übersichtlichen Kurs bauen.",
+ "folien": 5,
+ "skript": [
+  "Willkommen zum zweiten Nugget im Bereich OpenOLAT-Kursaufbau. Ihr Kurs ist angelegt, nun braucht er ein Gerüst. Sie erfahren, wie Sie mit Struktur-Bausteinen Wochen oder Themen gliedern, warum ein immer gleiches Muster pro Einheit so hilfreich ist und wie Sie die Struktur im Kurseditor Schritt für Schritt aufbauen.",
+  "Bewährt hat sich ein festes Muster für jede Einheit. Zuerst das Ziel, also eine kurze Seite mit Lernzielen und Überblick. Dann der Input, etwa ein Video oder ein Text. Danach eine Aktivität, zum Beispiel eine Übung oder eine Diskussion. Zum Schluss Feedback, etwa über einen Selbsttest. Wenn jede Woche gleich aufgebaut ist, finden sich Studierende sofort zurecht, und Sie selbst bauen neue Wochen deutlich schneller.",
+  "So sieht das Ergebnis im Kursbaum aus. Ganz oben steht eine Willkommensseite. Darunter ein Bereich Organisatorisches, in dem auch die KI-Regeln Ihrer Veranstaltung stehen. Dann folgt für jede Woche ein Struktur-Baustein, und darunter immer dieselben vier Elemente. Am Ende steht ein Bereich zur Prüfungsvorbereitung. Benennen Sie jeden Baustein klar und sprechend, nicht etwa Neue Seite oder Ordner 1.",
+  "Im Kurseditor gehen Sie typischerweise so vor. Erstens: Markieren Sie im Kursbaum die Stelle, an der die Woche stehen soll. Zweitens: Klicken Sie auf Kursbaustein einfügen und wählen Sie Struktur. Drittens: Geben Sie einen klaren Titel ein. Viertens: Fügen Sie darunter die Inhalte nach Ihrem Muster ein. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen. Änderungen werden erst nach dem Publizieren sichtbar.",
+  "Zum Mitnehmen: Eine Woche, ein Muster, nämlich Ziel, Input, Aktivität und Feedback. Wer die Struktur einmal sauber anlegt, spart jede Woche Zeit und gibt den Studierenden Orientierung. Im nächsten Nugget schauen wir genauer auf die Inhalte: Welche Kursbausteine gibt es, und wofür setzen Sie welchen ein?"
+ ]
+}

@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.720
+In diesem Nugget geht es um Rollen und Rechte in OpenOLAT.
+
+00:00:03.720 --> 00:00:13.379
+Sie erfahren, welche Rollen es in einem Kurs gibt, was die jeweilige Rolle sehen und bearbeiten darf und wie Sie Kolleginnen, Tutoren und Studierende in Ihren Kurs eintragen.
+
+00:00:13.379 --> 00:00:17.764
+Das ist wichtig, damit niemand versehentlich zu viel oder zu wenig Zugriff hat.
+
+00:00:18.864 --> 00:00:21.742
+In einem Kurs gibt es drei grundlegende Rollen.
+
+00:00:21.742 --> 00:00:24.252
+Besitzer sind in der Regel die Lehrenden.
+
+00:00:24.252 --> 00:00:29.885
+Sie dürfen alles, also den Kurseditor nutzen, Einstellungen ändern und Mitglieder verwalten.
+
+00:00:29.885 --> 00:00:34.599
+Betreuer, oft auch Coach genannt, sind typischerweise Tutorinnen und Tutoren.
+
+00:00:34.599 --> 00:00:40.416
+Sie betreuen Teilnehmende, bewerten Abgaben und moderieren Foren, ändern aber nicht den Aufbau.
+
+00:00:40.416 --> 00:00:42.436
+Teilnehmer sind die Studierenden.
+
+00:00:42.436 --> 00:00:46.232
+Sie nutzen die Inhalte, geben Aufgaben ab und diskutieren mit.
+
+00:00:47.332 --> 00:00:50.757
+Neben den Rollen im Kurs gibt es Rollen im gesamten System.
+
+00:00:50.757 --> 00:00:52.847
+Wichtig für Sie ist die Rolle Autor.
+
+00:00:52.847 --> 00:00:58.072
+Nur damit sehen Sie den Autorenbereich und können neue Kurse und Lernressourcen erstellen.
+
+00:00:58.072 --> 00:01:00.162
+Diese Rolle vergibt Ihre Hochschule.
+
+00:01:00.162 --> 00:01:04.980
+Wenn Sie den Autorenbereich nicht sehen, wenden Sie sich an den E-Learning-Support.
+
+00:01:04.980 --> 00:01:09.566
+Alternativ kann Sie jemand als Mitbesitzer in einen bestehenden Kurs eintragen.
+
+00:01:10.666 --> 00:01:13.210
+So tragen Sie Personen typischerweise ein.
+
+00:01:13.210 --> 00:01:13.694
+Erstens:
+
+00:01:13.694 --> 00:01:18.540
+Öffnen Sie im Kurs die Mitgliederverwaltung, meist über das Menü Administration.
+
+00:01:18.540 --> 00:01:19.085
+Zweitens:
+
+00:01:19.085 --> 00:01:21.266
+Klicken Sie auf Mitglied hinzufügen.
+
+00:01:21.266 --> 00:01:21.811
+Drittens:
+
+00:01:21.811 --> 00:01:25.021
+Suchen Sie die Person über Namen oder E-Mail-Adresse.
+
+00:01:25.021 --> 00:01:25.566
+Viertens:
+
+00:01:25.566 --> 00:01:28.534
+Wählen Sie die passende Rolle und bestätigen Sie.
+
+00:01:28.534 --> 00:01:33.500
+Studierende kommen oft über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
+
+00:01:33.500 --> 00:01:37.922
+Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+
+00:01:39.022 --> 00:01:39.823
+Zum Mitnehmen:
+
+00:01:39.823 --> 00:01:43.655
+Vergeben Sie so viele Rechte wie nötig, aber so wenige wie möglich.
+
+00:01:43.655 --> 00:01:47.716
+Tutorinnen und Tutoren tragen Sie als Betreuer ein, nicht als Besitzer.
+
+00:01:47.716 --> 00:01:52.235
+So können sie gut unterstützen, ohne versehentlich den Kursaufbau zu verändern.
+
+00:01:52.235 --> 00:01:55.724
+Im nächsten Nugget legen wir gemeinsam einen eigenen Kurs an.

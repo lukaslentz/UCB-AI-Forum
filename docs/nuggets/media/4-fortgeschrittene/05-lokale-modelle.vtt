@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.149
+Willkommen zum letzten Nugget dieses Bereichs.
+
+00:00:03.149 --> 00:00:11.270
+Manche Daten gehören nicht in einen externen KI-Dienst, etwa Studierendentexte mit Personenbezug oder unveröffentlichte Forschungsergebnisse.
+
+00:00:11.270 --> 00:00:13.401
+Eine Alternative sind lokale Modelle.
+
+00:00:13.401 --> 00:00:22.674
+Sie erfahren, wie das Prinzip funktioniert, welche Vor- und Nachteile es gibt, welche Hardware Sie ungefähr brauchen und wie der Einstieg grundsätzlich aussieht.
+
+00:00:23.774 --> 00:00:27.739
+Bei einem Cloud-Dienst gehen Ihre Eingaben an die Server des Anbieters.
+
+00:00:27.739 --> 00:00:30.642
+Dort wird die Antwort berechnet und zurückgeschickt.
+
+00:00:30.642 --> 00:00:34.272
+Ob das datenschutzrechtlich in Ordnung ist, hängt vom Vertrag ab.
+
+00:00:34.272 --> 00:00:38.069
+Bei einem lokalen Modell laden Sie das Sprachmodell einmal herunter.
+
+00:00:38.069 --> 00:00:42.592
+Danach läuft es auf Ihrem eigenen Rechner oder auf einem Server Ihrer Hochschule.
+
+00:00:42.592 --> 00:00:45.384
+Ihre Eingaben verlassen diesen Rechner dann nicht.
+
+00:00:46.484 --> 00:00:49.598
+Der größte Vorteil ist die Kontrolle über Ihre Daten.
+
+00:00:49.598 --> 00:00:54.945
+Lokale Modelle funktionieren auch ohne Internet, und es fallen keine Kosten pro Anfrage an.
+
+00:00:54.945 --> 00:01:03.583
+Dafür sind sie meist weniger leistungsfähig als große Cloud-Modelle, Sie müssen sie selbst einrichten, und auf schwacher Hardware sind sie langsam.
+
+00:01:03.583 --> 00:01:04.170
+Grob gilt:
+
+00:01:04.170 --> 00:01:08.871
+Je größer das Modell, desto mehr Arbeitsspeicher oder Grafikspeicher braucht es.
+
+00:01:08.871 --> 00:01:14.512
+Kleine Modelle laufen auf aktuellen Laptops, große brauchen leistungsstarke Rechner oder Server.
+
+00:01:15.612 --> 00:01:18.905
+Ein verbreitetes Werkzeug für den Einstieg ist Ollama.
+
+00:01:18.905 --> 00:01:19.392
+Erstens:
+
+00:01:19.392 --> 00:01:21.892
+Sie installieren das kostenlose Programm.
+
+00:01:21.892 --> 00:01:22.441
+Zweitens:
+
+00:01:22.441 --> 00:01:26.099
+Sie wählen ein Modell aus einer Liste und laden es herunter.
+
+00:01:26.099 --> 00:01:27.929
+Das sind oft mehrere Gigabyte.
+
+00:01:27.929 --> 00:01:30.855
+Achten Sie darauf, ein lokales Modell zu wählen.
+
+00:01:30.855 --> 00:01:36.892
+Ollama bietet inzwischen auch Cloud-Modelle an, und bei diesen verlassen Ihre Eingaben den Rechner.
+
+00:01:36.892 --> 00:01:37.440
+Drittens:
+
+00:01:37.440 --> 00:01:41.526
+Sie chatten lokal, im Terminal oder über eine grafische Oberfläche.
+
+00:01:41.526 --> 00:01:46.647
+Klären Sie vorher die Lizenz des Modells und ob Ihre Hochschule den Einsatz erlaubt.
+
+00:01:46.647 --> 00:01:51.952
+Fragen Sie auch Ihr Rechenzentrum, manche Hochschulen betreiben bereits eigene Modelle.
+
+00:01:53.052 --> 00:01:53.855
+Zum Mitnehmen:
+
+00:01:53.855 --> 00:02:01.199
+Sensible Daten gehören nur in Dienste, die Ihre Hochschule freigegeben hat, oder auf eigene Hardware, deren Einsatz geklärt ist.
+
+00:02:01.199 --> 00:02:06.133
+Lokale Modelle machen das möglich, allerdings meist um den Preis von weniger Leistung.
+
+00:02:06.133 --> 00:02:13.764
+Prüfen Sie also für jede Aufgabe, ob ein von Ihrer Hochschule freigegebener Cloud-Dienst genügt oder ob ein lokales Modell nötig ist.
+
+00:02:13.764 --> 00:02:16.346
+Damit endet der Bereich für Fortgeschrittene.
+
+00:02:16.346 --> 00:02:19.272
+Weiter geht es mit dem Bereich OpenOLAT-Grundlagen.

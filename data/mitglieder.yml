@@ -1,0 +1,6 @@
+# Mitgliederliste – Einträge nur mit ausdrücklicher Einwilligung der Person.
+# Felder: name, einrichtung, schwerpunkte (Liste), kontakt (optional, z. B. GitHub-Handle)
+- name: "Beispiel: Prof. Dr. Erika Musterfrau"
+  einrichtung: "Fachbereich Technik / Maschinenbau"
+  schwerpunkte: ["KI-Tutoren", "Prüfungen", "OpenOLAT"]
+  kontakt: "GitHub-Name"

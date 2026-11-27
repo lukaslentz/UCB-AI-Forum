@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.082
+Willkommen zu diesem Nugget.
+
+00:00:02.082 --> 00:00:07.055
+Viele Studierende sind unsicher, ob und wie sie KI in Ihrer Veranstaltung nutzen dürfen.
+
+00:00:07.055 --> 00:00:10.389
+Diese Unsicherheit können Sie mit wenig Aufwand beseitigen.
+
+00:00:10.389 --> 00:00:20.786
+Sie erfahren, wie Sie KI-Regeln nach Phasen gliedern, wie Sie diese Regeln als Seite in Ihrem OpenOLAT-Kurs anlegen und wie Sie die Eigenständigkeitserklärung passend dazu formulieren.
+
+00:00:21.886 --> 00:00:24.561
+Ein pauschales Verbot ist kaum durchsetzbar.
+
+00:00:24.561 --> 00:00:27.114
+Bewährt hat sich eine Tabelle nach Phasen.
+
+00:00:27.114 --> 00:00:30.822
+In der Vor- und Nachbereitung ist KI als Erklärhilfe erlaubt.
+
+00:00:30.822 --> 00:00:35.320
+Bei Übungen versuchen Studierende es zuerst selbst und vergleichen danach.
+
+00:00:35.320 --> 00:00:42.372
+In Hausarbeiten ist KI für genannte Zwecke erlaubt, muss aber gekennzeichnet werden, etwa mit den Prompts im Anhang.
+
+00:00:42.372 --> 00:00:44.560
+In der Klausur ist KI nicht erlaubt.
+
+00:00:44.560 --> 00:00:49.302
+Begründen Sie jede Regel kurz mit dem Lernziel, dann wird sie eher akzeptiert.
+
+00:00:50.402 --> 00:00:52.678
+So bringen Sie die Regeln in den Kurs.
+
+00:00:52.678 --> 00:00:53.157
+Erstens:
+
+00:00:53.157 --> 00:00:59.806
+Öffnen Sie den Kurseditor und fügen Sie direkt unter der Willkommensseite einen Kursbaustein vom Typ Seite ein.
+
+00:00:59.806 --> 00:01:00.345
+Zweitens:
+
+00:01:00.345 --> 00:01:04.778
+Vergeben Sie einen eindeutigen Titel, etwa KI-Regeln dieser Veranstaltung.
+
+00:01:04.778 --> 00:01:05.317
+Drittens:
+
+00:01:05.317 --> 00:01:07.653
+Fügen Sie den Text mit der Tabelle ein.
+
+00:01:07.653 --> 00:01:15.919
+Im Lernpfad stellen Sie die Durchführung auf obligatorisch und wählen als Erledigungskriterium Bestätigung durch Benutzerin oder Benutzer.
+
+00:01:15.919 --> 00:01:16.459
+Viertens:
+
+00:01:16.459 --> 00:01:18.136
+Klicken Sie auf Publizieren.
+
+00:01:18.136 --> 00:01:21.610
+Die Bezeichnungen können je nach Version leicht abweichen.
+
+00:01:22.710 --> 00:01:26.055
+Die Regeln gehören auch in die Eigenständigkeitserklärung.
+
+00:01:26.055 --> 00:01:34.589
+Ergänzen Sie, welche Werkzeuge zu welchem Zweck erlaubt sind, und dass Studierende ihre Nutzung dokumentieren, etwa mit Werkzeug, Datum und Prompts.
+
+00:01:34.589 --> 00:01:38.914
+Stellen Sie klar, dass Studierende für alle Inhalte verantwortlich bleiben.
+
+00:01:38.914 --> 00:01:39.952
+Beachten Sie aber:
+
+00:01:39.952 --> 00:01:42.778
+Die Prüfungsordnung Ihrer Hochschule hat Vorrang.
+
+00:01:42.778 --> 00:01:44.969
+KI-Detektoren taugen nicht als Beweis.
+
+00:01:44.969 --> 00:01:50.736
+Und niemand darf verpflichtet werden, ein privates Konto bei einem kommerziellen Anbieter anzulegen.
+
+00:01:51.836 --> 00:01:52.647
+Zum Mitnehmen:
+
+00:01:52.647 --> 00:02:01.563
+Gute KI-Regeln unterscheiden nach Phasen, sind mit dem Lernziel begründet und stehen gut sichtbar im Kurs, idealerweise als Pflichtseite gleich am Anfang.
+
+00:02:01.563 --> 00:02:04.458
+Passen Sie dazu die Eigenständigkeitserklärung an.
+
+00:02:04.458 --> 00:02:07.526
+Im nächsten Nugget nutzen Sie KI selbst als Lehrende:
+
+00:02:07.526 --> 00:02:11.116
+Sie erstellen Quizfragen mit KI und bringen sie nach OpenOLAT.

@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.812
+Willkommen zum ersten Nugget im Bereich OpenOLAT-Kursaufbau.
+
+00:00:03.812 --> 00:00:08.117
+Bevor Sie den ersten Baustein anlegen, treffen Sie eine Grundsatzentscheidung:
+
+00:00:08.117 --> 00:00:11.539
+Soll Ihr Kurs ein Lernpfad werden oder ein herkömmlicher Kurs?
+
+00:00:11.539 --> 00:00:20.260
+In den nächsten Minuten vergleichen wir beide Varianten, Sie bekommen eine einfache Entscheidungshilfe, und Sie sehen, wo Sie die Auswahl in OpenOLAT treffen.
+
+00:00:21.360 --> 00:00:24.087
+Der Lernpfad führt Studierende durch den Kurs.
+
+00:00:24.087 --> 00:00:26.517
+Die Studierenden sehen ihren Fortschritt.
+
+00:00:26.517 --> 00:00:29.481
+Es gibt auch eine Variante ohne feste Reihenfolge.
+
+00:00:29.481 --> 00:00:36.476
+Für jeden Baustein legen Sie fest, ob er obligatorisch ist, wann er freigeschaltet wird und wann er als erledigt gilt.
+
+00:00:36.476 --> 00:00:39.025
+Der herkömmliche Kurs ist frei navigierbar.
+
+00:00:39.025 --> 00:00:42.879
+Wer was wann sieht, steuern Sie dort über Regeln und Bedingungen.
+
+00:00:42.879 --> 00:00:47.384
+Das ist sehr flexibel, erfordert aber mehr Konfiguration und mehr Erfahrung.
+
+00:00:48.484 --> 00:00:49.337
+Fragen Sie sich:
+
+00:00:49.337 --> 00:00:54.936
+Sollen Studierende Schritt für Schritt durch Einheiten gehen, und wollen Sie Fortschritt sichtbar machen?
+
+00:00:54.936 --> 00:00:57.069
+Dann ist der Lernpfad die richtige Wahl.
+
+00:00:57.069 --> 00:01:02.935
+Haben Sie dagegen einen bestehenden Kurs mit vielen Sonderregeln, kann der herkömmliche Kurs sinnvoll bleiben.
+
+00:01:02.935 --> 00:01:05.174
+Für neue Kurse empfehlen wir den Lernpfad.
+
+00:01:05.174 --> 00:01:09.760
+Er ist für Studierende übersichtlicher und für Sie mit weniger Regelaufwand verbunden.
+
+00:01:10.860 --> 00:01:12.822
+So gehen Sie typischerweise vor.
+
+00:01:12.822 --> 00:01:13.313
+Erstens:
+
+00:01:13.313 --> 00:01:17.544
+Öffnen Sie den Autorenbereich und wählen Sie Erstellen und dann Kurs.
+
+00:01:17.544 --> 00:01:18.096
+Zweitens:
+
+00:01:18.096 --> 00:01:20.672
+Vergeben Sie einen aussagekräftigen Titel.
+
+00:01:20.672 --> 00:01:21.224
+Drittens:
+
+00:01:21.224 --> 00:01:23.677
+Wählen Sie beim Kursdesign Mit Lernpfad.
+
+00:01:23.677 --> 00:01:29.748
+Die Variante Mit Lernfortschritt ist ebenfalls ein Lernpfadkurs, allerdings ohne feste Reihenfolge.
+
+00:01:29.748 --> 00:01:32.385
+Klassisch steht für den herkömmlichen Kurs.
+
+00:01:32.385 --> 00:01:32.937
+Viertens:
+
+00:01:32.937 --> 00:01:34.532
+Klicken Sie auf Erstellen.
+
+00:01:34.532 --> 00:01:36.617
+Danach öffnet sich der Kurseditor.
+
+00:01:36.617 --> 00:01:41.584
+Die genauen Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+
+00:01:42.684 --> 00:01:43.485
+Zum Mitnehmen:
+
+00:01:43.485 --> 00:01:47.492
+Die Kursart ist eine Grundsatzentscheidung, die Sie am Anfang treffen.
+
+00:01:47.492 --> 00:01:49.495
+Im Zweifel wählen Sie den Lernpfad.
+
+00:01:49.495 --> 00:01:53.845
+Er führt Ihre Studierenden durch den Kurs und spart Ihnen viel Regelaufwand.
+
+00:01:53.845 --> 00:01:59.626
+Im nächsten Nugget füllen wir den neuen Kurs mit Leben und legen die Kursstruktur Woche für Woche an.

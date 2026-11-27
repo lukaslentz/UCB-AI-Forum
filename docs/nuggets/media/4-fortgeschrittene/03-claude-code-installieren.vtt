@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.186
+Willkommen zu diesem Nugget.
+
+00:00:02.186 --> 00:00:04.776
+Claude Code ist ein KI-Agent von Anthropic.
+
+00:00:04.776 --> 00:00:10.377
+Er beantwortet nicht nur Fragen, sondern erledigt Aufgaben in einem Ordner auf Ihrem Rechner.
+
+00:00:10.377 --> 00:00:13.749
+In diesem Nugget installieren wir Claude Code gemeinsam.
+
+00:00:13.749 --> 00:00:19.290
+Sie brauchen dafür keine Programmierkenntnisse, nur ein Terminal und etwa zehn Minuten Zeit.
+
+00:00:19.290 --> 00:00:22.542
+Am Ende läuft der Agent in einem eigenen Übungsordner.
+
+00:00:23.642 --> 00:00:24.664
+Zwei Dinge vorab.
+
+00:00:24.664 --> 00:00:32.541
+Sie brauchen einen Zugang, entweder ein kostenpflichtiges Claude-Abo, Pro oder höher, oder ein Konto mit Abrechnung nach Verbrauch.
+
+00:00:32.541 --> 00:00:34.285
+Dann öffnen Sie das Terminal.
+
+00:00:34.285 --> 00:00:37.532
+Unter Windows suchen Sie im Startmenü nach PowerShell.
+
+00:00:37.532 --> 00:00:41.501
+Auf dem Mac drücken Sie Command und Leertaste und tippen Terminal.
+
+00:00:41.501 --> 00:00:44.207
+Unter Linux hilft meist Steuerung, Alt und T.
+
+00:00:44.207 --> 00:00:44.928
+Und wichtig:
+
+00:00:44.928 --> 00:00:49.378
+Arbeiten Sie nur mit eigenen Übungsmaterialien, nie mit Studierendendaten.
+
+00:00:50.478 --> 00:00:51.814
+Jetzt die Installation.
+
+00:00:51.814 --> 00:00:52.279
+Erstens:
+
+00:00:52.279 --> 00:01:00.644
+Kopieren Sie den Installationsbefehl für Ihr Betriebssystem aus der offiziellen Anleitung, fügen Sie ihn ins Terminal ein und drücken Sie Enter.
+
+00:01:00.644 --> 00:01:05.175
+Für Windows gibt es einen eigenen Befehl, für Mac und Linux einen gemeinsamen.
+
+00:01:05.175 --> 00:01:05.698
+Zweitens:
+
+00:01:05.698 --> 00:01:08.544
+Schließen Sie das Terminal und öffnen Sie es neu.
+
+00:01:08.544 --> 00:01:11.855
+Tippen Sie dann den Befehl claude mit dem Zusatz version.
+
+00:01:11.855 --> 00:01:14.760
+Erscheint eine Versionsnummer, hat alles geklappt.
+
+00:01:15.860 --> 00:01:19.537
+Nun tippen Sie drei kurze Befehle, wie auf der Folie gezeigt.
+
+00:01:19.537 --> 00:01:25.986
+Der erste legt einen Übungsordner an, der zweite wechselt in diesen Ordner, der dritte startet Claude Code.
+
+00:01:25.986 --> 00:01:33.701
+Beim ersten Start fragt Claude Code im Terminal nach der Darstellung und der Anmeldeart, also Claude-Abo oder Anthropic Console.
+
+00:01:33.701 --> 00:01:37.077
+Danach öffnet sich der Browser, dort melden Sie sich an.
+
+00:01:37.077 --> 00:01:40.512
+Danach fragt Claude Code, ob Sie diesem Ordner vertrauen.
+
+00:01:40.512 --> 00:01:43.767
+Bestätigen Sie das, es ist ja Ihr leerer Übungsordner.
+
+00:01:43.767 --> 00:01:46.540
+Sehen Sie ein Eingabefeld, sind Sie startklar.
+
+00:01:47.640 --> 00:01:48.458
+Zum Mitnehmen:
+
+00:01:48.458 --> 00:01:53.483
+Installieren, Terminal neu öffnen, Version prüfen und im eigenen Übungsordner starten.
+
+00:01:53.483 --> 00:01:54.768
+Mehr braucht es nicht.
+
+00:01:54.768 --> 00:02:02.364
+Falls der Befehl claude nicht gefunden wird, öffnen Sie das Terminal noch einmal neu oder schauen Sie in die offizielle Anleitung.
+
+00:02:02.364 --> 00:02:06.279
+Im nächsten Nugget geben wir dem Agenten seine erste echte Aufgabe:
+
+00:02:06.279 --> 00:02:10.486
+Agentisch arbeiten, also Ziel beschreiben, Plan prüfen, Ergebnis prüfen.

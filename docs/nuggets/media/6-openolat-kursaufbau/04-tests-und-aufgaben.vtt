@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.938
+Willkommen zum vierten Nugget im Bereich OpenOLAT-Kursaufbau.
+
+00:00:03.938 --> 00:00:08.052
+Hier geht es um die Bausteine, bei denen Studierende selbst aktiv werden:
+
+00:00:08.052 --> 00:00:09.123
+Tests und Aufgaben.
+
+00:00:09.123 --> 00:00:21.860
+Sie erfahren, wann Sie einen Selbsttest und wann einen Test einsetzen, wie Sie eine Aufgabe mit Abgabe und Bewertung einrichten, wo die KI-Regel hingehört und wie Sie im Lernpfad festlegen, wann ein Baustein als erledigt gilt.
+
+00:00:22.960 --> 00:00:27.327
+Selbsttest und Test sehen ähnlich aus, haben aber unterschiedliche Zwecke.
+
+00:00:27.327 --> 00:00:29.098
+Der Selbsttest dient dem Üben.
+
+00:00:29.098 --> 00:00:33.819
+Studierende können ihn beliebig oft wiederholen und erhalten sofort Rückmeldung.
+
+00:00:33.819 --> 00:00:36.239
+Der Test dient der Leistungsfeststellung.
+
+00:00:36.239 --> 00:00:42.967
+Hier legen Sie Versuche, Zeitbegrenzung und Bestehensgrenze fest, und die Ergebnisse landen im Bewertungswerkzeug.
+
+00:00:42.967 --> 00:00:45.918
+Beide greifen auf einen Test als Lernressource zu.
+
+00:00:45.918 --> 00:00:48.456
+Fragen pflegen Sie am besten im Fragenpool.
+
+00:00:49.556 --> 00:00:54.939
+Bei der Aufgabe schreiben Sie zunächst eine klare Aufgabenstellung mit Bewertungskriterien.
+
+00:00:54.939 --> 00:00:55.707
+Ganz wichtig:
+
+00:00:55.707 --> 00:01:01.031
+Die KI-Regel gehört direkt in die Aufgabenstellung, nicht nur in ein allgemeines Dokument.
+
+00:01:01.031 --> 00:01:05.704
+Formulieren Sie konkret, was erlaubt ist und wie die Nutzung dokumentiert wird.
+
+00:01:05.704 --> 00:01:08.661
+Dann legen Sie Abgabefrist und Bewertungsart fest.
+
+00:01:08.661 --> 00:01:12.328
+Zum Schluss geben Sie Rückmeldung, schriftlich oder als Datei.
+
+00:01:12.328 --> 00:01:14.339
+Und denken Sie an den Datenschutz:
+
+00:01:14.339 --> 00:01:16.942
+Abgaben gehören nicht in externe KI-Dienste.
+
+00:01:18.042 --> 00:01:21.954
+So legen Sie typischerweise fest, wann ein Baustein erledigt ist.
+
+00:01:21.954 --> 00:01:22.435
+Erstens:
+
+00:01:22.435 --> 00:01:27.009
+Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Bereich Lernpfad.
+
+00:01:27.009 --> 00:01:27.551
+Zweitens:
+
+00:01:27.551 --> 00:01:31.944
+Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist.
+
+00:01:31.944 --> 00:01:32.485
+Drittens:
+
+00:01:32.485 --> 00:01:40.429
+Wählen Sie das Erledigungskriterium, etwa Bestanden, wenn Sie die Aufgabe bewerten, oder Bestätigung durch Benutzerin oder Benutzer.
+
+00:01:40.429 --> 00:01:40.971
+Viertens:
+
+00:01:40.971 --> 00:01:46.508
+Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis, speichern Sie und publizieren Sie.
+
+00:01:46.508 --> 00:01:50.660
+Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+
+00:01:51.760 --> 00:01:52.627
+Zum Mitnehmen:
+
+00:01:52.627 --> 00:01:55.849
+Der Selbsttest ist zum Üben da, der Test zum Prüfen.
+
+00:01:55.849 --> 00:02:01.116
+Jede Aufgabe sagt klar, was mit KI erlaubt ist und wie die Nutzung dokumentiert wird.
+
+00:02:01.116 --> 00:02:05.329
+Und im Lernpfad legen Sie fest, wann ein Baustein als erledigt gilt.
+
+00:02:05.329 --> 00:02:08.737
+Im nächsten Nugget bringen wir Studierende in den Kurs:
+
+00:02:08.737 --> 00:02:10.782
+Mitglieder, Gruppen und Freigabe.

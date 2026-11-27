@@ -1,0 +1,16 @@
+{
+ "video": "05-kurse-wiederverwenden-oer.mp4",
+ "vtt": "05-kurse-wiederverwenden-oer.vtt",
+ "dauer": 119.90322,
+ "hash": "8fb14316cb78",
+ "titel": "Kurse wiederverwenden und als OER teilen",
+ "beschreibung": "Kurse kopieren, exportieren und mit offener Lizenz ohne personenbezogene Daten teilen.",
+ "folien": 5,
+ "skript": [
+  "Willkommen zum letzten Nugget dieser Reihe. Ein gut gebauter Kurs steckt voller Arbeit, und es wäre schade, ihn nach einem Semester liegen zu lassen. Sie erfahren, wie Sie einen Kurs für das nächste Semester kopieren, wie Sie ihn exportieren und worauf Sie achten, wenn Sie ihn als offenes Bildungsmaterial mit Kolleginnen und Kollegen teilen.",
+  "Es gibt zwei Wege. Kopieren nutzen Sie für das nächste Semester. Inhalte und Struktur bleiben erhalten, die Teilnehmenden werden nicht übernommen, und Sie passen nur Termine und Details an. Exportieren erzeugt eine Archivdatei, die andere Lehrende in ihr eigenes OpenOLAT importieren können. Tests sind in OpenOLAT ohnehin eigene Lernressourcen, und Fragen pflegen Sie im Fragenpool. Dann können Sie sie in mehreren Kursen verwenden und gezielt teilen.",
+  "So gehen Sie typischerweise vor. Erstens: Öffnen Sie im Autorenbereich Ihren Kurs. Zweitens: Wählen Sie im Administrationsmenü Kopieren oder Inhalt exportieren. Drittens: Beim Kopieren vergeben Sie einen neuen Titel mit dem passenden Semester. Viertens: Beim Export laden Sie die Archivdatei herunter. Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken. Die Menüpunkte können je nach Version etwas anders heißen.",
+  "Für das Teilen als offenes Bildungsmaterial gilt eine kurze Checkliste. Geben Sie eine Lizenz an, zum Beispiel Creative Commons Namensnennung in Version 4. Teilen Sie nur Material, an dem Sie die Rechte haben. Entfernen Sie alle personenbezogenen Daten wie Namen, Forenbeiträge und Abgaben. Legen Sie offen, wo KI geholfen hat. Und dann teilen Sie Ihren Kurs im Forum dieser Seite im Bereich Dateien und Material.",
+  "Zum Mitnehmen: Gute Lehre wird besser, wenn man sie teilt, offen lizenziert, ohne personenbezogene Daten und mit einem ehrlichen Hinweis auf den Einsatz von KI. Damit sind Sie am Ende dieser Nugget-Reihe angekommen. Vielen Dank fürs Mitmachen. Erzählen Sie uns im Forum, was bei Ihnen funktioniert hat und was nicht. Wir freuen uns auf den Austausch."
+ ]
+}

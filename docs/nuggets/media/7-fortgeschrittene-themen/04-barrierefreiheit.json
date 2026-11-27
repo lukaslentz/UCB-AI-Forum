@@ -1,0 +1,16 @@
+{
+ "video": "04-barrierefreiheit.mp4",
+ "vtt": "04-barrierefreiheit.vtt",
+ "dauer": 123.833008,
+ "hash": "159b44af2f7d",
+ "titel": "Barrierefreie Kurse",
+ "beschreibung": "Untertitel, Alternativtexte, strukturierte PDFs und Kontraste – mit KI als geprüfter Hilfe.",
+ "folien": 5,
+ "skript": [
+  "Willkommen zu diesem Nugget. Barrierefreiheit hilft nicht nur Studierenden mit Behinderungen. Untertitel nutzen auch alle, die in der Bahn lernen, und klar strukturierte Dokumente lesen sich für jeden leichter. Sie lernen vier Grundregeln kennen und sehen, wie KI Ihnen bei Alternativtexten und Untertiteln Arbeit abnimmt, wenn Sie das Ergebnis prüfen.",
+  "Vier Grundregeln decken schon viel ab. Erstens: Videos bekommen Untertitel oder ein Transkript. Zweitens: Bilder und Grafiken bekommen einen Alternativtext, der den Inhalt beschreibt, nicht nur das Wort Abbildung. Drittens: Dokumente brauchen echte Überschriften und eine sinnvolle Lesereihenfolge, damit Screenreader sie vorlesen können. Viertens: Achten Sie auf ausreichenden Kontrast und auf Linktexte, die sagen, wohin der Link führt, statt nur hier klicken.",
+  "Ein Beispiel. Erstens: Sie laden eine eigene Grafik in einen freigegebenen KI-Dienst und bitten um einen Alternativtext von höchstens zwei Sätzen, der die zentrale Aussage nennt. Zweitens: Die KI liefert einen Entwurf. Drittens prüfen Sie: Stimmt die Aussage fachlich, fehlt etwas Wichtiges? Bei Untertiteln funktioniert es ähnlich. Automatische Spracherkennung erzeugt einen Entwurf, Fachbegriffe und Namen korrigieren Sie selbst.",
+  "In OpenOLAT setzen Sie das so um. Wenn Sie im Editor ein Bild einfügen, füllen Sie das Feld für den Alternativtext aus. Videos binden Sie am besten über die Medienplattform Ihrer Hochschule ein, dort lassen sich Untertitel oft direkt verwalten. Dokumente strukturieren Sie schon in der Textverarbeitung mit Formatvorlagen und exportieren sie dann. Zum Schluss klicken Sie den Kurs mit einem Testkonto durch, idealerweise auch einmal mit einem Screenreader.",
+  "Zum Mitnehmen: Barrierefreiheit ist gute Qualität für alle Studierenden. KI kann Ihnen bei Alternativtexten und Untertiteln viel Arbeit abnehmen, prüfen müssen Sie die Entwürfe aber selbst. Im nächsten und letzten Nugget dieser Reihe geht es darum, wie Sie Ihren fertigen Kurs wiederverwenden und als offene Bildungsmaterialien mit anderen teilen."
+ ]
+}

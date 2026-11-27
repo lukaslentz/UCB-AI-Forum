@@ -1,0 +1,16 @@
+{
+ "video": "03-kurs-anlegen.mp4",
+ "vtt": "03-kurs-anlegen.vtt",
+ "dauer": 119.303039,
+ "hash": "02d870407d78",
+ "titel": "Einen Kurs anlegen",
+ "beschreibung": "Im Autorenbereich in wenigen Schritten einen neuen Kurs erstellen und den passenden Kurstyp wählen.",
+ "folien": 5,
+ "skript": [
+  "In diesem Nugget legen Sie Ihren ersten eigenen Kurs in OpenOLAT an. Sie sehen, wo Sie dafür hinklicken, welche Angaben nötig sind und welchen Kurstyp Sie wählen sollten. Danach haben Sie einen leeren Kurs, den Sie im nächsten Schritt mit Inhalten füllen können. Sie brauchen dafür nur wenige Minuten.",
+  "Bevor Sie klicken, lohnen sich vier kurze Fragen. Haben Sie Autorenrechte? Ohne diese fehlt der Autorenbereich. Gibt es eine Kursvorlage Ihrer Hochschule oder Ihres Fachbereichs? Dann sparen Sie viel Arbeit. Wählen Sie einen eindeutigen Titel mit Veranstaltung und Semester, damit Studierende den Kurs sicher finden. Und überlegen Sie, welches Kursdesign passt. Dazu gleich mehr.",
+  "So geht es typischerweise. Erstens: Öffnen Sie den Autorenbereich. Zweitens: Klicken Sie auf Erstellen und wählen Sie Kurs. Drittens: Geben Sie einen Titel ein, zum Beispiel Einführung in die Statistik mit dem Semester. Viertens: Wählen Sie das Kursdesign, zum Beispiel mit Lernpfad. Fünftens: Bestätigen Sie mit Erstellen. Anschließend öffnet sich der neue Kurs. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.",
+  "OpenOLAT kennt zwei grundlegende Kurstypen. Der Lernpfadkurs führt Studierende durch eine Reihenfolge, zeigt den Fortschritt an und erlaubt Termine und Erledigungskriterien je Baustein. Der herkömmliche Kurs ist frei navigierbar. Sichtbarkeit und Zugang steuern Sie dort über Regeln. Für neue Kurse empfehlen wir den Lernpfadkurs, weil er übersichtlicher ist. In neueren Versionen heißt diese Auswahl Kursdesign, der herkömmliche Kurs heißt dort Klassisch.",
+  "Zum Mitnehmen: Ein neu angelegter Kurs ist zunächst leer und steht im Kursstatus Vorbereitung, ist also für Studierende nicht sichtbar. Sie können ihn also in aller Ruhe aufbauen, ausprobieren und umbauen, ohne dass jemand eine halbfertige Fassung zu sehen bekommt. Wie Sie Inhalte hinzufügen und Änderungen sichtbar machen, zeigt das nächste Nugget: Kurseditor und Publizieren."
+ ]
+}

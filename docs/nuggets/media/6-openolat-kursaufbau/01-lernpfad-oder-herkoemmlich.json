@@ -1,0 +1,16 @@
+{
+ "video": "01-lernpfad-oder-herkoemmlich.mp4",
+ "vtt": "01-lernpfad-oder-herkoemmlich.vtt",
+ "dauer": 120.68322,
+ "hash": "a94117ebffdf",
+ "titel": "Lernpfad oder herkömmlicher Kurs?",
+ "beschreibung": "Die erste Entscheidung beim Kursanlegen in OpenOLAT – und warum meist der Lernpfad passt.",
+ "folien": 5,
+ "skript": [
+  "Willkommen zum ersten Nugget im Bereich OpenOLAT-Kursaufbau. Bevor Sie den ersten Baustein anlegen, treffen Sie eine Grundsatzentscheidung: Soll Ihr Kurs ein Lernpfad werden oder ein herkömmlicher Kurs? In den nächsten Minuten vergleichen wir beide Varianten, Sie bekommen eine einfache Entscheidungshilfe, und Sie sehen, wo Sie die Auswahl in OpenOLAT treffen.",
+  "Der Lernpfad führt Studierende durch den Kurs. Die Studierenden sehen ihren Fortschritt. Es gibt auch eine Variante ohne feste Reihenfolge. Für jeden Baustein legen Sie fest, ob er obligatorisch ist, wann er freigeschaltet wird und wann er als erledigt gilt. Der herkömmliche Kurs ist frei navigierbar. Wer was wann sieht, steuern Sie dort über Regeln und Bedingungen. Das ist sehr flexibel, erfordert aber mehr Konfiguration und mehr Erfahrung.",
+  "Fragen Sie sich: Sollen Studierende Schritt für Schritt durch Einheiten gehen, und wollen Sie Fortschritt sichtbar machen? Dann ist der Lernpfad die richtige Wahl. Haben Sie dagegen einen bestehenden Kurs mit vielen Sonderregeln, kann der herkömmliche Kurs sinnvoll bleiben. Für neue Kurse empfehlen wir den Lernpfad. Er ist für Studierende übersichtlicher und für Sie mit weniger Regelaufwand verbunden.",
+  "So gehen Sie typischerweise vor. Erstens: Öffnen Sie den Autorenbereich und wählen Sie Erstellen und dann Kurs. Zweitens: Vergeben Sie einen aussagekräftigen Titel. Drittens: Wählen Sie beim Kursdesign Mit Lernpfad. Die Variante Mit Lernfortschritt ist ebenfalls ein Lernpfadkurs, allerdings ohne feste Reihenfolge. Klassisch steht für den herkömmlichen Kurs. Viertens: Klicken Sie auf Erstellen. Danach öffnet sich der Kurseditor. Die genauen Bezeichnungen können je nach Version und Hochschule leicht abweichen.",
+  "Zum Mitnehmen: Die Kursart ist eine Grundsatzentscheidung, die Sie am Anfang treffen. Im Zweifel wählen Sie den Lernpfad. Er führt Ihre Studierenden durch den Kurs und spart Ihnen viel Regelaufwand. Im nächsten Nugget füllen wir den neuen Kurs mit Leben und legen die Kursstruktur Woche für Woche an."
+ ]
+}

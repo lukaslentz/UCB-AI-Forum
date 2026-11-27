@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.170
+Willkommen zu diesem Nugget.
+
+00:00:02.170 --> 00:00:08.791
+Gute Quizfragen zu schreiben kostet Zeit, besonders die falschen Antwortoptionen, die sogenannten Distraktoren.
+
+00:00:08.791 --> 00:00:10.938
+Hier kann KI viel Vorarbeit leisten.
+
+00:00:10.938 --> 00:00:19.170
+Sie sehen, wie ein guter Prompt aussieht, worauf Sie bei der fachlichen Prüfung achten und wie die Fragen anschließend in OpenOLAT landen.
+
+00:00:20.270 --> 00:00:25.223
+Ein guter Prompt nennt Rolle, Fach und Niveau, die Aufgabe und das gewünschte Format.
+
+00:00:25.223 --> 00:00:31.109
+Entscheidend ist der Hinweis, dass die falschen Antworten typische Fehlvorstellungen abbilden sollen.
+
+00:00:31.109 --> 00:00:34.664
+Sonst entstehen Distraktoren, die offensichtlich falsch sind.
+
+00:00:34.664 --> 00:00:37.869
+Lassen Sie sich zu jeder Antwort eine Begründung geben.
+
+00:00:37.869 --> 00:00:42.356
+Das erleichtert die Prüfung und liefert gleich Feedbacktexte für Studierende.
+
+00:00:42.356 --> 00:00:46.552
+Verwenden Sie nur eigene Materialien, keine geschützten Lehrbuchkapitel.
+
+00:00:47.652 --> 00:00:49.684
+Jetzt kommt der wichtigste Schritt.
+
+00:00:49.684 --> 00:00:51.484
+Prüfen Sie jede einzelne Frage.
+
+00:00:51.484 --> 00:00:57.348
+Ist die richtige Antwort wirklich eindeutig richtig, und sind die falschen Antworten wirklich falsch?
+
+00:00:57.348 --> 00:00:59.206
+KI erzeugt hier gern Grenzfälle.
+
+00:00:59.206 --> 00:01:01.180
+Passt die Frage zu Ihrem Lernziel?
+
+00:01:01.180 --> 00:01:05.708
+Verrät sich die richtige Antwort, weil sie länger oder genauer formuliert ist?
+
+00:01:05.708 --> 00:01:11.340
+Am besten testen Sie die Fragen zuerst als Selbsttest, bevor sie in eine bewertete Prüfung gehen.
+
+00:01:12.440 --> 00:01:14.563
+So kommen die Fragen nach OpenOLAT.
+
+00:01:14.563 --> 00:01:15.048
+Erstens:
+
+00:01:15.048 --> 00:01:17.960
+Öffnen Sie den Fragenpool und dort Meine Fragen.
+
+00:01:17.960 --> 00:01:18.506
+Zweitens:
+
+00:01:18.506 --> 00:01:19.901
+Klicken Sie auf Import.
+
+00:01:19.901 --> 00:01:28.029
+Typische Wege sind eine gepackte Archivdatei im Austauschformat QTI oder der Excelimport per Kopieren und Einfügen nach einer Vorlage.
+
+00:01:28.029 --> 00:01:32.700
+Lassen Sie die KI die Fragen gleich als Tabelle nach dieser Vorlage ausgeben.
+
+00:01:32.700 --> 00:01:33.246
+Drittens:
+
+00:01:33.246 --> 00:01:38.342
+Bei wenigen Fragen klicken Sie auf Frage erstellen und fügen den geprüften Text ein.
+
+00:01:38.342 --> 00:01:38.887
+Viertens:
+
+00:01:38.887 --> 00:01:42.648
+Stellen Sie die Fragen zu einem Test oder Selbsttest zusammen.
+
+00:01:42.648 --> 00:01:45.742
+Die Bezeichnungen können je nach Version abweichen.
+
+00:01:46.842 --> 00:01:47.673
+Zum Mitnehmen:
+
+00:01:47.673 --> 00:01:53.372
+KI liefert in wenigen Minuten brauchbare Entwürfe für Quizfragen samt Distraktoren und Feedback.
+
+00:01:53.372 --> 00:02:00.495
+Neuere OpenOLAT-Versionen bieten im Fragenpool auch die Funktion KI Fragen, sofern Ihre Hochschule sie eingerichtet hat.
+
+00:02:00.495 --> 00:02:05.837
+Auch diese Fragen prüfen Sie fachlich, denn die Qualität entsteht erst durch Ihre Prüfung.
+
+00:02:05.837 --> 00:02:09.933
+Im nächsten Nugget geht es darum, was Sie aus den Ergebnissen lernen:
+
+00:02:09.933 --> 00:02:12.664
+Bewertungswerkzeug und Lernfortschritt nutzen.

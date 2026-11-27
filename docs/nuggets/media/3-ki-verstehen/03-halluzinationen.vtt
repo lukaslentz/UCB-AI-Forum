@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:01.994
+Willkommen zu diesem Nugget.
+
+00:00:01.994 --> 00:00:07.917
+Sprachmodelle formulieren fast immer flüssig und selbstbewusst, auch dann, wenn der Inhalt schlicht falsch ist.
+
+00:00:07.917 --> 00:00:09.891
+Man spricht dann von Halluzinationen.
+
+00:00:09.891 --> 00:00:18.802
+In diesem Nugget sehen Sie, woher sie kommen, an welchem typischen Beispiel man sie erkennt und mit welchen einfachen Strategien Sie sich im Lehralltag davor schützen.
+
+00:00:19.902 --> 00:00:21.059
+Warum passiert das?
+
+00:00:21.059 --> 00:00:25.382
+Ein Sprachmodell erzeugt Text, der wahrscheinlich und plausibel klingt.
+
+00:00:25.382 --> 00:00:28.244
+Ob er stimmt, prüft es dabei nicht automatisch.
+
+00:00:28.244 --> 00:00:34.760
+Es hat auch keinen eingebauten Schalter, der sicheres Wissen von bloß gut klingenden Formulierungen trennt.
+
+00:00:34.760 --> 00:00:35.491
+Hinzu kommt:
+
+00:00:35.491 --> 00:00:38.657
+Das Wissen aus dem Training endet an einem Stichtag.
+
+00:00:38.657 --> 00:00:45.416
+Besonders anfällig sind genaue Zahlen, wörtliche Zitate, Personennamen und Themen, über die es wenig Text gibt.
+
+00:00:46.516 --> 00:00:49.448
+Das bekannteste Beispiel sind erfundene Quellen.
+
+00:00:49.448 --> 00:00:49.937
+Erstens:
+
+00:00:49.937 --> 00:00:52.442
+Sie bitten um Studien zu einem Fachthema.
+
+00:00:52.442 --> 00:00:52.991
+Zweitens:
+
+00:00:52.991 --> 00:00:57.879
+Sie erhalten Angaben mit Autorennamen, Jahr, Zeitschrift, Heft und Seitenzahlen.
+
+00:00:57.879 --> 00:00:59.345
+Alles sieht korrekt aus.
+
+00:00:59.345 --> 00:00:59.895
+Drittens:
+
+00:00:59.895 --> 00:01:05.332
+Bei der Suche im Bibliothekskatalog stellt sich heraus, dass der Artikel nicht existiert.
+
+00:01:05.332 --> 00:01:10.768
+Manchmal gibt es die Autoren oder die Zeitschrift wirklich, nur der Artikel ist erfunden.
+
+00:01:10.768 --> 00:01:14.556
+Gerade diese Mischung macht solche Fehler so schwer erkennbar.
+
+00:01:15.656 --> 00:01:16.252
+Was hilft?
+
+00:01:16.252 --> 00:01:21.083
+Prüfen Sie Quellen immer am Original, also im Katalog oder über die Verlagsseite.
+
+00:01:21.083 --> 00:01:25.436
+Gleichen Sie Zahlen und Zitate ab, und nutzen Sie Ihr eigenes Fachwissen.
+
+00:01:25.436 --> 00:01:31.519
+Vorbeugend hilft es, wenn das Modell im Web suchen oder in Ihren eigenen Dokumenten nachschlagen kann.
+
+00:01:31.519 --> 00:01:34.799
+Bitten Sie es außerdem, Unsicherheit offen zu benennen.
+
+00:01:34.799 --> 00:01:35.634
+Aber Vorsicht:
+
+00:01:35.634 --> 00:01:39.271
+Auch mit Websuche können Inhalte falsch wiedergegeben werden.
+
+00:01:39.271 --> 00:01:41.776
+Das Risiko sinkt, verschwindet aber nicht.
+
+00:01:42.876 --> 00:01:43.620
+Zum Mitnehmen:
+
+00:01:43.620 --> 00:01:46.594
+Flüssige Formulierungen sind kein Beleg für Richtigkeit.
+
+00:01:46.594 --> 00:01:53.180
+Je überzeugender eine Angabe klingt und je wichtiger sie für Sie ist, desto sorgfältiger sollten Sie sie am Original prüfen.
+
+00:01:53.180 --> 00:01:56.845
+Das ist übrigens auch eine wertvolle Kompetenz für Ihre Studierenden.
+
+00:01:56.845 --> 00:02:02.315
+Im nächsten Nugget geht es um eine weitere Schwäche von Sprachmodellen, die weniger offensichtlich ist:
+
+00:02:02.315 --> 00:02:05.130
+Verzerrungen, also Bias, und die Frage nach Fairness.

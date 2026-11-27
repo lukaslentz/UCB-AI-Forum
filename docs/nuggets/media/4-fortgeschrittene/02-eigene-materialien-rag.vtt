@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.068
+Willkommen zu diesem Nugget.
+
+00:00:02.068 --> 00:00:06.547
+Ein Chatbot kennt Ihr Skript, Ihr Modulhandbuch oder Ihre Folien zunächst nicht.
+
+00:00:06.547 --> 00:00:09.179
+Sie können ihm diese Materialien aber mitgeben.
+
+00:00:09.179 --> 00:00:18.418
+In den nächsten Minuten erfahren Sie, wie das grundsätzlich funktioniert, wie Sie es praktisch nutzen und wo die Grenzen liegen, sowohl technisch als auch rechtlich.
+
+00:00:19.518 --> 00:00:23.889
+Das Prinzip dahinter heißt Retrieval Augmented Generation, auf Deutsch etwa:
+
+00:00:23.889 --> 00:00:26.074
+Erzeugung mit vorherigem Nachschlagen.
+
+00:00:26.074 --> 00:00:29.928
+Erstens werden Ihre Dokumente hochgeladen und durchsuchbar gemacht.
+
+00:00:29.928 --> 00:00:34.126
+Zweitens sucht das System zu jeder Frage die passenden Abschnitte heraus.
+
+00:00:34.126 --> 00:00:38.267
+Drittens formuliert das Sprachmodell seine Antwort auf dieser Grundlage.
+
+00:00:38.267 --> 00:00:42.810
+Bei kurzen Dokumenten lesen manche Dienste auch einfach das ganze Dokument mit.
+
+00:00:43.910 --> 00:00:44.686
+Ein Beispiel.
+
+00:00:44.686 --> 00:00:45.163
+Erstens:
+
+00:00:45.163 --> 00:00:48.803
+Laden Sie in einem Projekt Ihr eigenes Skript als Datei hoch.
+
+00:00:48.803 --> 00:00:49.340
+Zweitens:
+
+00:00:49.340 --> 00:00:51.189
+Geben Sie eine klare Anweisung.
+
+00:00:51.189 --> 00:00:58.588
+Das Modell soll nur auf Basis des Skripts antworten, den Abschnitt nennen und offen sagen, wenn etwas nicht im Skript steht.
+
+00:00:58.588 --> 00:00:59.125
+Drittens:
+
+00:00:59.125 --> 00:01:01.989
+Prüfen Sie die genannten Abschnitte im Original.
+
+00:01:01.989 --> 00:01:06.464
+So erkennen Sie schnell, ob die Antwort wirklich aus Ihrem Material stammt.
+
+00:01:07.564 --> 00:01:08.484
+Zu den Grenzen.
+
+00:01:08.484 --> 00:01:12.715
+Das Nachschlagen reduziert Halluzinationen, beseitigt sie aber nicht.
+
+00:01:12.715 --> 00:01:17.007
+Findet die Suche den falschen Abschnitt, wird auch die Antwort falsch.
+
+00:01:17.007 --> 00:01:21.422
+Tabellen, Formeln und eingescannte Seiten werden oft fehlerhaft gelesen.
+
+00:01:21.422 --> 00:01:22.341
+Rechtlich gilt:
+
+00:01:22.341 --> 00:01:26.020
+Laden Sie nur eigene oder frei lizenzierte Materialien hoch.
+
+00:01:26.020 --> 00:01:29.025
+Fremde Lehrbuchkapitel können problematisch sein.
+
+00:01:29.025 --> 00:01:36.628
+Und keine personenbezogenen Daten, also keine Namen, Noten oder Studierendentexte, in Dienste ohne Vertrag Ihrer Hochschule.
+
+00:01:37.728 --> 00:01:38.510
+Zum Mitnehmen:
+
+00:01:38.510 --> 00:01:42.307
+Eigene Materialien machen Antworten belegbar, aber nicht fehlerfrei.
+
+00:01:42.307 --> 00:01:45.936
+Lassen Sie sich immer die Fundstelle nennen und prüfen Sie diese.
+
+00:01:45.936 --> 00:01:49.230
+Und laden Sie nur hoch, was Sie rechtlich hochladen dürfen.
+
+00:01:49.230 --> 00:01:52.525
+Im nächsten Nugget wird es praktisch und etwas technischer:
+
+00:01:52.525 --> 00:01:54.814
+Claude Code in zehn Minuten installieren.
