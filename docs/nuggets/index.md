@@ -16,5 +16,5 @@ Video von wenigen Minuten. Sie bauen innerhalb eines Bereichs aufeinander auf, l
 ## Selbst ein Nugget erstellen
 
 Nuggets sind Markdown-Dateien (Marp-Format) unter `nuggets/src/`. Der Sprechertext steht als
-Kommentar `<!-- … -->` unter jeder Folie. `python3 tools/build.py` erzeugt daraus Folien, PDF und Video.
+Kommentar `<!-- … -->` unter jeder Folie. `python tools/build.py` erzeugt daraus Folien, PDF und Video.
 Details: `nuggets/README.md`.
