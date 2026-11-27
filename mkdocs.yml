@@ -1,6 +1,6 @@
 site_name: KI in der Lehre – Austauschforum
 site_description: Austausch, Wiki, Leitfäden und Tutorials zum Einsatz von KI in der Hochschullehre
-site_url: https://lukaslentz.github.io/ucb-ai-forum/
+site_url: https://lukaslentz.github.io/UCB-AI-Forum/
 docs_dir: docs
 # Für den "Bearbeiten"-Stift auf jeder Seite einkommentieren und anpassen:
 # repo_url: https://github.com/lukaslentz/ucb-ai-forum   # Achtung: löst Abruf von api.github.com aus (siehe Datenschutz)
