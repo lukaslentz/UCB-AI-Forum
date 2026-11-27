@@ -1,10 +1,10 @@
 {
  "video": "03-aktivierende-methoden.mp4",
- "hash": "66c58127fcf5",
+ "hash": "0bbbd5d034c9",
  "titel": "Aktivierende Methoden mit und ohne KI",
  "beschreibung": "Think-Pair-Share, Peer Instruction und KI-Antworten kritisieren – Studierende ins Denken bringen.",
  "folien": 5,
- "dauer": 117.46322,
+ "dauer": 157.663203,
  "skript": [
   "Willkommen zu diesem Nugget. Hier geht es um aktivierende Methoden, also um Formate, in denen Studierende selbst denken, sprechen und entscheiden, statt nur zuzuhören. Sie lernen drei bewährte Methoden kennen. Eine davon nutzt KI ganz bewusst als Gegenstand der Kritik. Am Ende sehen Sie einen konkreten Ablauf für eine Sitzung.",
   "Think-Pair-Share funktioniert in drei Schritten: Jede Person denkt zuerst allein nach, dann tauschen sich zwei aus, und zuletzt werden Ergebnisse im Plenum geteilt. Bei Peer Instruction nach Eric Mazur stimmen Studierende über eine Konzeptfrage ab, diskutieren mit ihren Nachbarn und stimmen erneut ab. Die dritte Methode nutzt KI: Studierende bekommen eine KI-Antwort und prüfen sie kritisch auf Fehler, Lücken und Niveau.",
@@ -12,5 +12,6 @@
   "So könnte ein Ablauf von 20 Minuten aussehen. Erstens, Think: Jede Person liest allein eine vorbereitete KI-Antwort und markiert mögliche Fehler. Zweitens, Pair: Zu zweit gleichen die Studierenden ihre Befunde ab und begründen sie. Drittens, Share: Im Plenum nennt jede Gruppe einen Fehler. Viertens sichern Sie die Ergebnisse und ordnen fachlich ein. So verbinden Sie eine bewährte Methode mit dem kritischen Blick auf KI.",
   "Zum Mitnehmen: Aktivierung entsteht, wenn Studierende selbst denken, diskutieren und begründen. KI kann dafür ein hervorragender Anlass sein, wenn sie zum Gegenstand der Kritik wird. Als Ersatz für das eigene Denken taugt sie nicht. Im nächsten Nugget geht es darum, wie Studierende aus Rückmeldungen lernen: Formatives Feedback, auch KI-gestützt."
  ],
- "vtt": "03-aktivierende-methoden.vtt"
+ "vtt": "03-aktivierende-methoden.vtt",
+ "klick": []
 }

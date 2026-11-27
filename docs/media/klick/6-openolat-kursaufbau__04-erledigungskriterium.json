@@ -1,0 +1,29 @@
+{
+ "id": "6-openolat-kursaufbau/04-erledigungskriterium",
+ "titel": "Erledigungskriterium im Lernpfad",
+ "url": null,
+ "dauer": 28.36,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Baustein öffnen ▸ Reiter Lernpfad",
+   "t": 0.63
+  },
+  {
+   "n": 2,
+   "text": "Durchführung: Obligatorisch",
+   "t": 9.32
+  },
+  {
+   "n": 3,
+   "text": "Erledigungskriterium: Bestätigung durch Benutzer*in",
+   "t": 13.34
+  },
+  {
+   "n": 4,
+   "text": "Termin „Zu bearbeiten bis“ setzen ▸ Speichern",
+   "t": 17.28
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

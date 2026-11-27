@@ -1,0 +1,29 @@
+{
+ "id": "5-openolat-grundlagen/02-mitglied-hinzufuegen",
+ "titel": "Mitglied hinzufügen",
+ "url": null,
+ "dauer": 49.84,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Administration ▸ Mitgliederverwaltung",
+   "t": 0.62
+  },
+  {
+   "n": 2,
+   "text": "Mitglied hinzufügen",
+   "t": 8.96
+  },
+  {
+   "n": 3,
+   "text": "Person suchen und auswählen",
+   "t": 13.43
+  },
+  {
+   "n": 4,
+   "text": "Rolle wählen und mit Fertigstellen bestätigen",
+   "t": 37.95
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

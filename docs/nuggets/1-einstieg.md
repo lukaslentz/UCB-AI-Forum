@@ -4,11 +4,11 @@ Für alle, die gerade anfangen: Was ist KI, wie fange ich an, was muss ich beach
 
 !!! info "Hinweis zu den Videos"
     Die Videos werden automatisch aus den Folien erzeugt und mit einer synthetischen Stimme vertont.
-    Oberflächen in Klick-für-Klick-Anleitungen sind **schematisch** dargestellt; Menübezeichnungen können je nach Version abweichen.
+    Klick-für-Klick-Folien zeigen, wo vorhanden, **echte Bildschirmaufnahmen** (OpenOLAT 20.3 und Panopto, Stand November 2026), sonst schematische Darstellungen. Menübezeichnungen können je nach Version abweichen.
 
 ## Was ist generative KI?
 
-*In fünf Minuten verstehen, was hinter ChatGPT, Claude & Co. steckt.* · 5 Folien · 1:56 min
+*In fünf Minuten verstehen, was hinter ChatGPT, Claude & Co. steckt.* · 5 Folien · 2:44 min
 
 <video controls preload="none" width="100%" src="../media/1-einstieg/01-was-ist-generative-ki.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/1-einstieg/01-was-ist-generative-ki.vtt" default></video>
 
@@ -28,7 +28,7 @@ Für alle, die gerade anfangen: Was ist KI, wie fange ich an, was muss ich beach
 
 ## Erste Schritte mit einem Chatbot
 
-*Zugang wählen, erste Unterhaltung führen und durch Nachfragen zum brauchbaren Ergebnis kommen.* · 5 Folien · 1:56 min
+*Zugang wählen, erste Unterhaltung führen und durch Nachfragen zum brauchbaren Ergebnis kommen.* · 5 Folien · 2:31 min
 
 <video controls preload="none" width="100%" src="../media/1-einstieg/02-erste-schritte-chatbot.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/1-einstieg/02-erste-schritte-chatbot.vtt" default></video>
 
@@ -48,7 +48,7 @@ Für alle, die gerade anfangen: Was ist KI, wie fange ich an, was muss ich beach
 
 ## Gute Prompts in fünf Minuten
 
-*Fünf Bausteine für bessere Eingaben: Rolle, Kontext, Aufgabe, Format und Beispiel.* · 5 Folien · 2:02 min
+*Fünf Bausteine für bessere Eingaben: Rolle, Kontext, Aufgabe, Format und Beispiel.* · 5 Folien · 2:35 min
 
 <video controls preload="none" width="100%" src="../media/1-einstieg/03-gute-prompts.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/1-einstieg/03-gute-prompts.vtt" default></video>
 
@@ -68,7 +68,7 @@ Für alle, die gerade anfangen: Was ist KI, wie fange ich an, was muss ich beach
 
 ## Was darf ich? Datenschutz und Recht in Kürze
 
-*Die wichtigsten Regeln zu Datenschutz, Urheberrecht und KI-Kompetenz für den Lehralltag.* · 5 Folien · 2:23 min
+*Die wichtigsten Regeln zu Datenschutz, Urheberrecht und KI-Kompetenz für den Lehralltag.* · 5 Folien · 3:08 min
 
 <video controls preload="none" width="100%" src="../media/1-einstieg/04-datenschutz-und-recht-basics.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/1-einstieg/04-datenschutz-und-recht-basics.vtt" default></video>
 
@@ -88,7 +88,7 @@ Für alle, die gerade anfangen: Was ist KI, wie fange ich an, was muss ich beach
 
 ## KI in der ersten eigenen Veranstaltung
 
-*Klein anfangen, ein Szenario wählen, Regeln transparent machen und danach auswerten.* · 5 Folien · 1:51 min
+*Klein anfangen, ein Szenario wählen, Regeln transparent machen und danach auswerten.* · 5 Folien · 2:26 min
 
 <video controls preload="none" width="100%" src="../media/1-einstieg/05-ki-in-der-ersten-veranstaltung.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/1-einstieg/05-ki-in-der-ersten-veranstaltung.vtt" default></video>
 

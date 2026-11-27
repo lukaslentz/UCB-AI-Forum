@@ -24,25 +24,10 @@ Willkommen zu diesem Nugget. OpenOLAT sammelt während des Semesters viele Infor
 
 ## Klick für Klick: Bewertungswerkzeug öffnen
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurs › Bewertungswerkzeug</div>
-<div class="body"><div class="side">
-<div>Übersicht</div>
-<div class="hl">Teilnehmende</div>
-<div>Kursbausteine</div>
-</div><div class="main">
-
-<span class="step">1</span> Im Kurs: Menü <strong>Administration</strong> → <strong>Bewertungswerkzeug</strong>
-<span class="step">2</span> Ansicht je <strong>Teilnehmende</strong> oder je <strong>Kursbaustein</strong>
-<div class="field">Fortschritt · Bestanden · Punkte · Status</div>
-<span class="step">3</span> Filtern: z. B. Status „Nicht gestartet“
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 7-fortgeschrittene-themen/03-bewertungswerkzeug -->
 
 <!--
-So finden Sie die Daten. Erstens: Öffnen Sie im Kurs das Administrationsmenü und dort das Bewertungswerkzeug. Zweitens: Sie können die Ansicht nach Teilnehmenden oder nach Kursbausteinen wählen. Dort sehen Sie typischerweise den Fortschritt, ob ein Test bestanden ist, Punkte und den Status. Drittens: Filtern Sie zum Beispiel nach dem Status nicht gestartet, um zu sehen, wer noch nicht begonnen hat. Die genauen Bezeichnungen können je nach Version abweichen.
+So finden Sie die Daten. Erstens: Öffnen Sie im Kurs das Menü Administration und dort das Bewertungswerkzeug. Zweitens: Wählen Sie die Ansicht nach Teilnehmenden oder nach Kursbausteinen. Dort sehen Sie Fortschritt, Bestanden, Punkte und Status. Unser Demokurs hat noch keine Teilnehmenden. Drittens: Filtern Sie zum Beispiel nach dem Status, um zu sehen, wer noch nicht begonnen hat.
 -->
 
 ---

@@ -1,0 +1,29 @@
+{
+ "id": "8-scorm-und-video/03-panopto-hochladen",
+ "titel": "Video nach Panopto hochladen",
+ "url": null,
+ "dauer": 28.99,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Panopto ▸ Mein Ordner",
+   "t": 0.63
+  },
+  {
+   "n": 2,
+   "text": "Erstellen ▸ Medien hochladen",
+   "t": 5.89
+  },
+  {
+   "n": 3,
+   "text": "Videodatei auswählen oder hineinziehen",
+   "t": 15.41
+  },
+  {
+   "n": 4,
+   "text": "Hochladen läuft – danach verarbeitet Panopto das Video",
+   "t": 21.99
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

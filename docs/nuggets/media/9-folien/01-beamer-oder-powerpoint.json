@@ -1,0 +1,17 @@
+{
+ "video": "01-beamer-oder-powerpoint.mp4",
+ "vtt": "01-beamer-oder-powerpoint.vtt",
+ "dauer": 139.03322,
+ "hash": "48ec5178bfea",
+ "titel": "LaTeX Beamer oder PowerPoint?",
+ "beschreibung": "Stärken beider Werkzeuge im Vergleich – mit derselben Folie in Beamer und PowerPoint.",
+ "folien": 5,
+ "skript": [
+  "Beamer oder PowerPoint, darüber wird gern gestritten. Dabei sind beide Werkzeuge gut, sie passen nur zu unterschiedlichen Arbeitsweisen. In diesem Nugget sehen Sie dieselbe Folie in beiden Werkzeugen und eine einfache Entscheidungshilfe. Am Ende können Sie für Ihre eigene Veranstaltung begründet entscheiden, welches Werkzeug besser passt.",
+  "Links sehen Sie eine Folie aus LaTeX Beamer, rechts dieselbe Folie in PowerPoint. Der Inhalt ist gleich: ein Definitionskasten mit der Formel für die Normalspannung und eine Skizze. Die Skizze ist in beiden Fällen dieselbe TikZ-Grafik. Der Unterschied liegt vor allem im Formelsatz und darin, wie man zu diesem Ergebnis kommt.",
+  "Beamer punktet mit Formeln in Druckqualität, maßstäblichen Zeichnungen und einem Layout, das die Vorlage erzwingt. Weil die Quelle eine Textdatei ist, lassen sich Änderungen verfolgen und KI-Agenten können zuverlässig daran arbeiten. PowerPoint ist sofort produktiv, stark bei Bildern, Videos und Animationen, erlaubt gemeinsames Bearbeiten und prüft die Barrierefreiheit gleich mit.",
+  "Haben Sie viele Formeln und technische Skizzen und sollen dieselben Inhalte auch in Skript, Übungsblatt und Lerneinheit erscheinen, nehmen Sie Beamer. Stehen Bilder, Videos und Animationen im Vordergrund oder arbeiten viele Personen mit, nehmen Sie PowerPoint. Und Mischformen funktionieren gut, zum Beispiel TikZ-Grafiken als Bild in PowerPoint.",
+  "Zum Mitnehmen: Nicht das Werkzeug entscheidet, sondern Ihr Inhalt. Für Formeln und Zeichnungen spielt Beamer seine Stärken aus, für Medien und Zusammenarbeit PowerPoint. Beide Beispieldateien finden Sie zum Herunterladen auf der Seite Folien erstellen. Mischformen sind ausdrücklich erlaubt. Im nächsten Nugget geht es um Grafiken mit TikZ."
+ ],
+ "klick": []
+}

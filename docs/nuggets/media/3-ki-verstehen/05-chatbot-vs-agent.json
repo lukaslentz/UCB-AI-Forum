@@ -1,10 +1,10 @@
 {
  "video": "05-chatbot-vs-agent.mp4",
- "hash": "676a4901d098",
+ "hash": "e9e2c44073b0",
  "titel": "Vom Chatbot zum Agenten",
  "beschreibung": "Was KI-Agenten von Chatbots unterscheidet: Werkzeuge, eigene Arbeitsschritte, Berechtigungen.",
  "folien": 5,
- "dauer": 125.44322,
+ "dauer": 162.72322,
  "skript": [
   "Willkommen zu diesem Nugget. Bisher haben wir vor allem über Chatbots gesprochen: Sie stellen eine Frage, die KI antwortet. Inzwischen gibt es aber auch KI-Agenten. Sie können selbstständig mehrere Arbeitsschritte ausführen, zum Beispiel Dateien bearbeiten oder Programme starten. In diesem Nugget erfahren Sie, wie Agenten arbeiten und worauf Sie dabei achten sollten.",
   "Ein Chatbot beantwortet Ihre Frage mit Text. Was Sie damit machen, liegt bei Ihnen. Ein Agent dagegen kann Werkzeuge benutzen. Er liest und schreibt Dateien, sucht im Web oder startet Programme. So erledigt er eine Aufgabe über mehrere Schritte. Wichtig: Im Kern steckt dasselbe Sprachmodell. Das Modell schlägt einen Werkzeugaufruf vor, die Software führt ihn aus und gibt das Ergebnis an das Modell zurück.",
@@ -12,5 +12,6 @@
   "So kann das aussehen. Sie geben eine Aufgabe ein, hier: Erstelle fünf Übungsaufgaben mit Musterlösung und Tests. Erstens: Der Agent legt einen Plan fest. Zweitens: Bevor er eine Datei anlegt, fragt er um Erlaubnis. Diese Berechtigungen sind zentral, denn ein Agent handelt auf Ihrem Rechner. Drittens: Er führt die Tests aus, bemerkt einen Fehler und korrigiert ihn selbst. Prüfen müssen Sie das Ergebnis am Ende trotzdem.",
   "Zum Mitnehmen: Ein Agent ist ein Sprachmodell, das Werkzeuge nutzt und in einer Schleife aus Planen, Handeln und Prüfen arbeitet. Das ist sehr mächtig. Vergeben Sie Berechtigungen deshalb bewusst und prüfen Sie die Ergebnisse. Die Verantwortung bleibt bei Ihnen. Damit endet der Bereich KI verstehen. Wenn Sie Agenten selbst ausprobieren möchten, finden Sie Anleitungen im Bereich Fortgeschrittene."
  ],
- "vtt": "05-chatbot-vs-agent.vtt"
+ "vtt": "05-chatbot-vs-agent.vtt",
+ "klick": []
 }

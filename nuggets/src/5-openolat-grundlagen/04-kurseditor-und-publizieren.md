@@ -38,29 +38,10 @@ Der Ablauf ist immer gleich. Sie öffnen den Kurseditor und fügen einen Kursbau
 
 ## Klick für Klick: Baustein einfügen
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurseditor <span class="hl"><span class="step">1</span>Kursbaustein einfügen</span> <span style="margin-left:auto"><span class="btn">Kursvorschau</span> <span class="btn">Publizieren</span></span></div>
-<div class="body"><div class="side">
-
-<div>Statistik WiSe</div>
-<div>&nbsp;&nbsp;Woche 1</div>
-<div class="hl">&nbsp;&nbsp;&nbsp;&nbsp;Lernziele</div>
-
-</div><div class="main">
-
-<span class="step">2</span> Typ wählen: <span class="field hl">Seite</span>
-
-<span class="step">3</span> Reiter <strong>Titel und Beschreibung</strong>:
-<div class="field">Lernziele Woche 1</div>
-
-<span class="step">4</span> Reiter <strong>Seiteninhalt</strong>: Inhalt bearbeiten
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 5-openolat-grundlagen/04-baustein-einfuegen -->
 
 <!--
-Erstens: Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll, und klicken Sie auf Kursbaustein einfügen. Zweitens: Wählen Sie den Typ, hier eine Seite. Drittens: Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein. Viertens: Bearbeiten Sie im Reiter Seiteninhalt den eigentlichen Inhalt. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+Erstens: Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll, und klicken Sie auf Kursbausteine einfügen. Zweitens: Wählen Sie den Typ, hier eine Seite. Drittens: Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein und speichern Sie. Viertens: Im Reiter Seiteninhalt klicken Sie auf Seite editieren und gestalten dort den eigentlichen Inhalt.
 -->
 
 ---

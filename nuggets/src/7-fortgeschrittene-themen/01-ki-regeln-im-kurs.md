@@ -41,26 +41,10 @@ Ein pauschales Verbot ist kaum durchsetzbar. Bewährt hat sich eine Tabelle nach
 
 ## Klick für Klick: Seite „KI-Regeln“ anlegen
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurseditor</div>
-<div class="body"><div class="side">
-<div>Kurs</div>
-<div>&nbsp;├ Willkommen</div>
-<div class="hl">&nbsp;├ KI-Regeln</div>
-<div>&nbsp;└ Woche 1</div>
-</div><div class="main">
-
-<span class="step">1</span> <span class="btn">Kursbaustein einfügen</span> → <strong>Seite</strong>
-<span class="step">2</span> Titel: <span class="field">KI-Regeln dieser Veranstaltung</span>
-<span class="step">3</span> Text mit Tabelle einfügen; Lernpfad: <strong>Obligatorisch</strong>, Erledigungskriterium „Bestätigung durch Benutzer:in“
-<span class="step">4</span> <span class="btn">Publizieren</span>
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 7-fortgeschrittene-themen/01-ki-regeln-seite -->
 
 <!--
-So bringen Sie die Regeln in den Kurs. Erstens: Öffnen Sie den Kurseditor und fügen Sie direkt unter der Willkommensseite einen Kursbaustein vom Typ Seite ein. Zweitens: Vergeben Sie einen eindeutigen Titel, etwa KI-Regeln dieser Veranstaltung. Drittens: Fügen Sie den Text mit der Tabelle ein. Im Lernpfad stellen Sie die Durchführung auf obligatorisch und wählen als Erledigungskriterium Bestätigung durch Benutzerin oder Benutzer. Viertens: Klicken Sie auf Publizieren. Die Bezeichnungen können je nach Version leicht abweichen.
+So bringen Sie die Regeln in den Kurs. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Seite ein. Zweitens: Vergeben Sie einen eindeutigen Titel, etwa KI-Regeln dieser Veranstaltung. Drittens: Fügen Sie den Text ein. Im Reiter Lernpfad stellen Sie die Durchführung auf obligatorisch und wählen als Erledigungskriterium Bestätigung durch Benutzerin oder Benutzer. Viertens: Klicken Sie auf Publizieren, wählen Sie beim Katalogeintrag Nein, wenn der Kurs dort nicht erscheinen soll, und schließen Sie mit Fertigstellen ab.
 -->
 
 ---

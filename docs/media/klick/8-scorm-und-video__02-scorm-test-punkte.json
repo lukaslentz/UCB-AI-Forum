@@ -1,0 +1,29 @@
+{
+ "id": "8-scorm-und-video/02-scorm-test-punkte",
+ "titel": "SCORM-Test: Punkte nach OpenOLAT übertragen",
+ "url": null,
+ "dauer": 53.3,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Rolle wechseln: Kurs als Teilnehmer*in ansehen",
+   "t": 0.73
+  },
+  {
+   "n": 2,
+   "text": "SCORM-Baustein öffnen ▸ Lernmodul starten",
+   "t": 7.46
+  },
+  {
+   "n": 3,
+   "text": "Test bearbeiten – Zahlenwerte sind ausgelost",
+   "t": 17.79
+  },
+  {
+   "n": 4,
+   "text": "Ergebnis geht an OpenOLAT: 5 von 5 Punkten, bestanden",
+   "t": 45.7
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

@@ -1,8 +1,8 @@
 {
  "video": "05-lokale-modelle.mp4",
  "vtt": "05-lokale-modelle.vtt",
- "dauer": 140.363037,
- "hash": "dab1ea9e013b",
+ "dauer": 191.99322,
+ "hash": "31302c9c518e",
  "titel": "Lokale Modelle für sensible Daten",
  "beschreibung": "Wann ein Sprachmodell auf dem eigenen Rechner sinnvoll ist – Prinzip, Vor- und Nachteile, Hardwarebedarf.",
  "folien": 5,
@@ -12,5 +12,6 @@
   "Der größte Vorteil ist die Kontrolle über Ihre Daten. Lokale Modelle funktionieren auch ohne Internet, und es fallen keine Kosten pro Anfrage an. Dafür sind sie meist weniger leistungsfähig als große Cloud-Modelle, Sie müssen sie selbst einrichten, und auf schwacher Hardware sind sie langsam. Grob gilt: Je größer das Modell, desto mehr Arbeitsspeicher oder Grafikspeicher braucht es. Kleine Modelle laufen auf aktuellen Laptops, große brauchen leistungsstarke Rechner oder Server.",
   "Ein verbreitetes Werkzeug für den Einstieg ist Ollama. Erstens: Sie installieren das kostenlose Programm. Zweitens: Sie wählen ein Modell aus einer Liste und laden es herunter. Das sind oft mehrere Gigabyte. Achten Sie darauf, ein lokales Modell zu wählen. Ollama bietet inzwischen auch Cloud-Modelle an, und bei diesen verlassen Ihre Eingaben den Rechner. Drittens: Sie chatten lokal, im Terminal oder über eine grafische Oberfläche. Klären Sie vorher die Lizenz des Modells und ob Ihre Hochschule den Einsatz erlaubt. Fragen Sie auch Ihr Rechenzentrum, manche Hochschulen betreiben bereits eigene Modelle.",
   "Zum Mitnehmen: Sensible Daten gehören nur in Dienste, die Ihre Hochschule freigegeben hat, oder auf eigene Hardware, deren Einsatz geklärt ist. Lokale Modelle machen das möglich, allerdings meist um den Preis von weniger Leistung. Prüfen Sie also für jede Aufgabe, ob ein von Ihrer Hochschule freigegebener Cloud-Dienst genügt oder ob ein lokales Modell nötig ist. Damit endet der Bereich für Fortgeschrittene. Weiter geht es mit dem Bereich OpenOLAT-Grundlagen."
- ]
+ ],
+ "klick": []
 }

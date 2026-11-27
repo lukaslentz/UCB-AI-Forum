@@ -36,31 +36,12 @@ OpenOLAT ist ein Lernmanagementsystem, dessen Quellcode offen ist. Ihre Hochschu
 
 ---
 
-## Beispiel: Die Hauptnavigation
+## Klick für Klick: Die Hauptnavigation
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> OpenOLAT <span>Kurse</span> <span>Gruppen</span> <span class="hl">Autorenbereich</span> <span>Coaching</span> <span style="margin-left:auto">Persönliche Werkzeuge</span></div>
-<div class="body"><div class="side">
-
-<div><span class="step">1</span><strong>Kurse</strong></div>
-<div>Favoriten</div>
-<div>Meine Kurse</div>
-<div>Katalog</div>
-
-</div><div class="main">
-
-<span class="step">2</span> <strong>Gruppen:</strong> Übungs- und Projektgruppen
-
-<span class="step">3</span> <strong>Autorenbereich:</strong> Kurse und Lernressourcen erstellen
-
-<span class="step">4</span> <strong>Persönliche Werkzeuge:</strong> Einstellungen, Abmelden
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 5-openolat-grundlagen/01-hauptnavigation -->
 
 <!--
-Schauen wir auf die Hauptnavigation am oberen Rand. Erstens: Unter Kurse finden Sie alle Kurse, in denen Sie Mitglied sind, dazu Ihre Favoriten und oft einen Katalog. Zweitens: Unter Gruppen liegen Übungs- und Projektgruppen. Drittens: Im Autorenbereich erstellen Sie Kurse und Lernressourcen. Viertens: Über die persönlichen Werkzeuge oben rechts erreichen Sie Ihre Einstellungen, zum Beispiel Ihr Profil, und können sich dort abmelden. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+Schauen wir auf die Hauptnavigation am oberen Rand. Erstens: Unter Kurse finden Sie alle Kurse, in denen Sie Mitglied sind, dazu Ihre Favoriten. Zweitens: Unter Gruppen liegen Übungs- und Projektgruppen. Drittens: Im Autorenbereich erstellen Sie Kurse und Lernressourcen. Viertens: Über die persönlichen Werkzeuge oben rechts erreichen Sie Ihr Profil und Ihre Einstellungen und können sich dort abmelden.
 -->
 
 ---

@@ -69,30 +69,10 @@ Fragen Sie sich: Sollen Studierende Schritt für Schritt durch Einheiten gehen, 
 
 ## Klick für Klick: Kurs als Lernpfad anlegen
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Autorenbereich</div>
-<div class="body">
-<div class="side">
-<div class="hl"><span class="step">1</span> Erstellen ▸ Kurs</div>
-<div>Meine Einträge</div>
-<div>Favoriten</div>
-</div>
-<div class="main">
-
-<span class="step">2</span> Titel:
-<div class="field">Einführung in die Werkstoffkunde – WiSe</div>
-
-<span class="step">3</span> Kursdesign:
-<div class="field hl">◉ Mit Lernpfad &nbsp; ○ Mit Lernfortschritt &nbsp; ○ Klassisch</div>
-
-<span class="step">4</span> <span class="btn">Erstellen</span> → Kurseditor öffnet sich
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 5-openolat-grundlagen/03-kurs-anlegen -->
 
 <!--
-So gehen Sie typischerweise vor. Erstens: Öffnen Sie den Autorenbereich und wählen Sie Erstellen und dann Kurs. Zweitens: Vergeben Sie einen aussagekräftigen Titel. Drittens: Wählen Sie beim Kursdesign Mit Lernpfad. Die Variante Mit Lernfortschritt ist ebenfalls ein Lernpfadkurs, allerdings ohne feste Reihenfolge. Klassisch steht für den herkömmlichen Kurs. Viertens: Klicken Sie auf Erstellen. Danach öffnet sich der Kurseditor. Die genauen Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+So gehen Sie vor. Erstens: Öffnen Sie den Autorenbereich. Zweitens: Wählen Sie Erstellen und dann Kurs. Drittens: Vergeben Sie einen aussagekräftigen Titel. Viertens: Wählen Sie beim Kursdesign Mit Lernpfad. Mit Lernfortschritt ist ebenfalls ein Lernpfadkurs, allerdings ohne feste Reihenfolge. Klassisch steht für den herkömmlichen Kurs. Fünftens: Klicken Sie auf Erstellen. Der neue Kurs öffnet sich und steht im Status Vorbereitung.
 -->
 
 ---

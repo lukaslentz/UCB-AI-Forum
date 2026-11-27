@@ -1,0 +1,25 @@
+% Beispiel: eine Folie mit LaTeX Beamer – Gegenstück zu beispiel-powerpoint.pptx
+% Übersetzen: zuerst lualatex zugstab.tex, dann lualatex beispiel-beamer.tex (beide im selben Ordner)
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{fontspec}
+\setsansfont{Segoe UI}   % nur Windows – auf anderen Systemen Zeile entfernen oder andere Schrift wählen
+\usepackage{tcolorbox}
+\usepackage{siunitx}
+\sisetup{locale=DE,per-mode=symbol}
+\definecolor{ucbgruen}{HTML}{298836}
+\setbeamercolor{frametitle}{fg=ucbgruen}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\scriptsize\insertframenumber\hspace{2mm}\vspace{2mm}}
+\newtcolorbox{defbox}[1]{colback=ucbgruen!6,colframe=ucbgruen,fonttitle=\bfseries,title={#1}}
+
+\begin{document}
+\begin{frame}[t]{Von der Belastung zur Beanspruchung}
+  \begin{defbox}{Normalspannung}
+    Wirkt die Schnittkraft senkrecht auf die Schnittfläche und ist sie
+    \textbf{gleichmäßig} verteilt, so ist die Normalspannung
+    \[ \sigma = \frac{N}{A} \qquad [\sigma] = \si{\newton\per\milli\metre\squared} = \si{\mega\pascal} \]
+  \end{defbox}
+  \centering
+  \includegraphics[width=.62\textwidth]{zugstab.pdf}
+\end{frame}
+\end{document}

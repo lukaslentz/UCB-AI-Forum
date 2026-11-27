@@ -1,0 +1,29 @@
+{
+ "id": "6-openolat-kursaufbau/02-woche-anlegen",
+ "titel": "Woche anlegen",
+ "url": null,
+ "dauer": 44.02,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Stelle im Kursbaum markieren",
+   "t": 0.64
+  },
+  {
+   "n": 2,
+   "text": "Kursbausteine einfügen ▸ Struktur",
+   "t": 5.1
+  },
+  {
+   "n": 3,
+   "text": "Klaren Titel vergeben",
+   "t": 13.58
+  },
+  {
+   "n": 4,
+   "text": "Darunter die Inhalte einfügen, z. B. eine Seite",
+   "t": 23.86
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

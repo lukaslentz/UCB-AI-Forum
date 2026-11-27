@@ -4,11 +4,11 @@ Vom leeren Kurs zum strukturierten Lernpfad – Klick für Klick.
 
 !!! info "Hinweis zu den Videos"
     Die Videos werden automatisch aus den Folien erzeugt und mit einer synthetischen Stimme vertont.
-    Oberflächen in Klick-für-Klick-Anleitungen sind **schematisch** dargestellt; Menübezeichnungen können je nach Version abweichen.
+    Klick-für-Klick-Folien zeigen, wo vorhanden, **echte Bildschirmaufnahmen** (OpenOLAT 20.3 und Panopto, Stand November 2026), sonst schematische Darstellungen. Menübezeichnungen können je nach Version abweichen.
 
 ## Lernpfad oder herkömmlicher Kurs?
 
-*Die erste Entscheidung beim Kursanlegen in OpenOLAT – und warum meist der Lernpfad passt.* · 5 Folien · 2:00 min
+*Die erste Entscheidung beim Kursanlegen in OpenOLAT – und warum meist der Lernpfad passt.* · 5 Folien · 2:47 min
 
 <video controls preload="none" width="100%" src="../media/6-openolat-kursaufbau/01-lernpfad-oder-herkoemmlich.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/6-openolat-kursaufbau/01-lernpfad-oder-herkoemmlich.vtt" default></video>
 
@@ -21,14 +21,14 @@ Vom leeren Kurs zum strukturierten Lernpfad – Klick für Klick.
 
     **Folie 3:** Fragen Sie sich: Sollen Studierende Schritt für Schritt durch Einheiten gehen, und wollen Sie Fortschritt sichtbar machen? Dann ist der Lernpfad die richtige Wahl. Haben Sie dagegen einen bestehenden Kurs mit vielen Sonderregeln, kann der herkömmliche Kurs sinnvoll bleiben. Für neue Kurse empfehlen wir den Lernpfad. Er ist für Studierende übersichtlicher und für Sie mit weniger Regelaufwand verbunden.
 
-    **Folie 4:** So gehen Sie typischerweise vor. Erstens: Öffnen Sie den Autorenbereich und wählen Sie Erstellen und dann Kurs. Zweitens: Vergeben Sie einen aussagekräftigen Titel. Drittens: Wählen Sie beim Kursdesign Mit Lernpfad. Die Variante Mit Lernfortschritt ist ebenfalls ein Lernpfadkurs, allerdings ohne feste Reihenfolge. Klassisch steht für den herkömmlichen Kurs. Viertens: Klicken Sie auf Erstellen. Danach öffnet sich der Kurseditor. Die genauen Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+    **Folie 4:** So gehen Sie vor. Erstens: Öffnen Sie den Autorenbereich. Zweitens: Wählen Sie Erstellen und dann Kurs. Drittens: Vergeben Sie einen aussagekräftigen Titel. Viertens: Wählen Sie beim Kursdesign Mit Lernpfad. Mit Lernfortschritt ist ebenfalls ein Lernpfadkurs, allerdings ohne feste Reihenfolge. Klassisch steht für den herkömmlichen Kurs. Fünftens: Klicken Sie auf Erstellen. Der neue Kurs öffnet sich und steht im Status Vorbereitung.
 
     **Folie 5:** Zum Mitnehmen: Die Kursart ist eine Grundsatzentscheidung, die Sie am Anfang treffen. Im Zweifel wählen Sie den Lernpfad. Er führt Ihre Studierenden durch den Kurs und spart Ihnen viel Regelaufwand. Im nächsten Nugget füllen wir den neuen Kurs mit Leben und legen die Kursstruktur Woche für Woche an.
 
 
 ## Kursstruktur Woche für Woche anlegen
 
-*Mit Struktur-Bausteinen und einem festen Muster je Einheit einen übersichtlichen Kurs bauen.* · 5 Folien · 1:54 min
+*Mit Struktur-Bausteinen und einem festen Muster je Einheit einen übersichtlichen Kurs bauen.* · 5 Folien · 2:45 min
 
 <video controls preload="none" width="100%" src="../media/6-openolat-kursaufbau/02-kursstruktur-anlegen.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/6-openolat-kursaufbau/02-kursstruktur-anlegen.vtt" default></video>
 
@@ -41,14 +41,14 @@ Vom leeren Kurs zum strukturierten Lernpfad – Klick für Klick.
 
     **Folie 3:** So sieht das Ergebnis im Kursbaum aus. Ganz oben steht eine Willkommensseite. Darunter ein Bereich Organisatorisches, in dem auch die KI-Regeln Ihrer Veranstaltung stehen. Dann folgt für jede Woche ein Struktur-Baustein, und darunter immer dieselben vier Elemente. Am Ende steht ein Bereich zur Prüfungsvorbereitung. Benennen Sie jeden Baustein klar und sprechend, nicht etwa Neue Seite oder Ordner 1.
 
-    **Folie 4:** Im Kurseditor gehen Sie typischerweise so vor. Erstens: Markieren Sie im Kursbaum die Stelle, an der die Woche stehen soll. Zweitens: Klicken Sie auf Kursbaustein einfügen und wählen Sie Struktur. Drittens: Geben Sie einen klaren Titel ein. Viertens: Fügen Sie darunter die Inhalte nach Ihrem Muster ein. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen. Änderungen werden erst nach dem Publizieren sichtbar.
+    **Folie 4:** Im Kurseditor gehen Sie so vor. Erstens: Markieren Sie im Kursbaum die Stelle, an der die Woche stehen soll. Zweitens: Klicken Sie auf Kursbausteine einfügen und wählen Sie Struktur. Drittens: Geben Sie einen klaren Titel ein, etwa die Woche mit ihrem Thema, und speichern Sie. Viertens: Fügen Sie darunter die Inhalte nach Ihrem Muster ein, hier eine Seite mit den Lernzielen. Änderungen werden erst nach dem Publizieren sichtbar.
 
     **Folie 5:** Zum Mitnehmen: Eine Woche, ein Muster, nämlich Ziel, Input, Aktivität und Feedback. Wer die Struktur einmal sauber anlegt, spart jede Woche Zeit und gibt den Studierenden Orientierung. Im nächsten Nugget schauen wir genauer auf die Inhalte: Welche Kursbausteine gibt es, und wofür setzen Sie welchen ein?
 
 
 ## Die wichtigsten Kursbausteine
 
-*Seite, Ordner, Forum, Aufgabe, Test und Video – wofür sich welcher Kursbaustein eignet.* · 5 Folien · 1:57 min
+*Seite, Ordner, Forum, Aufgabe, Test und Video – wofür sich welcher Kursbaustein eignet.* · 5 Folien · 3:03 min
 
 <video controls preload="none" width="100%" src="../media/6-openolat-kursaufbau/03-wichtige-bausteine.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/6-openolat-kursaufbau/03-wichtige-bausteine.vtt" default></video>
 
@@ -61,14 +61,14 @@ Vom leeren Kurs zum strukturierten Lernpfad – Klick für Klick.
 
     **Folie 3:** Für Aktivität und Rückmeldung sind drei weitere Bausteine zentral. Im Forum stellen Studierende Fragen und diskutieren miteinander. Ein gut moderiertes Forum pro Kurs reicht oft aus. Mit der Aufgabe sammeln Sie Abgaben ein und geben Bewertung und Feedback. Der Test dient der Prüfung, der Selbsttest der Übung mit sofortiger Rückmeldung. Beide nutzen Testinhalte, die als eigene Lernressource gepflegt werden.
 
-    **Folie 4:** Probieren wir es mit einer Seite aus. Erstens: Klicken Sie im Kurseditor auf Kursbaustein einfügen und wählen Sie Seite. Zweitens: Vergeben Sie einen sprechenden Titel. Drittens: Wechseln Sie zum Reiter Seiteninhalt und klicken Sie auf Seite editieren. Viertens: Geben Sie Ihren Text ein und speichern Sie. Die Bezeichnungen der Reiter können je nach Version und Hochschule leicht abweichen. Danach publizieren Sie den Kurs.
+    **Folie 4:** Probieren wir es mit einer Seite aus. Erstens: Klicken Sie im Kurseditor auf Kursbausteine einfügen und wählen Sie Seite. Zweitens: Vergeben Sie einen sprechenden Titel und speichern Sie. Drittens: Wechseln Sie zum Reiter Seiteninhalt und klicken Sie auf Seite editieren. Viertens: Wählen Sie Inhalt hinzufügen, dann Text, und schreiben Sie los. Änderungen werden automatisch gespeichert. Danach publizieren Sie den Kurs.
 
     **Folie 5:** Zum Mitnehmen: Wenige Bausteine, gut eingesetzt, sind besser als viele Bausteine ohne Plan. Fragen Sie immer zuerst, welchen Zweck ein Element erfüllen soll, und wählen Sie dann den passenden Baustein. Im nächsten Nugget gehen wir in die Tiefe und richten Tests und Aufgaben ein, inklusive Bewertung und klarer KI-Regel.
 
 
 ## Tests und Aufgaben einrichten
 
-*Selbsttest oder Test, Aufgabe mit Abgabe und Bewertung – inklusive KI-Regel und Erledigungskriterium.* · 5 Folien · 2:11 min
+*Selbsttest oder Test, Aufgabe mit Abgabe und Bewertung – inklusive KI-Regel und Erledigungskriterium.* · 5 Folien · 2:49 min
 
 <video controls preload="none" width="100%" src="../media/6-openolat-kursaufbau/04-tests-und-aufgaben.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/6-openolat-kursaufbau/04-tests-und-aufgaben.vtt" default></video>
 
@@ -81,14 +81,14 @@ Vom leeren Kurs zum strukturierten Lernpfad – Klick für Klick.
 
     **Folie 3:** Bei der Aufgabe schreiben Sie zunächst eine klare Aufgabenstellung mit Bewertungskriterien. Ganz wichtig: Die KI-Regel gehört direkt in die Aufgabenstellung, nicht nur in ein allgemeines Dokument. Formulieren Sie konkret, was erlaubt ist und wie die Nutzung dokumentiert wird. Dann legen Sie Abgabefrist und Bewertungsart fest. Zum Schluss geben Sie Rückmeldung, schriftlich oder als Datei. Und denken Sie an den Datenschutz: Abgaben gehören nicht in externe KI-Dienste.
 
-    **Folie 4:** So legen Sie typischerweise fest, wann ein Baustein erledigt ist. Erstens: Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Bereich Lernpfad. Zweitens: Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist. Drittens: Wählen Sie das Erledigungskriterium, etwa Bestanden, wenn Sie die Aufgabe bewerten, oder Bestätigung durch Benutzerin oder Benutzer. Viertens: Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis, speichern Sie und publizieren Sie. Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+    **Folie 4:** So legen Sie fest, wann ein Baustein erledigt ist. Erstens: Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Reiter Lernpfad. Zweitens: Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist. Drittens: Wählen Sie das Erledigungskriterium, zum Beispiel Bestätigung durch Benutzerin oder Benutzer. Bei Tests und bewerteten Aufgaben gibt es zusätzlich Bestanden. Viertens: Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis, speichern Sie und publizieren Sie.
 
     **Folie 5:** Zum Mitnehmen: Der Selbsttest ist zum Üben da, der Test zum Prüfen. Jede Aufgabe sagt klar, was mit KI erlaubt ist und wie die Nutzung dokumentiert wird. Und im Lernpfad legen Sie fest, wann ein Baustein als erledigt gilt. Im nächsten Nugget bringen wir Studierende in den Kurs: Mitglieder, Gruppen und Freigabe.
 
 
 ## Mitglieder, Gruppen und Freigabe
 
-*Rollen vergeben, Gruppen bilden, Zugang einrichten – und den Kurs geprüft veröffentlichen.* · 5 Folien · 2:06 min
+*Rollen vergeben, Gruppen bilden, Zugang einrichten – und den Kurs geprüft veröffentlichen.* · 5 Folien · 2:35 min
 
 <video controls preload="none" width="100%" src="../media/6-openolat-kursaufbau/05-mitglieder-gruppen-freigabe.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/6-openolat-kursaufbau/05-mitglieder-gruppen-freigabe.vtt" default></video>
 
@@ -101,7 +101,7 @@ Vom leeren Kurs zum strukturierten Lernpfad – Klick für Klick.
 
     **Folie 3:** Damit Studierende in den Kurs kommen, richten Sie in den Einstellungen ein Angebot ein. Häufig nutzen Sie dafür einen Zugangscode, den Sie in der ersten Sitzung bekannt geben. Für offene Kurse gibt es das Angebot Frei verfügbar. Feste Listen tragen Sie dagegen ohne Angebot direkt in der Mitgliederverwaltung ein oder importieren sie. Wichtig: Erst publizieren, dann freigeben, sonst sehen Studierende Ihre Änderungen nicht.
 
-    **Folie 4:** So gehen Sie typischerweise vor. Erstens: Öffnen Sie in der Administration des Kurses die Einstellungen und dort den Bereich Freigabe. Zweitens: Stellen Sie den Zugang für Teilnehmerinnen und Teilnehmer auf buchbare und offene Angebote und fügen Sie dann ein Angebot hinzu, zum Beispiel einen Zugangscode. In älteren Versionen heißt das Buchungsmethode. Drittens: Setzen Sie den Status auf veröffentlicht. Viertens: Melden Sie sich mit einem Testkonto an und klicken Sie den Kurs aus Studierendensicht durch. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+    **Folie 4:** So gehen Sie vor. Erstens: Öffnen Sie in der Administration die Einstellungen und dort den Reiter Freigabe. Zweitens: Stellen Sie den Zugang für Teilnehmerinnen und Teilnehmer auf buchbare und offene Angebote, speichern Sie und fügen Sie ein Angebot hinzu, zum Beispiel einen Zugangscode. Drittens: Setzen Sie oben den Status von Vorbereitung auf Veröffentlicht. Melden Sie sich danach mit einem Testkonto an und klicken Sie den Kurs aus Studierendensicht durch.
 
     **Folie 5:** Zum Mitnehmen: Publizieren, freigeben, prüfen. Klicken Sie Ihren Kurs einmal mit den Augen Ihrer Studierenden durch, bevor das Semester startet. So finden Sie fehlende Freischaltungen und unklare Titel rechtzeitig. Damit ist der Kursaufbau abgeschlossen. Wenn Sie tiefer einsteigen möchten, geht es im Bereich Fortgeschrittene Themen weiter.
 

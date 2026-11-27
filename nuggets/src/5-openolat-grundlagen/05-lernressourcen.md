@@ -64,29 +64,10 @@ Besonders praktisch ist der Fragenpool, ein eigener Bereich neben dem Autorenber
 
 ## Klick für Klick: Test in einen Kurs einbinden
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurseditor <span>Kursbaustein einfügen</span></div>
-<div class="body"><div class="side">
-
-<div><span class="step">1</span>Baustein <strong>Test</strong></div>
-<div>&nbsp;&nbsp;Titel und Beschreibung</div>
-<div class="hl">&nbsp;&nbsp;<span class="step">2</span>Test-Konfiguration</div>
-
-</div><div class="main">
-
-<span class="step">3</span> <span class="btn">Test-Lernressource auswählen</span>
-
-<span class="step">4</span> Vorhandenen Test auswählen:
-<div class="field hl">Selbsttest Statistik – Woche 1</div>
-
-<span class="step">5</span> Kursvorschau prüfen, dann <span class="btn">Publizieren</span>
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 5-openolat-grundlagen/05-test-einbinden -->
 
 <!--
-So binden Sie einen vorhandenen Test typischerweise ein. Erstens: Fügen Sie im Kurseditor einen Baustein vom Typ Test ein. Zweitens: Öffnen Sie den Reiter für die Test-Konfiguration. Drittens: Klicken Sie auf Test-Lernressource auswählen, in älteren Versionen auf Wählen, erstellen oder importieren. Viertens: Wählen Sie Ihren Test aus dem Autorenbereich aus. Fünftens: Prüfen Sie die Kursvorschau und publizieren Sie. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+So binden Sie einen vorhandenen Test ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Test ein. Zweitens: Öffnen Sie den Reiter Test-Konfiguration. Drittens: Klicken Sie bei der Test-Lernressource auf Auswählen. Viertens: Wählen Sie unter Meine Einträge Ihren Test aus. Prüfen Sie danach die Kursvorschau und publizieren Sie.
 -->
 
 ---

@@ -71,30 +71,10 @@ So sieht das Ergebnis im Kursbaum aus. Ganz oben steht eine Willkommensseite. Da
 
 ## Klick für Klick: Woche anlegen
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurseditor <span class="btn">Kursbaustein einfügen</span> <span class="btn">Publizieren</span></div>
-<div class="body">
-<div class="side">
-<div>Kurs</div>
-<div>&nbsp;├ Willkommen</div>
-<div class="hl">&nbsp;├ Woche 1: Thema</div>
-<div>&nbsp;│ &nbsp;└ Lernziele</div>
-</div>
-<div class="main">
-
-<span class="step">1</span> Position im Baum wählen
-<span class="step">2</span> Baustein **Struktur** einfügen
-<span class="step">3</span> Titel:
-<div class="field hl">Woche 1: Thema</div>
-
-<span class="step">4</span> Darunter Seite, Video, Aufgabe, Selbsttest einfügen
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 6-openolat-kursaufbau/02-woche-anlegen -->
 
 <!--
-Im Kurseditor gehen Sie typischerweise so vor. Erstens: Markieren Sie im Kursbaum die Stelle, an der die Woche stehen soll. Zweitens: Klicken Sie auf Kursbaustein einfügen und wählen Sie Struktur. Drittens: Geben Sie einen klaren Titel ein. Viertens: Fügen Sie darunter die Inhalte nach Ihrem Muster ein. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen. Änderungen werden erst nach dem Publizieren sichtbar.
+Im Kurseditor gehen Sie so vor. Erstens: Markieren Sie im Kursbaum die Stelle, an der die Woche stehen soll. Zweitens: Klicken Sie auf Kursbausteine einfügen und wählen Sie Struktur. Drittens: Geben Sie einen klaren Titel ein, etwa die Woche mit ihrem Thema, und speichern Sie. Viertens: Fügen Sie darunter die Inhalte nach Ihrem Muster ein, hier eine Seite mit den Lernzielen. Änderungen werden erst nach dem Publizieren sichtbar.
 -->
 
 ---

@@ -1,97 +1,94 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.703
+00:00:00.500 --> 00:00:03.575
 Willkommen zum letzten Nugget dieser Reihe.
 
-00:00:02.703 --> 00:00:08.083
+00:00:03.575 --> 00:00:11.083
 Ein gut gebauter Kurs steckt voller Arbeit, und es wäre schade, ihn nach einem Semester liegen zu lassen.
 
-00:00:08.083 --> 00:00:17.972
+00:00:11.083 --> 00:00:24.884
 Sie erfahren, wie Sie einen Kurs für das nächste Semester kopieren, wie Sie ihn exportieren und worauf Sie achten, wenn Sie ihn als offenes Bildungsmaterial mit Kolleginnen und Kollegen teilen.
 
-00:00:19.072 --> 00:00:20.143
+00:00:25.984 --> 00:00:27.399
 Es gibt zwei Wege.
 
-00:00:20.143 --> 00:00:22.821
+00:00:27.399 --> 00:00:30.937
 Kopieren nutzen Sie für das nächste Semester.
 
-00:00:22.821 --> 00:00:30.201
+00:00:30.937 --> 00:00:40.687
 Inhalte und Struktur bleiben erhalten, die Teilnehmenden werden nicht übernommen, und Sie passen nur Termine und Details an.
 
-00:00:30.201 --> 00:00:36.212
+00:00:40.687 --> 00:00:48.628
 Exportieren erzeugt eine Archivdatei, die andere Lehrende in ihr eigenes OpenOLAT importieren können.
 
-00:00:36.212 --> 00:00:41.627
+00:00:48.628 --> 00:00:55.783
 Tests sind in OpenOLAT ohnehin eigene Lernressourcen, und Fragen pflegen Sie im Fragenpool.
 
-00:00:41.627 --> 00:00:45.674
+00:00:55.783 --> 00:01:01.130
 Dann können Sie sie in mehreren Kursen verwenden und gezielt teilen.
 
-00:00:46.774 --> 00:00:48.825
-So gehen Sie typischerweise vor.
+00:01:02.030 --> 00:01:03.342
+So gehen Sie vor.
 
-00:00:48.825 --> 00:00:49.338
+00:01:04.242 --> 00:01:05.055
 Erstens:
 
-00:00:49.338 --> 00:00:51.902
-Öffnen Sie im Autorenbereich Ihren Kurs.
+00:01:05.055 --> 00:01:09.426
+Öffnen Sie im Kurs das Menü Administration.
 
-00:00:51.902 --> 00:00:52.479
+00:01:10.326 --> 00:01:11.037
 Zweitens:
 
-00:00:52.479 --> 00:00:56.773
-Wählen Sie im Administrationsmenü Kopieren oder Inhalt exportieren.
+00:01:11.037 --> 00:01:15.698
+Mit Inhalt exportieren laden Sie eine Archivdatei herunter.
 
-00:00:56.773 --> 00:00:57.350
-Drittens:
-
-00:00:57.350 --> 00:01:01.965
-Beim Kopieren vergeben Sie einen neuen Titel mit dem passenden Semester.
-
-00:01:01.965 --> 00:01:02.542
-Viertens:
-
-00:01:02.542 --> 00:01:05.554
-Beim Export laden Sie die Archivdatei herunter.
-
-00:01:05.554 --> 00:01:09.528
+00:01:15.698 --> 00:01:20.596
 Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken.
 
-00:01:09.528 --> 00:01:13.246
-Die Menüpunkte können je nach Version etwas anders heißen.
+00:01:21.496 --> 00:01:22.399
+Drittens:
 
-00:01:14.346 --> 00:01:18.566
+00:01:22.399 --> 00:01:28.616
+Mit Kopieren legen Sie eine Kopie für das nächste Semester an.
+
+00:01:29.516 --> 00:01:30.166
+Viertens:
+
+00:01:30.166 --> 00:01:36.668
+Vergeben Sie einen neuen Titel mit dem passenden Semester und bestätigen Sie mit Kopieren.
+
+00:01:41.716 --> 00:01:47.144
 Für das Teilen als offenes Bildungsmaterial gilt eine kurze Checkliste.
 
-00:01:18.566 --> 00:01:23.499
+00:01:47.144 --> 00:01:53.490
 Geben Sie eine Lizenz an, zum Beispiel Creative Commons Namensnennung in Version 4.
 
-00:01:23.499 --> 00:01:26.649
+00:01:53.490 --> 00:01:57.542
 Teilen Sie nur Material, an dem Sie die Rechte haben.
 
-00:01:26.649 --> 00:01:31.404
+00:01:57.542 --> 00:02:03.659
 Entfernen Sie alle personenbezogenen Daten wie Namen, Forenbeiträge und Abgaben.
 
-00:01:31.404 --> 00:01:33.544
+00:02:03.659 --> 00:02:06.411
 Legen Sie offen, wo KI geholfen hat.
 
-00:01:33.544 --> 00:01:38.596
+00:02:06.411 --> 00:02:12.910
 Und dann teilen Sie Ihren Kurs im Forum dieser Seite im Bereich Dateien und Material.
 
-00:01:39.696 --> 00:01:40.485
+00:02:14.010 --> 00:02:15.055
 Zum Mitnehmen:
 
-00:01:40.485 --> 00:01:48.653
+00:02:15.055 --> 00:02:25.880
 Gute Lehre wird besser, wenn man sie teilt, offen lizenziert, ohne personenbezogene Daten und mit einem ehrlichen Hinweis auf den Einsatz von KI.
 
-00:01:48.653 --> 00:01:51.696
+00:02:25.880 --> 00:02:29.912
 Damit sind Sie am Ende dieser Nugget-Reihe angekommen.
 
-00:01:51.696 --> 00:01:53.217
+00:02:29.912 --> 00:02:31.927
 Vielen Dank fürs Mitmachen.
 
-00:01:53.217 --> 00:01:57.273
+00:02:31.927 --> 00:02:37.302
 Erzählen Sie uns im Forum, was bei Ihnen funktioniert hat und was nicht.
 
-00:01:57.273 --> 00:01:59.132
+00:02:37.302 --> 00:02:39.766
 Wir freuen uns auf den Austausch.

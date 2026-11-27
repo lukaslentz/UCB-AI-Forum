@@ -1,0 +1,29 @@
+{
+ "id": "8-scorm-und-video/05-panopto-in-olat",
+ "titel": "Panopto-Video in OpenOLAT einbetten",
+ "url": null,
+ "dauer": 87.67,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Kursbaustein HTML-Seite einfügen und benennen",
+   "t": 0.63
+  },
+  {
+   "n": 2,
+   "text": "Seiteninhalt ▸ Erstellen ▸ Dateiname vergeben",
+   "t": 19.86
+  },
+  {
+   "n": 3,
+   "text": "Quelltext öffnen ▸ Einbettungscode einfügen ▸ Speichern",
+   "t": 33.26
+  },
+  {
+   "n": 4,
+   "text": "Publizieren – das Video erscheint im Kurs",
+   "t": 49.06
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

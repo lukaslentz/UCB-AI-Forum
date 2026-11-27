@@ -1,0 +1,29 @@
+{
+ "id": "5-openolat-grundlagen/04-baustein-einfuegen",
+ "titel": "Kursbaustein einfügen",
+ "url": null,
+ "dauer": 33.94,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Stelle im Kursmenü wählen ▸ Kursbausteine einfügen",
+   "t": 0.63
+  },
+  {
+   "n": 2,
+   "text": "Typ wählen: Seite",
+   "t": 5.1
+  },
+  {
+   "n": 3,
+   "text": "Titel und Beschreibung: sprechender Titel",
+   "t": 13.75
+  },
+  {
+   "n": 4,
+   "text": "Seiteninhalt ▸ Seite editieren",
+   "t": 23.01
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

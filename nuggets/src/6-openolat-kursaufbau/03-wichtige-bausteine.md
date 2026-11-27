@@ -52,32 +52,10 @@ Für Aktivität und Rückmeldung sind drei weitere Bausteine zentral. Im Forum s
 
 ## Klick für Klick: Seite einfügen und befüllen
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurseditor <span class="btn">Kursbaustein einfügen</span></div>
-<div class="body">
-<div class="side">
-<div>Seite</div>
-<div>Ordner</div>
-<div>Forum</div>
-<div>Aufgabe</div>
-<div>Test · Selbsttest</div>
-<div>Video</div>
-</div>
-<div class="main">
-
-<span class="step">1</span> Baustein **Seite** wählen
-<span class="step">2</span> Tab Titel und Beschreibung:
-<div class="field hl">Lernziele &amp; Überblick – Woche 1</div>
-
-<span class="step">3</span> Tab Seiteninhalt: <span class="btn">Seite editieren</span>
-<span class="step">4</span> Text eingeben, speichern
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 6-openolat-kursaufbau/03-seite-befuellen -->
 
 <!--
-Probieren wir es mit einer Seite aus. Erstens: Klicken Sie im Kurseditor auf Kursbaustein einfügen und wählen Sie Seite. Zweitens: Vergeben Sie einen sprechenden Titel. Drittens: Wechseln Sie zum Reiter Seiteninhalt und klicken Sie auf Seite editieren. Viertens: Geben Sie Ihren Text ein und speichern Sie. Die Bezeichnungen der Reiter können je nach Version und Hochschule leicht abweichen. Danach publizieren Sie den Kurs.
+Probieren wir es mit einer Seite aus. Erstens: Klicken Sie im Kurseditor auf Kursbausteine einfügen und wählen Sie Seite. Zweitens: Vergeben Sie einen sprechenden Titel und speichern Sie. Drittens: Wechseln Sie zum Reiter Seiteninhalt und klicken Sie auf Seite editieren. Viertens: Wählen Sie Inhalt hinzufügen, dann Text, und schreiben Sie los. Änderungen werden automatisch gespeichert. Danach publizieren Sie den Kurs.
 -->
 
 ---

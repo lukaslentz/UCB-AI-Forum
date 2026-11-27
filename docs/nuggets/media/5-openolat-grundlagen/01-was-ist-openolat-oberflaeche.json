@@ -1,16 +1,19 @@
 {
  "video": "01-was-ist-openolat-oberflaeche.mp4",
  "vtt": "01-was-ist-openolat-oberflaeche.vtt",
- "dauer": 119.84322,
- "hash": "7c28891532ef",
+ "dauer": 152.64322,
+ "hash": "baac3b44619c",
  "titel": "Was ist OpenOLAT? Oberfläche und Navigation",
  "beschreibung": "Das Lernmanagementsystem OpenOLAT kennenlernen und sich in der Oberfläche sicher zurechtfinden.",
  "folien": 5,
  "skript": [
   "Willkommen zu diesem Nugget. Ihre Hochschule nutzt OpenOLAT, und Sie möchten damit starten? Dann klären wir zuerst, was OpenOLAT eigentlich ist und wie die Oberfläche aufgebaut ist. Danach wissen Sie, wo Ihre Kurse liegen, wo Sie neue Kurse anlegen und wo Sie Ihre persönlichen Einstellungen finden.",
   "OpenOLAT ist ein Lernmanagementsystem, dessen Quellcode offen ist. Ihre Hochschule betreibt es meist auf eigenen Servern. Im Mittelpunkt steht der Kurs. Er bündelt Material, Aktivitäten wie Übungen und Tests, die Kommunikation mit Studierenden und die Bewertung. Viele Inhalte, etwa Tests, liegen als eigenständige Lernressourcen vor und lassen sich in mehreren Kursen verwenden. Stellen Sie sich einen Kurs am besten als digitalen Raum Ihrer Lehrveranstaltung vor.",
-  "Schauen wir auf die Hauptnavigation am oberen Rand. Erstens: Unter Kurse finden Sie alle Kurse, in denen Sie Mitglied sind, dazu Ihre Favoriten und oft einen Katalog. Zweitens: Unter Gruppen liegen Übungs- und Projektgruppen. Drittens: Im Autorenbereich erstellen Sie Kurse und Lernressourcen. Viertens: Über die persönlichen Werkzeuge oben rechts erreichen Sie Ihre Einstellungen, zum Beispiel Ihr Profil, und können sich dort abmelden. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.",
+  "Schauen wir auf die Hauptnavigation am oberen Rand. Erstens: Unter Kurse finden Sie alle Kurse, in denen Sie Mitglied sind, dazu Ihre Favoriten. Zweitens: Unter Gruppen liegen Übungs- und Projektgruppen. Drittens: Im Autorenbereich erstellen Sie Kurse und Lernressourcen. Viertens: Über die persönlichen Werkzeuge oben rechts erreichen Sie Ihr Profil und Ihre Einstellungen und können sich dort abmelden.",
   "Wenn Sie einen Kurs öffnen, sehen Sie links das Kursmenü. Es besteht aus Kursbausteinen, zum Beispiel einer Struktur je Woche, einem Test oder einem Forum. Als Besitzerin oder Besitzer eines Kurses erreichen Sie über die Leiste oben zusätzliche Werkzeuge. Dazu gehören die Einstellungen, die Mitgliederverwaltung, der Kurseditor und das Bewertungswerkzeug. Studierende sehen diese Werkzeuge nicht.",
   "Zum Mitnehmen: Unter Kurse finden Sie alles, worin Sie lehren oder lernen. Im Autorenbereich erstellen Sie Neues. Mehr Navigation brauchen Sie für den Start nicht. Wer in einem Kurs was sehen und tun darf, hängt von der Rolle ab. Genau darum geht es im nächsten Nugget: Rollen und Rechte."
+ ],
+ "klick": [
+  "5-openolat-grundlagen/01-hauptnavigation"
  ]
 }

@@ -1,62 +1,77 @@
 /* @theme nugget */
-/* Keine externen Schriften (Datenschutz): lokal installierte Schrift, sonst Systemschrift */
+/*
+ * UCB-Layout (Umwelt-Campus Birkenfeld: Grün #298836, Versalien mit Sperrung, eckige Elemente, grüner Akzentstrich),
+ * Apple-Gestaltungsgrundsätze als übergreifende Richtlinie (Systemschrift, Weißraum, Kontrast, ruhige Flächen).
+ * Keine externen Schriften (Datenschutz).
+ */
 
 section {
   width: 1280px; height: 720px;
-  font-family: 'Inter', system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Roboto, Arial, sans-serif;
   font-size: 30px; line-height: 1.45;
-  color: #1f2340; background: #ffffff;
+  color: #1d1d1f; background: #ffffff;
   padding: 64px 80px 56px;
-  border-top: 14px solid #3f51b5;
+  border-top: 10px solid #298836;
   display: flex; flex-direction: column; justify-content: flex-start;
 }
-h1 { font-size: 50px; font-weight: 800; color: #1a237e; margin: 0 0 24px; line-height: 1.15; }
-h2 { font-size: 40px; font-weight: 800; color: #1a237e; margin: 0 0 22px; line-height: 1.2; }
-h3 { font-size: 30px; color: #3f51b5; margin: 0 0 12px; }
-strong { color: #283593; }
+h1 { font-size: 50px; font-weight: 500; color: #1d1d1f; margin: 0 0 24px; line-height: 1.15; text-transform: uppercase; letter-spacing: .03em; }
+h2 { font-size: 36px; font-weight: 500; color: #1d1d1f; margin: 0 0 26px; line-height: 1.2; text-transform: uppercase; letter-spacing: .05em; }
+h2::after { content: ''; display: block; width: 72px; height: 4px; background: #298836; margin-top: 14px; }
+h3 { font-size: 26px; font-weight: 600; color: #22742e; margin: 0 0 12px; text-transform: uppercase; letter-spacing: .04em; }
+strong { color: #1d1d1f; font-weight: 700; }
 ul, ol { margin: 0; padding-left: 1.2em; }
 li { margin: 6px 0; }
-li::marker { color: #f9a825; }
-code { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', Consolas, monospace; background: #eef0fa; padding: 2px 8px; border-radius: 6px; font-size: .9em; }
-pre { background: #1e1e2e; color: #e6e6f0; border-radius: 12px; padding: 20px 24px; font-size: 22px; line-height: 1.5; }
+li::marker { color: #298836; }
+code { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; background: #f3f3f3; padding: 2px 8px; border-radius: 4px; font-size: .9em; }
+pre { background: #1d1d1f; color: #f5f5f7; border-radius: 6px; padding: 20px 24px; font-size: 22px; line-height: 1.5; }
 pre code { background: none; padding: 0; color: inherit; }
 table { border-collapse: collapse; font-size: 24px; width: 100%; }
-th { background: #3f51b5; color: #fff; text-align: left; padding: 10px 14px; }
-td { border-bottom: 1px solid #dde0f0; padding: 10px 14px; }
-blockquote { border-left: 8px solid #f9a825; background: #fff8e1; margin: 0; padding: 16px 24px; border-radius: 0 10px 10px 0; font-size: 28px; }
-footer { position: absolute; font-size: 16px; color: #7a7f9e; left: 80px; bottom: 22px; }
-section::after { content: attr(data-marpit-pagination); position: absolute; font-size: 16px; color: #7a7f9e; right: 80px; bottom: 22px; }
+th { background: #f3f3f3; color: #1d1d1f; text-align: left; padding: 10px 14px; border-bottom: 3px solid #298836; }
+td { border-bottom: 1px solid #e3e3e3; padding: 10px 14px; }
+blockquote { border-left: 6px solid #298836; background: #f3f3f3; margin: 0; padding: 16px 24px; border-radius: 0 4px 4px 0; font-size: 28px; }
+footer { position: absolute; font-size: 16px; color: #6e6e73; left: 80px; bottom: 22px; letter-spacing: .02em; }
+section::after { content: attr(data-marpit-pagination); position: absolute; font-size: 16px; color: #6e6e73; right: 80px; bottom: 22px; }
 
-/* Titelfolie */
-section.lead { background: linear-gradient(135deg, #1a237e 0%, #3f51b5 100%); color: #fff; justify-content: center; border-top: none; }
-section.lead h1 { color: #fff; font-size: 60px; }
-section.lead p { color: #e8eaf6; font-size: 30px; }
-section.lead .kicker { align-self: flex-start; display: inline-block; background: #f9a825; color: #1a237e; font-weight: 800; padding: 6px 16px; border-radius: 30px; font-size: 22px; letter-spacing: .05em; text-transform: uppercase; margin-bottom: 26px; }
-section.lead footer, section.lead::after { color: #c5cae9; }
+/* Titelfolie: UCB-Grün */
+section.lead { background: #298836; color: #fff; justify-content: center; border-top: none; }
+section.lead h1 { color: #fff; font-size: 58px; font-weight: 400; }
+section.lead h1::after { content: ''; display: block; width: 96px; height: 5px; background: #fff; margin-top: 22px; }
+section.lead p { color: rgba(255,255,255,.92); font-size: 30px; }
+section.lead strong { color: #fff; }
+section.lead .kicker { align-self: flex-start; display: inline-block; background: #fff; color: #22742e; font-weight: 600; padding: 6px 16px; border-radius: 2px; font-size: 20px; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 30px; }
+section.lead footer, section.lead::after { color: rgba(255,255,255,.75); }
 
 /* Merksatz / Abschluss */
-section.merke { background: #fff8e1; border-top-color: #f9a825; justify-content: center; }
-section.merke blockquote { font-size: 38px; font-weight: 600; background: #fff; }
+section.merke { background: #f3f3f3; justify-content: center; }
+section.merke blockquote { font-size: 36px; font-weight: 500; background: #fff; }
 
-/* Zwei Spalten */
+/* Zwei Spalten, Kästen */
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-.box { background: #eef0fa; border-radius: 14px; padding: 20px 26px; }
-.box.warn { background: #fdecea; }
-.box.ok { background: #e8f5e9; }
-.small { font-size: 22px; color: #555a7a; }
+.box { background: #f3f3f3; border-radius: 4px; padding: 20px 26px; border-top: 4px solid #298836; }
+.box.warn { background: #fdf0ec; border-top-color: #c0392b; }
+.box.ok { background: #eef6ef; border-top-color: #298836; }
+.small { font-size: 22px; color: #5f5f64; }
 
-/* Schematische Oberfläche für Klick-für-Klick-Anleitungen */
-.ui { border: 2px solid #c5cae9; border-radius: 12px; overflow: hidden; font-size: 21px; box-shadow: 0 6px 20px rgba(26,35,126,.12); }
-.ui .bar { background: #e8eaf6; padding: 8px 16px; font-weight: 600; color: #3949ab; display: flex; gap: 22px; align-items: center; }
-.ui .bar .dots::before { content: '● ● ●'; color: #9fa8da; letter-spacing: 2px; }
+/* Echte Klick-für-Klick-Aufnahme (Vorschaubild; im Video läuft der Clip) */
+.klick { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; }
+.klick img { max-width: 100%; max-height: 470px; border: 1px solid #d2d2d7; border-radius: 6px; box-shadow: 0 8px 28px rgba(0,0,0,.12); }
+.klick-hint { font-size: 18px; color: #6e6e73; margin-top: 10px; text-align: center; }
+
+/* Schematische Oberfläche (nur noch Altbestand) */
+.ui { border: 1px solid #d2d2d7; border-radius: 6px; overflow: hidden; font-size: 21px; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.ui .bar { background: #298836; padding: 8px 16px; font-weight: 500; color: #fff; display: flex; gap: 22px; align-items: center; }
+.ui .bar .dots::before { content: '● ● ●'; color: rgba(255,255,255,.6); letter-spacing: 2px; }
 .ui .body { padding: 16px 20px; background: #fff; display: flex; gap: 18px; }
-.ui .side { min-width: 230px; border-right: 1px dashed #c5cae9; padding-right: 14px; }
-.ui .side div { padding: 4px 8px; border-radius: 6px; }
+.ui .side { min-width: 230px; border-right: 1px solid #e3e3e3; padding-right: 14px; }
+.ui .side div { padding: 4px 8px; border-radius: 4px; }
 .ui .main { flex: 1; }
-.ui .btn { display: inline-block; background: #3f51b5; color: #fff; padding: 5px 14px; border-radius: 6px; margin: 2px 4px; }
-.ui .field { border: 1px solid #c5cae9; border-radius: 6px; padding: 4px 10px; margin: 4px 0; color: #777; }
-.ui .hl { outline: 4px solid #f9a825; outline-offset: 2px; border-radius: 6px; }
-.step { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: #f9a825; color: #1a237e; font-weight: 800; font-size: 20px; margin-right: 8px; vertical-align: middle; }
-.term { background: #1e1e2e; color: #e6e6f0; font-family: 'JetBrains Mono', 'DejaVu Sans Mono', Consolas, monospace; border-radius: 12px; padding: 18px 22px; font-size: 21px; line-height: 1.55; white-space: pre-wrap; }
-.term .p { color: #a6e3a1; } .term .c { color: #89b4fa; } .term .d { color: #9399b2; }
-.hint { font-size: 18px; color: #8a8fae; margin-top: 10px; }
+.ui .btn { display: inline-block; background: #298836; color: #fff; padding: 5px 14px; border-radius: 2px; margin: 2px 4px; }
+.ui .field { border: 1px solid #d2d2d7; border-radius: 4px; padding: 4px 10px; margin: 4px 0; color: #6e6e73; }
+.ui .hl { outline: 3px solid #298836; outline-offset: 2px; border-radius: 4px; }
+.step { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: #298836; color: #fff; font-weight: 700; font-size: 19px; margin-right: 8px; vertical-align: middle; }
+.term { background: #1d1d1f; color: #f5f5f7; font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; border-radius: 6px; padding: 18px 22px; font-size: 21px; line-height: 1.55; white-space: pre-wrap; }
+.term .p { color: #7ed58a; } .term .c { color: #8ab4f8; } .term .d { color: #a1a1a6; }
+.hint { font-size: 18px; color: #6e6e73; margin-top: 10px; }
+
+/* Bilder (Screenshots, Folien) mit dezentem Rahmen */
+.cols img, section > p > img { border: 1px solid #d2d2d7; border-radius: 4px; }

@@ -1,0 +1,29 @@
+{
+ "id": "5-openolat-grundlagen/05-test-einbinden",
+ "titel": "Test in einen Kurs einbinden",
+ "url": null,
+ "dauer": 35.66,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Kursbausteine einfügen ▸ Test",
+   "t": 0.62
+  },
+  {
+   "n": 2,
+   "text": "Reiter Test-Konfiguration",
+   "t": 13.32
+  },
+  {
+   "n": 3,
+   "text": "Test-Lernressource: Auswählen",
+   "t": 18.46
+  },
+  {
+   "n": 4,
+   "text": "Eigenen Test aus dem Autorenbereich wählen",
+   "t": 23.03
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

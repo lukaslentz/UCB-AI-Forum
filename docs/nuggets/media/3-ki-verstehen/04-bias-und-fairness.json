@@ -1,10 +1,10 @@
 {
  "video": "04-bias-und-fairness.mp4",
- "hash": "fb1ccf0292f2",
+ "hash": "b0280c36a815",
  "titel": "Bias und Fairness",
  "beschreibung": "Woher Verzerrungen in KI kommen, wen sie treffen und wie Sie das in der Lehre aufgreifen.",
  "folien": 5,
- "dauer": 131.703003,
+ "dauer": 184.23322,
  "skript": [
   "Willkommen zu diesem Nugget. Künstliche Intelligenz wirkt neutral, schließlich ist sie eine Maschine. Doch Sprachmodelle übernehmen die Muster aus ihren Daten, und damit auch deren Schieflagen. In diesem Nugget erfahren Sie, woher solche Verzerrungen stammen, wie sie sich zeigen, welche Folgen sie in Prüfungen haben können und wie Sie das Thema produktiv in Ihre Lehre einbauen.",
   "Bias bedeutet systematische Verzerrung. Die wichtigste Quelle sind die Trainingsdaten. Sie stammen aus menschlichen Texten und spiegeln damit auch Stereotype und Ungleichgewichte unserer Gesellschaft. Außerdem sind bestimmte Sprachen und Perspektiven überrepräsentiert, vor allem englischsprachige und westliche. Im Nachtraining fließen zudem die Vorlieben der bewertenden Menschen ein. Und schließlich entsteht Schaden oft erst dadurch, dass Ausgaben ungeprüft übernommen werden.",
@@ -12,5 +12,6 @@
   "Bias ist auch ein hervorragendes Lernthema. Lassen Sie Studierende KI-Ausgaben gezielt auf Stereotype untersuchen. Ein einfacher Einstieg: Lassen Sie ein Bild zum Begriff Professor erzeugen und diskutieren Sie, wer darauf zu sehen ist. Für Ihre eigene Arbeit gilt: Überlassen Sie Entscheidungen über Menschen, etwa über Noten, nicht der KI. Nutzen Sie Detektoren nicht als Beweis. Und lesen Sie KI-erzeugte Materialien gegen, bevor Sie sie einsetzen.",
   "Zum Mitnehmen: Künstliche Intelligenz ist nicht neutral. Sie übernimmt die Schieflagen ihrer Daten und kann bestimmte Gruppen benachteiligen, auch in Prüfungen. Diese Ausgaben kritisch zu prüfen ist Ihre Verantwortung und zugleich ein wertvolles Lernziel für Ihre Studierenden. Im nächsten Nugget blicken wir nach vorn: Was passiert, wenn KI nicht nur antwortet, sondern selbst handelt? Es geht um den Schritt vom Chatbot zum Agenten."
  ],
- "vtt": "04-bias-und-fairness.vtt"
+ "vtt": "04-bias-und-fairness.vtt",
+ "klick": []
 }

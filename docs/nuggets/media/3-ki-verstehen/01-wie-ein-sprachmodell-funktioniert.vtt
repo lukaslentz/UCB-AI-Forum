@@ -1,103 +1,103 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.035
+00:00:00.500 --> 00:00:03.294
 Willkommen zu diesem Nugget.
 
-00:00:02.035 --> 00:00:05.871
+00:00:03.294 --> 00:00:10.280
 Chatbots wirken oft, als würden sie wirklich verstehen und nachdenken.
 
-00:00:05.871 --> 00:00:08.118
+00:00:10.280 --> 00:00:14.371
 Was passiert aber tatsächlich im Inneren?
 
-00:00:08.118 --> 00:00:17.381
+00:00:14.371 --> 00:00:31.236
 In den nächsten Minuten sehen Sie, wie ein Sprachmodell trainiert wird, wie es eine Antwort Stück für Stück erzeugt und warum es sich im Gespräch so hilfsbereit verhält.
 
-00:00:17.381 --> 00:00:20.560
+00:00:31.236 --> 00:00:37.024
 Sie brauchen dafür keinerlei Vorwissen aus der Informatik.
 
-00:00:21.660 --> 00:00:24.606
+00:00:38.124 --> 00:00:42.602
 Ein Sprachmodell entsteht in zwei Trainingsphasen.
 
-00:00:24.606 --> 00:00:30.203
+00:00:42.602 --> 00:00:51.111
 Im Vortraining verarbeitet es enorme Mengen an Text aus Büchern, Webseiten und anderen Quellen.
 
-00:00:30.203 --> 00:00:32.029
+00:00:51.111 --> 00:00:53.888
 Die Aufgabe ist immer dieselbe:
 
-00:00:32.029 --> 00:00:34.032
+00:00:53.888 --> 00:00:56.933
 das nächste Wortstück vorhersagen.
 
-00:00:34.032 --> 00:00:39.394
+00:00:56.933 --> 00:01:05.084
 Im Nachtraining wird das Modell dann gezielt zu einem hilfreichen Gesprächspartner geformt.
 
-00:00:39.394 --> 00:00:40.749
+00:01:05.084 --> 00:01:07.144
 Danach wird es genutzt.
 
-00:00:40.749 --> 00:00:41.220
+00:01:07.144 --> 00:01:07.860
 Wichtig:
 
-00:00:41.220 --> 00:00:44.755
+00:01:07.860 --> 00:01:13.234
 Während Sie chatten, verändert sich das Modell selbst nicht.
 
-00:00:44.755 --> 00:00:47.524
+00:01:13.234 --> 00:01:17.444
 Es lernt nicht einfach aus Ihrem Gespräch dazu.
 
-00:00:48.624 --> 00:00:49.421
+00:01:18.544 --> 00:01:19.927
 Ein Beispiel.
 
-00:00:49.421 --> 00:00:50.402
+00:01:19.927 --> 00:01:21.629
 Der Satz lautet:
 
-00:00:50.402 --> 00:00:53.468
+00:01:21.629 --> 00:01:26.949
 Die Vorlesung beginnt heute um acht Uhr im großen.
 
-00:00:53.468 --> 00:00:58.250
+00:01:26.949 --> 00:01:35.248
 Das Modell berechnet nun für jedes mögliche Wortstück eine Wahrscheinlichkeit.
 
-00:00:58.250 --> 00:01:01.377
+00:01:35.248 --> 00:01:40.674
 Hörsaal ist sehr wahrscheinlich, Garten eher nicht.
 
-00:01:01.377 --> 00:01:06.098
+00:01:40.674 --> 00:01:48.867
 Eines davon wird ausgewählt, oft mit etwas Zufall, und an den Text angehängt.
 
-00:01:06.098 --> 00:01:07.814
+00:01:48.867 --> 00:01:51.846
 Dann beginnt alles von vorn.
 
-00:01:07.814 --> 00:01:10.696
+00:01:51.846 --> 00:01:56.846
 So entsteht eine ganze Antwort Stück für Stück.
 
-00:01:10.696 --> 00:01:16.214
+00:01:56.846 --> 00:02:06.422
 Der Zufall erklärt übrigens, warum dieselbe Frage unterschiedliche Antworten liefern kann.
 
-00:01:17.314 --> 00:01:23.302
+00:02:07.522 --> 00:02:15.398
 Nach dem Vortraining kann ein Modell zwar Texte fortsetzen, ist aber noch kein guter Gesprächspartner.
 
-00:01:23.302 --> 00:01:25.121
+00:02:15.398 --> 00:02:17.792
 Deshalb folgt das Nachtraining.
 
-00:01:25.121 --> 00:01:29.935
+00:02:17.792 --> 00:02:24.123
 Menschen vergleichen dabei verschiedene Antworten und bewerten, welche besser ist.
 
-00:01:29.935 --> 00:01:34.396
+00:02:24.123 --> 00:02:29.992
 Das Modell wird so angepasst, dass es bevorzugte Antworten häufiger erzeugt.
 
-00:01:34.396 --> 00:01:36.920
+00:02:29.992 --> 00:02:33.312
 Daher kommt der höfliche, hilfsbereite Ton.
 
-00:01:36.920 --> 00:01:37.977
+00:02:33.312 --> 00:02:34.702
 Beachten Sie aber:
 
-00:01:37.977 --> 00:01:42.732
+00:02:34.702 --> 00:02:40.956
 Eine Antwort, die gut klingt und Menschen gefällt, ist nicht automatisch richtig.
 
-00:01:43.832 --> 00:01:44.547
+00:02:42.056 --> 00:02:43.252
 Zum Mitnehmen:
 
-00:01:44.547 --> 00:01:49.651
+00:02:43.252 --> 00:02:51.796
 Ein Sprachmodell setzt Text Stück für Stück so fort, wie es nach seinem Training wahrscheinlich ist.
 
-00:01:49.651 --> 00:01:56.747
+00:02:51.796 --> 00:03:03.671
 Das Nachtraining mit menschlichem Feedback macht es zu einem hilfsbereiten Gesprächspartner, aber nicht zu einer unfehlbaren Wissensquelle.
 
-00:01:56.747 --> 00:02:05.016
+00:03:03.671 --> 00:03:17.512
 Im nächsten Nugget schauen wir genauer auf die Wortstücke selbst, die sogenannten Token, und darauf, wie viel Text ein Modell gleichzeitig im Blick behalten kann.

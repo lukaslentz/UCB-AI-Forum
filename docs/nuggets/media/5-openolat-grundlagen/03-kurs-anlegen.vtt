@@ -1,109 +1,106 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.253
+00:00:00.500 --> 00:00:06.976
 In diesem Nugget legen Sie Ihren ersten eigenen Kurs in OpenOLAT an.
 
-00:00:04.253 --> 00:00:09.827
+00:00:06.976 --> 00:00:16.596
 Sie sehen, wo Sie dafür hinklicken, welche Angaben nötig sind und welchen Kurstyp Sie wählen sollten.
 
-00:00:09.827 --> 00:00:14.849
+00:00:16.596 --> 00:00:25.263
 Danach haben Sie einen leeren Kurs, den Sie im nächsten Schritt mit Inhalten füllen können.
 
-00:00:14.849 --> 00:00:16.946
+00:00:25.263 --> 00:00:28.882
 Sie brauchen dafür nur wenige Minuten.
 
-00:00:18.046 --> 00:00:21.092
+00:00:29.982 --> 00:00:33.654
 Bevor Sie klicken, lohnen sich vier kurze Fragen.
 
-00:00:21.092 --> 00:00:22.584
+00:00:33.654 --> 00:00:35.453
 Haben Sie Autorenrechte?
 
-00:00:22.584 --> 00:00:24.822
+00:00:35.453 --> 00:00:38.151
 Ohne diese fehlt der Autorenbereich.
 
-00:00:24.822 --> 00:00:28.925
+00:00:38.151 --> 00:00:43.097
 Gibt es eine Kursvorlage Ihrer Hochschule oder Ihres Fachbereichs?
 
-00:00:28.925 --> 00:00:30.666
+00:00:43.097 --> 00:00:45.195
 Dann sparen Sie viel Arbeit.
 
-00:00:30.666 --> 00:00:37.380
+00:00:45.195 --> 00:00:53.289
 Wählen Sie einen eindeutigen Titel mit Veranstaltung und Semester, damit Studierende den Kurs sicher finden.
 
-00:00:37.380 --> 00:00:40.115
+00:00:53.289 --> 00:00:56.586
 Und überlegen Sie, welches Kursdesign passt.
 
-00:00:40.115 --> 00:00:41.172
+00:00:56.586 --> 00:00:57.860
 Dazu gleich mehr.
 
-00:00:42.272 --> 00:00:43.854
-So geht es typischerweise.
+00:00:58.760 --> 00:01:00.984
+So sieht es in OpenOLAT aus.
 
-00:00:43.854 --> 00:00:44.341
+00:01:01.884 --> 00:01:02.481
 Erstens:
 
-00:00:44.341 --> 00:00:46.167
-Öffnen Sie den Autorenbereich.
+00:01:02.481 --> 00:01:06.140
+Öffnen Sie oben in der Leiste den Autorenbereich.
 
-00:00:46.167 --> 00:00:46.714
+00:01:07.040 --> 00:01:07.859
 Zweitens:
 
-00:00:46.714 --> 00:00:49.513
+00:01:07.859 --> 00:01:12.048
 Klicken Sie auf Erstellen und wählen Sie Kurs.
 
-00:00:49.513 --> 00:00:50.061
+00:01:14.640 --> 00:01:15.195
 Drittens:
 
-00:00:50.061 --> 00:00:55.233
-Geben Sie einen Titel ein, zum Beispiel Einführung in die Statistik mit dem Semester.
+00:01:15.195 --> 00:01:20.128
+Geben Sie einen eindeutigen Titel ein, am besten mit Veranstaltung und Semester.
 
-00:00:55.233 --> 00:00:55.781
+00:01:22.540 --> 00:01:23.471
 Viertens:
 
-00:00:55.781 --> 00:00:59.006
-Wählen Sie das Kursdesign, zum Beispiel mit Lernpfad.
+00:01:23.471 --> 00:01:28.124
+Wählen Sie das Kursdesign, hier mit Lernpfad.
 
-00:00:59.006 --> 00:00:59.554
+00:01:29.024 --> 00:01:29.871
 Fünftens:
 
-00:00:59.554 --> 00:01:01.319
-Bestätigen Sie mit Erstellen.
+00:01:29.871 --> 00:01:33.167
+Bestätigen Sie unten mit Erstellen.
 
-00:01:01.319 --> 00:01:03.692
-Anschließend öffnet sich der neue Kurs.
+00:01:33.167 --> 00:01:41.358
+Der neue Kurs öffnet sich direkt in den Einstellungen und steht im Status Vorbereitung.
 
-00:01:03.692 --> 00:01:08.134
-Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
-
-00:01:09.234 --> 00:01:11.825
+00:01:42.458 --> 00:01:45.933
 OpenOLAT kennt zwei grundlegende Kurstypen.
 
-00:01:11.825 --> 00:01:20.322
+00:01:45.933 --> 00:01:57.326
 Der Lernpfadkurs führt Studierende durch eine Reihenfolge, zeigt den Fortschritt an und erlaubt Termine und Erledigungskriterien je Baustein.
 
-00:01:20.322 --> 00:01:22.913
+00:01:57.326 --> 00:02:00.800
 Der herkömmliche Kurs ist frei navigierbar.
 
-00:01:22.913 --> 00:01:26.107
+00:02:00.800 --> 00:02:05.083
 Sichtbarkeit und Zugang steuern Sie dort über Regeln.
 
-00:01:26.107 --> 00:01:30.627
+00:02:05.083 --> 00:02:11.143
 Für neue Kurse empfehlen wir den Lernpfadkurs, weil er übersichtlicher ist.
 
-00:01:30.627 --> 00:01:36.412
+00:02:11.143 --> 00:02:18.900
 In neueren Versionen heißt diese Auswahl Kursdesign, der herkömmliche Kurs heißt dort Klassisch.
 
-00:01:37.512 --> 00:01:38.293
+00:02:20.000 --> 00:02:21.188
 Zum Mitnehmen:
 
-00:01:38.293 --> 00:01:44.987
+00:02:21.188 --> 00:02:31.368
 Ein neu angelegter Kurs ist zunächst leer und steht im Kursstatus Vorbereitung, ist also für Studierende nicht sichtbar.
 
-00:01:44.987 --> 00:01:52.184
+00:02:31.368 --> 00:02:42.311
 Sie können ihn also in aller Ruhe aufbauen, ausprobieren und umbauen, ohne dass jemand eine halbfertige Fassung zu sehen bekommt.
 
-00:01:52.184 --> 00:01:56.870
+00:02:42.311 --> 00:02:49.437
 Wie Sie Inhalte hinzufügen und Änderungen sichtbar machen, zeigt das nächste Nugget:
 
-00:01:56.870 --> 00:01:58.376
+00:02:49.437 --> 00:02:51.728
 Kurseditor und Publizieren.

@@ -1,97 +1,97 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:01.937
+00:00:00.500 --> 00:00:02.651
 Willkommen zu diesem Nugget.
 
-00:00:01.937 --> 00:00:05.631
+00:00:02.651 --> 00:00:08.181
 Künstliche Intelligenz wirkt neutral, schließlich ist sie eine Maschine.
 
-00:00:05.631 --> 00:00:10.299
+00:00:08.181 --> 00:00:15.171
 Doch Sprachmodelle übernehmen die Muster aus ihren Daten, und damit auch deren Schieflagen.
 
-00:00:10.299 --> 00:00:19.842
+00:00:15.171 --> 00:00:29.458
 In diesem Nugget erfahren Sie, woher solche Verzerrungen stammen, wie sie sich zeigen, welche Folgen sie in Prüfungen haben können und wie Sie das Thema produktiv in Ihre Lehre einbauen.
 
-00:00:20.942 --> 00:00:23.156
+00:00:30.558 --> 00:00:33.553
 Bias bedeutet systematische Verzerrung.
 
-00:00:23.156 --> 00:00:25.768
+00:00:33.553 --> 00:00:37.085
 Die wichtigste Quelle sind die Trainingsdaten.
 
-00:00:25.768 --> 00:00:32.184
+00:00:37.085 --> 00:00:45.762
 Sie stammen aus menschlichen Texten und spiegeln damit auch Stereotype und Ungleichgewichte unserer Gesellschaft.
 
-00:00:32.184 --> 00:00:38.487
+00:00:45.762 --> 00:00:54.285
 Außerdem sind bestimmte Sprachen und Perspektiven überrepräsentiert, vor allem englischsprachige und westliche.
 
-00:00:38.487 --> 00:00:42.632
+00:00:54.285 --> 00:00:59.891
 Im Nachtraining fließen zudem die Vorlieben der bewertenden Menschen ein.
 
-00:00:42.632 --> 00:00:47.912
+00:00:59.891 --> 00:01:07.032
 Und schließlich entsteht Schaden oft erst dadurch, dass Ausgaben ungeprüft übernommen werden.
 
-00:00:49.012 --> 00:00:52.007
+00:01:08.132 --> 00:01:12.709
 Ein Beispiel mit direkter Bedeutung für Prüfungen.
 
-00:00:52.007 --> 00:00:55.602
+00:01:12.709 --> 00:01:18.202
 Eine Studie von Liang und Kollegen aus dem Jahr 2023 zeigte:
 
-00:00:55.602 --> 00:01:03.450
+00:01:18.202 --> 00:01:30.194
 Mehrere gängige Detektoren stuften englische Aufsätze von Nicht-Muttersprachlern deutlich häufiger fälschlich als KI-generiert ein.
 
-00:01:03.450 --> 00:01:04.049
+00:01:30.194 --> 00:01:31.109
 Der Grund:
 
-00:01:04.049 --> 00:01:09.201
+00:01:31.109 --> 00:01:38.982
 Ein einfacherer Wortschatz wirkt für den Detektor vorhersagbar, also maschinenähnlich.
 
-00:01:09.201 --> 00:01:12.796
+00:01:38.982 --> 00:01:44.475
 Der Verdacht trifft damit gerade internationale Studierende.
 
-00:01:12.796 --> 00:01:17.888
+00:01:44.475 --> 00:01:52.256
 Detektoren eignen sich deshalb nicht als alleiniger Beleg in einem Prüfungsverfahren.
 
-00:01:18.988 --> 00:01:21.513
+00:01:53.356 --> 00:01:56.657
 Bias ist auch ein hervorragendes Lernthema.
 
-00:01:21.513 --> 00:01:25.623
+00:01:56.657 --> 00:02:02.031
 Lassen Sie Studierende KI-Ausgaben gezielt auf Stereotype untersuchen.
 
-00:01:25.623 --> 00:01:26.973
+00:02:02.031 --> 00:02:03.797
 Ein einfacher Einstieg:
 
-00:01:26.973 --> 00:01:32.609
+00:02:03.797 --> 00:02:11.167
 Lassen Sie ein Bild zum Begriff Professor erzeugen und diskutieren Sie, wer darauf zu sehen ist.
 
-00:01:32.609 --> 00:01:34.253
+00:02:11.167 --> 00:02:13.317
 Für Ihre eigene Arbeit gilt:
 
-00:01:34.253 --> 00:01:38.657
+00:02:13.317 --> 00:02:19.075
 Überlassen Sie Entscheidungen über Menschen, etwa über Noten, nicht der KI.
 
-00:01:38.657 --> 00:01:40.947
+00:02:19.075 --> 00:02:22.069
 Nutzen Sie Detektoren nicht als Beweis.
 
-00:01:40.947 --> 00:01:44.998
+00:02:22.069 --> 00:02:27.366
 Und lesen Sie KI-erzeugte Materialien gegen, bevor Sie sie einsetzen.
 
-00:01:46.098 --> 00:01:46.909
+00:02:28.466 --> 00:02:29.614
 Zum Mitnehmen:
 
-00:01:46.909 --> 00:01:49.282
+00:02:29.614 --> 00:02:32.977
 Künstliche Intelligenz ist nicht neutral.
 
-00:01:49.282 --> 00:01:55.246
+00:02:32.977 --> 00:02:41.423
 Sie übernimmt die Schieflagen ihrer Daten und kann bestimmte Gruppen benachteiligen, auch in Prüfungen.
 
-00:01:55.246 --> 00:02:01.962
+00:02:41.423 --> 00:02:50.937
 Diese Ausgaben kritisch zu prüfen ist Ihre Verantwortung und zugleich ein wertvolles Lernziel für Ihre Studierenden.
 
-00:02:01.962 --> 00:02:04.336
+00:02:50.937 --> 00:02:54.299
 Im nächsten Nugget blicken wir nach vorn:
 
-00:02:04.336 --> 00:02:08.157
+00:02:54.299 --> 00:02:59.712
 Was passiert, wenn KI nicht nur antwortet, sondern selbst handelt?
 
-00:02:08.157 --> 00:02:10.878
+00:02:59.712 --> 00:03:03.566
 Es geht um den Schritt vom Chatbot zum Agenten.

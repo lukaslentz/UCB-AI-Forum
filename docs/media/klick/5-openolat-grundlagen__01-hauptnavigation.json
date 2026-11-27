@@ -1,0 +1,29 @@
+{
+ "id": "5-openolat-grundlagen/01-hauptnavigation",
+ "titel": "Die Hauptnavigation",
+ "url": null,
+ "dauer": 25.65,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Kurse: Ihre Kurse und Favoriten",
+   "t": 0.74
+  },
+  {
+   "n": 2,
+   "text": "Gruppen",
+   "t": 6.56
+  },
+  {
+   "n": 3,
+   "text": "Autorenbereich: Kurse und Lernressourcen erstellen",
+   "t": 12.38
+  },
+  {
+   "n": 4,
+   "text": "Persönliche Werkzeuge: Profil, Einstellungen, Abmelden",
+   "t": 18.21
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

@@ -21,14 +21,18 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: amber
+      primary: custom   # Farben in docs/stylesheets/ucb.css
+      accent: custom
       toggle: { icon: material/weather-night, name: Dunkles Design }
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: amber
+      primary: custom
+      accent: custom
       toggle: { icon: material/weather-sunny, name: Helles Design }
+extra_css:
+  - stylesheets/ucb.css
+extra_javascript:
+  - javascripts/assistent.js
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -65,6 +69,12 @@ nav:
       - Kursaufbau Schritt für Schritt: openolat/kursaufbau.md
       - Kursvorlage KI-Kurs: openolat/vorlage.md
       - Checkliste: openolat/checkliste.md
+      - SCORM-Lerneinheiten: openolat/scorm.md
+      - Videos über Panopto: openolat/video-panopto.md
+  - Folien:
+      - folien/index.md
+      - "Beispiel: TM2 in Beamer": folien/beispiel-tm2.md
+      - TikZ standalone: folien/tikz-standalone.md
   - Nuggets:
       - nuggets/index.md
       - Einstieg: nuggets/1-einstieg.md
@@ -74,11 +84,15 @@ nav:
       - OpenOLAT-Grundlagen: nuggets/5-openolat-grundlagen.md
       - Aufbau von OpenOLAT-Kursen: nuggets/6-openolat-kursaufbau.md
       - Fortgeschrittene Themen: nuggets/7-fortgeschrittene-themen.md
+      - SCORM und Video: nuggets/8-scorm-und-video.md
+      - Folien erstellen: nuggets/9-folien.md
   - Tutorials:
       - tutorials/index.md
       - "Schnellstart: Claude Code (Terminal)": tutorials/claude-code-schnellstart.md
       - "Schnellstart: Claude Code (Desktop-App)": tutorials/claude-desktop-schnellstart.md
+      - "Remote Control: vom Handy weitersteuern": tutorials/claude-remote-control.md
       - Vorlage für neue Tutorials: tutorials/_vorlage.md
+  - Hilfe: hilfe.md
   - Rechtliches:
       - Impressum: impressum.md
       - Datenschutz: datenschutz.md

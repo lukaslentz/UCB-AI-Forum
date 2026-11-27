@@ -9,6 +9,13 @@ auf Veranstaltungen, in denen KI eine Rolle spielt.
 | [Kursaufbau Schritt für Schritt](kursaufbau.md) | Kurstyp wählen, Struktur anlegen, Bausteine, Freigabe |
 | [Kursvorlage KI-Kurs](vorlage.md) | Konkrete Musterstruktur zum Nachbauen, inkl. Textbausteine für KI-Regeln |
 | [Checkliste](checkliste.md) | Vor dem Semesterstart abhaken |
+| [SCORM-Lerneinheiten](scorm.md) | Lerneinheiten mit Vorlage bauen, Tests mit ausgelosten Werten, Punkte und Schwelle in OpenOLAT – mit Beispielpaket |
+| [Videos über Panopto](video-panopto.md) | Video hochladen, freigeben und per HTML-Seite in den Kurs einbetten |
+
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../media/klick/5-openolat-grundlagen__01-hauptnavigation.png" src="../media/klick/5-openolat-grundlagen__01-hauptnavigation.mp4"></video>
+  <figcaption>Die Hauptnavigation: Kurse, Gruppen, Autorenbereich, persönliche Werkzeuge – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
 
 !!! warning "Versionsabhängigkeit"
     Menübezeichnungen unterscheiden sich je nach OpenOLAT-Version und hochschulspezifischer Konfiguration.

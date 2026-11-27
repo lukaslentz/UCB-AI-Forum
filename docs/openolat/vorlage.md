@@ -27,6 +27,11 @@ Kann 1:1 nachgebaut und angepasst werden.
 
 Kopieren Sie den Text auf die Seite *0.1* und passen Sie ihn an.
 
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/7-fortgeschrittene-themen__01-ki-regeln-seite.png" src="../../media/klick/7-fortgeschrittene-themen__01-ki-regeln-seite.mp4"></video>
+  <figcaption>Seite „KI-Regeln“ anlegen, im Lernpfad als obligatorisch markieren und publizieren – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
+
 ```markdown
 ## Nutzung von KI-Werkzeugen in dieser Veranstaltung
 

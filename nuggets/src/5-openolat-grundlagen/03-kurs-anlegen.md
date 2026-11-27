@@ -37,29 +37,10 @@ Bevor Sie klicken, lohnen sich vier kurze Fragen. Haben Sie Autorenrechte? Ohne 
 
 ## Klick für Klick: Neuer Kurs
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> OpenOLAT <span>Kurse</span> <span class="hl">Autorenbereich</span></div>
-<div class="body"><div class="side">
-
-<div><span class="step">1</span><strong>Autorenbereich</strong></div>
-<div><span class="step">2</span><span class="btn">Erstellen ▾</span></div>
-<div style="padding-left:52px" class="hl">Kurs</div>
-
-</div><div class="main">
-
-<span class="step">3</span> Titel:
-<div class="field hl">Einführung in die Statistik – WiSe 2026/27</div>
-
-<span class="step">4</span> Kursdesign: <span class="field">Mit Lernpfad</span> <span class="field">Mit Lernfortschritt</span> <span class="field">Klassisch</span>
-
-<span class="step">5</span> <span class="btn">Erstellen</span>
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 5-openolat-grundlagen/03-kurs-anlegen -->
 
 <!--
-So geht es typischerweise. Erstens: Öffnen Sie den Autorenbereich. Zweitens: Klicken Sie auf Erstellen und wählen Sie Kurs. Drittens: Geben Sie einen Titel ein, zum Beispiel Einführung in die Statistik mit dem Semester. Viertens: Wählen Sie das Kursdesign, zum Beispiel mit Lernpfad. Fünftens: Bestätigen Sie mit Erstellen. Anschließend öffnet sich der neue Kurs. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+So sieht es in OpenOLAT aus. Erstens: Öffnen Sie oben in der Leiste den Autorenbereich. Zweitens: Klicken Sie auf Erstellen und wählen Sie Kurs. Drittens: Geben Sie einen eindeutigen Titel ein, am besten mit Veranstaltung und Semester. Viertens: Wählen Sie das Kursdesign, hier mit Lernpfad. Fünftens: Bestätigen Sie unten mit Erstellen. Der neue Kurs öffnet sich direkt in den Einstellungen und steht im Status Vorbereitung.
 -->
 
 ---

@@ -64,29 +64,10 @@ Neben den Rollen im Kurs gibt es Rollen im gesamten System. Wichtig für Sie ist
 
 ## Klick für Klick: Personen eintragen
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurs: Einführung in die Statistik <span style="margin-left:auto">Administration ▾</span></div>
-<div class="body"><div class="side">
-
-<div>Einstellungen</div>
-<div class="hl"><span class="step">1</span>Mitgliederverwaltung</div>
-<div>Kurseditor</div>
-
-</div><div class="main">
-
-<span class="step">2</span> <span class="btn">Mitglied hinzufügen</span>
-
-<span class="step">3</span> Person suchen:
-<div class="field">Name oder E-Mail-Adresse</div>
-
-<span class="step">4</span> Rolle wählen: <span class="field hl">Besitzer · Betreuer · Teilnehmer</span>
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 5-openolat-grundlagen/02-mitglied-hinzufuegen -->
 
 <!--
-So tragen Sie Personen typischerweise ein. Erstens: Öffnen Sie im Kurs die Mitgliederverwaltung, meist über das Menü Administration. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Namen oder E-Mail-Adresse. Viertens: Wählen Sie die passende Rolle und bestätigen Sie. Studierende kommen oft über ein Angebot in den Kurs, zum Beispiel mit Zugangscode. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin, Betreuer oder Teilnehmerin, und bestätigen Sie mit Fertigstellen. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
 -->
 
 ---

@@ -1,0 +1,17 @@
+{
+ "video": "03-beispiel-tm2.mp4",
+ "vtt": "03-beispiel-tm2.vtt",
+ "dauer": 141.073203,
+ "hash": "c998fcbbd86b",
+ "titel": "Beispiel: Vorlesungsfolien in Beamer",
+ "beschreibung": "Folien der Technischen Mechanik II: eine Quelle, feste Farblogik der Kästen, Handout zum Mitschreiben und SCORM zum Nacharbeiten.",
+ "folien": 5,
+ "skript": [
+  "In diesem Nugget schauen wir in echte Vorlesungsfolien, die Festigkeitslehre in Technischer Mechanik zwei am Umwelt-Campus Birkenfeld. Sie sehen, wie die Folien aufgebaut sind, welche Farblogik die Kästen haben und wie Folien, Handout und SCORM-Lerneinheit zusammenspielen. Die Folien sind vollständig in LaTeX Beamer geschrieben, alle Grafiken in TikZ.",
+  "Links eine Folie mit Definition und Skizze, rechts ein Kasten mit den beiden Standardaufgaben Festigkeitsnachweis und Dimensionierung. Jede Folie zeigt wenig: einen Titel, einen oder zwei Kästen und eine Skizze. Der Rest der Seite bleibt frei, denn dort wird in der Vorlesung gerechnet. So bleibt die Folie übersichtlich.",
+  "Die Kästen folgen einer festen Farblogik. Grün heißt: Das gehört in die Formelsammlung, und davon gibt es höchstens einen Kasten pro Folie. Orange steht für Begriffe, Annahmen und Rechenrezepte, Rot für typische Fehler, Blau für Aufgaben und Rechenwege. So erkennen Studierende auf einen Blick, was wofür steht.",
+  "Aus einer Quelle entstehen drei Dinge. Die Folien für die Vorlesung, ein Handout mit Platz zum Mitschreiben und eine SCORM-Lerneinheit zum Nacharbeiten, die alles ausführlich erklärt und mit einem Test abschließt. Die Regeln dafür stehen in einer schriftlichen Anweisung. Die nutzt auch ein KI-Agent, wenn er Folien oder Lerneinheiten ergänzt. Die fachliche Kontrolle bleibt beim Dozenten.",
+  "Zum Mitnehmen: Wenig auf der Folie, eine klare Farblogik und alles Ausführliche in der Lerneinheit. Wenn alle Ergebnisse aus einer Quelle kommen, bleiben Folien, Handout und Lerneinheit stimmig. Beispieldateien für Beamer und PowerPoint finden Sie auf der Seite Folien erstellen. Übertragen lässt sich das auf jedes Fach."
+ ],
+ "klick": []
+}

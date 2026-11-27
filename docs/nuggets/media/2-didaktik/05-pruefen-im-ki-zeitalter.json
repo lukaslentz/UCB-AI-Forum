@@ -1,10 +1,10 @@
 {
  "video": "05-pruefen-im-ki-zeitalter.mp4",
- "hash": "64a3f0a74c80",
+ "hash": "c569da7a4be3",
  "titel": "Prüfen im KI-Zeitalter",
  "beschreibung": "Validität sichern, KI-Nutzung klar regeln und passende Prüfungsformate wählen – ohne KI-Detektoren.",
  "folien": 5,
- "dauer": 133.303039,
+ "dauer": 181.53322,
  "skript": [
   "Willkommen zum letzten Nugget dieses Bereichs. Es geht um Prüfungen im Zeitalter generativer KI. Sie erfahren, warum die Frage der Validität im Mittelpunkt steht, wie Sie erlaubte KI-Nutzung mit einer Stufenskala klar kommunizieren, warum KI-Detektoren keine Lösung sind und welche Prüfungsformate sich stattdessen anbieten. Los geht es.",
   "Die zentrale Frage ist die Validität. Eine Prüfung ist valide, wenn sie das misst, was sie messen soll, also das Lernziel. Wenn ein Chatbot eine Hausarbeit oder einen unbeaufsichtigten Online-Test gut lösen kann, ist das fraglich. Sie haben zwei Wege: KI gezielt ausschließen, etwa durch Aufsicht oder mündliche Anteile, oder KI bewusst einbeziehen. Klären Sie in jedem Fall, was Ihre Prüfungsordnung und die Leitlinie Ihrer Hochschule vorsehen.",
@@ -12,5 +12,6 @@
   "Liegt es nahe, KI-Texte einfach mit einem Detektor aufzuspüren? Nein. Untersuchungen zeigen, dass solche Werkzeuge weder genau noch zuverlässig sind. Texte von Menschen, die nicht in ihrer Muttersprache schreiben, werden sogar häufiger fälschlich als KI-generiert eingestuft. Als Beweis taugen Detektoren deshalb nicht. Besser sind passende Formate: mündliche Prüfungen oder Verteidigungen, Portfolios mit Dokumentation des Arbeitsprozesses oder Aufgaben, in denen die KI-Nutzung selbst bewertet wird.",
   "Zum Mitnehmen: Versuchen Sie nicht, KI aufzuspüren. Denken Sie stattdessen die Prüfung neu. Klären Sie das Lernziel, legen Sie die erlaubte KI-Nutzung transparent fest und wählen Sie ein Format, das das Lernziel tatsächlich sichtbar macht. Damit endet der Bereich Didaktische Grundlagen. Weiter geht es im Bereich KI verstehen, wo wir uns ansehen, wie Sprachmodelle funktionieren und wo ihre Grenzen liegen."
  ],
- "vtt": "05-pruefen-im-ki-zeitalter.vtt"
+ "vtt": "05-pruefen-im-ki-zeitalter.vtt",
+ "klick": []
 }

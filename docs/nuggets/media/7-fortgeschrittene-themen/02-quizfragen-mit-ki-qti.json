@@ -1,8 +1,8 @@
 {
  "video": "02-quizfragen-mit-ki-qti.mp4",
  "vtt": "02-quizfragen-mit-ki-qti.vtt",
- "dauer": 134.02301,
- "hash": "f5759051781d",
+ "dauer": 198.27322,
+ "hash": "a305030896ab",
  "titel": "Quizfragen mit KI erstellen und nach OpenOLAT bringen",
  "beschreibung": "Fragen mit Distraktoren per KI entwerfen, fachlich prüfen und in den Fragenpool übernehmen.",
  "folien": 5,
@@ -10,7 +10,10 @@
   "Willkommen zu diesem Nugget. Gute Quizfragen zu schreiben kostet Zeit, besonders die falschen Antwortoptionen, die sogenannten Distraktoren. Hier kann KI viel Vorarbeit leisten. Sie sehen, wie ein guter Prompt aussieht, worauf Sie bei der fachlichen Prüfung achten und wie die Fragen anschließend in OpenOLAT landen.",
   "Ein guter Prompt nennt Rolle, Fach und Niveau, die Aufgabe und das gewünschte Format. Entscheidend ist der Hinweis, dass die falschen Antworten typische Fehlvorstellungen abbilden sollen. Sonst entstehen Distraktoren, die offensichtlich falsch sind. Lassen Sie sich zu jeder Antwort eine Begründung geben. Das erleichtert die Prüfung und liefert gleich Feedbacktexte für Studierende. Verwenden Sie nur eigene Materialien, keine geschützten Lehrbuchkapitel.",
   "Jetzt kommt der wichtigste Schritt. Prüfen Sie jede einzelne Frage. Ist die richtige Antwort wirklich eindeutig richtig, und sind die falschen Antworten wirklich falsch? KI erzeugt hier gern Grenzfälle. Passt die Frage zu Ihrem Lernziel? Verrät sich die richtige Antwort, weil sie länger oder genauer formuliert ist? Am besten testen Sie die Fragen zuerst als Selbsttest, bevor sie in eine bewertete Prüfung gehen.",
-  "So kommen die Fragen nach OpenOLAT. Erstens: Öffnen Sie den Fragenpool und dort Meine Fragen. Zweitens: Klicken Sie auf Import. Typische Wege sind eine gepackte Archivdatei im Austauschformat QTI oder der Excelimport per Kopieren und Einfügen nach einer Vorlage. Lassen Sie die KI die Fragen gleich als Tabelle nach dieser Vorlage ausgeben. Drittens: Bei wenigen Fragen klicken Sie auf Frage erstellen und fügen den geprüften Text ein. Viertens: Stellen Sie die Fragen zu einem Test oder Selbsttest zusammen. Die Bezeichnungen können je nach Version abweichen.",
+  "So kommen die Fragen nach OpenOLAT. Erstens: Öffnen Sie den Fragenpool und dort Meine Fragen. Zweitens: Unter Import laden Sie eine gepackte Archivdatei im Austauschformat QTI hoch oder nutzen den Excelimport per Kopieren und Einfügen. Lassen Sie die KI die Fragen gleich als Tabelle nach dieser Vorlage ausgeben. Drittens: Bei wenigen Fragen klicken Sie auf Frage erstellen, vergeben einen Titel und wählen den Fragetyp. Viertens: OpenOLAT bietet zudem KI Frage in einer Testphase. Sie erzeugt Vorschläge aus Ihrem eigenen Text, die Sie immer fachlich prüfen.",
   "Zum Mitnehmen: KI liefert in wenigen Minuten brauchbare Entwürfe für Quizfragen samt Distraktoren und Feedback. Neuere OpenOLAT-Versionen bieten im Fragenpool auch die Funktion KI Fragen, sofern Ihre Hochschule sie eingerichtet hat. Auch diese Fragen prüfen Sie fachlich, denn die Qualität entsteht erst durch Ihre Prüfung. Im nächsten Nugget geht es darum, was Sie aus den Ergebnissen lernen: Bewertungswerkzeug und Lernfortschritt nutzen."
+ ],
+ "klick": [
+  "7-fortgeschrittene-themen/02-fragenpool"
  ]
 }

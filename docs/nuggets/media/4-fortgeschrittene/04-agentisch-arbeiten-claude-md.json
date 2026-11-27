@@ -1,8 +1,8 @@
 {
  "video": "04-agentisch-arbeiten-claude-md.mp4",
  "vtt": "04-agentisch-arbeiten-claude-md.vtt",
- "dauer": 138.37322,
- "hash": "aa0869146a99",
+ "dauer": 184.553203,
+ "hash": "fcb8b00ab4f4",
  "titel": "Agentisch arbeiten: Ziel, Plan, Prüfung",
  "beschreibung": "Einem KI-Agenten Aufgaben übertragen, den Plan kontrollieren und mit CLAUDE.md eigene Spielregeln festlegen.",
  "folien": 5,
@@ -12,5 +12,6 @@
   "Ein Beispiel aus der Lehre. Legen Sie zuerst Ihre Vorlesungsnotizen als Datei notizen Punkt M D in den Übungsordner, oder lassen Sie den Agenten eine solche Datei zu einem Thema anlegen. Sie bitten den Agenten, daraus ein Übungsblatt mit fünf Aufgaben steigender Schwierigkeit zu erstellen, dazu eine getrennte Musterlösung. Außerdem soll er jede Lösung nachrechnen und berichten. Der Agent liest die Notizen, plant, schreibt beide Dateien und fragt jeweils um Erlaubnis. Auch wenn er nachgerechnet hat: Lesen Sie Aufgaben und Lösungen fachlich gegen.",
   "Damit Sie nicht jedes Mal alles neu erklären müssen, gibt es die Datei Claude Punkt M D. Tippen Sie Schrägstrich init, dann legt Claude Code diese Datei an. Ergänzen Sie darin Ihre Spielregeln. Am einfachsten bitten Sie Claude Code direkt darum, etwa mit dem Satz: Füge in Claude Punkt M D diese Regeln hinzu. Typische Regeln sind Sprache und Anrede, Zielgruppe, Formelschreibweise oder dass jede Aufgabe ein Lernziel nennt. Der Agent berücksichtigt diese Hinweise in jeder Sitzung in diesem Ordner. So wird aus einem allgemeinen Agenten Ihr persönlicher Assistent.",
   "Zum Mitnehmen: Beim Chatbot fragen Sie, und er antwortet. Beim Agenten beschreiben Sie das Ziel, er erledigt die Arbeit, und Sie prüfen das Ergebnis. Die fachliche Verantwortung bleibt immer bei Ihnen. Im nächsten Nugget geht es um eine Frage, die bei sensiblen Daten wichtig wird: Lokale Modelle für sensible Daten."
- ]
+ ],
+ "klick": []
 }

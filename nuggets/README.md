@@ -61,6 +61,37 @@ python3 tools/build.py --no-video           # nur Folien/PDF/Seiten
 
 Vorschau einzelner Folien als Bilder: `npx --prefix tools marp --no-stdin --html --theme theme/nugget.css --images png src/…/datei.md -o /tmp/x.png`
 
+Stimme: Piper `de_DE-kerstin-low` (`tools/voices/de-kerstin-low.onnx`, von
+[rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/kerstin/low)); andere Stimme per
+Umgebungsvariable `PIPER_VOICE`.
+
+## Klick-für-Klick-Clips (echte Aufnahmen)
+
+Statt schematischer Oberflächen zeigen Nuggets und Seiten kurze **Originalaufnahmen**. Eine Folie mit
+`<!-- klick: <bereich>/<name> -->` zeigt im PDF/HTML das letzte Bild des Clips, im Video läuft der Clip; der
+Sprechertext wird an „Erstens, Zweitens …“ an den Schritten des Clips ausgerichtet.
+
+| Werkzeug | Wofür | Clip-Quelle |
+|---|---|---|
+| `tools/record.mjs` | Browser (OpenOLAT, Panopto) mit Playwright + Edge | `clips/<bereich>/<name>.mjs` |
+| `tools/vhs_clip.py` | Terminal-Sitzungen (VHS + ttyd) | `clips/<bereich>/<name>.vhs/` |
+| `tools/desktop_clip.py` | Desktop-Programme (Fensteraufnahme, Bereiche verpixeln) | Aufruf mit Schrittliste |
+
+```bash
+node tools/record.mjs --login https://olat.vcrp.de/   # einmalig selbst anmelden (Profil bleibt lokal)
+node tools/record.mjs --serve                         # Edge im Hintergrund offen halten (Sitzung bleibt wach)
+#   Achtung: --serve öffnet den angemeldeten Browser auf 127.0.0.1:9333 ohne Passwort – nur auf dem eigenen
+#   Rechner nutzen und nach den Aufnahmen beenden (Strg+C).
+node tools/record.mjs 5-openolat-grundlagen/03-kurs-anlegen
+```
+
+Regeln: nur in **Demo-Kursen** klicken (Titel mit „bitte ignorieren“, Status Vorbereitung); Namen Dritter und
+eigene E-Mail-Adressen über die lokale, nicht eingecheckte Datei `tools/anonym.json` ersetzen
+(`{"Echter Name": "N. N."}`); jeden Clip Bild für Bild prüfen, bevor er veröffentlicht wird.
+Bekannte Eigenheiten von OpenOLAT 20.3: Der Kurseditor bleibt nach einer Aufnahme für die Sitzung gesperrt
+(Editor-Clips melden sich deshalb vorher per SSO neu an); nach Eingabe im Dialog „Kopieren“ meldet Abbrechen
+fälschlich „abgemeldet“.
+
 ## Verbindliche Fakten-Referenz (Stand November 2026)
 
 Alle Seiten und Nuggets verwenden für diese Punkte dieselben, geprüften Aussagen:
@@ -74,3 +105,5 @@ Alle Seiten und Nuggets verwenden für diese Punkte dieselben, geprüften Aussag
 - **AI Assessment Scale** (Perkins et al., 2024, Originalfassung): Stufen „No AI“, „AI-Assisted Idea Generation and Structuring“, „AI-Assisted Editing“, „AI Task Completion, Human Evaluation“, „Full AI“. Die überarbeitete Fassung (Perkins, Roe & Furze, 2024) nennt die höchste Stufe „AI Exploration“.
 - **Claude Code:** `Shift + Tab` schaltet reihum durch die Modi *Standard → Änderungen automatisch annehmen → Planungsmodus*; der **Planungsmodus** ist also erst nach **zweimaligem** Drücken aktiv (Anzeige unter dem Eingabefeld; unter Windows ggf. `Alt + M`) und muss **vor dem Absenden** der Aufgabe aktiv sein. Bei der **Freigabe des Plans** wechselt Claude Code in den Modus der gewählten Option: Die erste Option („Yes, and use auto mode“ bzw. „Yes, auto-accept edits“) nimmt Änderungen danach ohne Rückfrage an; wer jede Änderung bestätigen will, wählt „Yes, manually approve edits“. Beenden: `/exit` oder zweimal `Strg + C`. Beim ersten Start fragt Claude Code im Terminal nach Darstellung und Anmeldeart (Claude-Abo oder Anthropic Console), danach Anmeldung im Browser.
 - **OpenOLAT (Bezeichnungen laut aktuellem Quellcode, ältere Versionen können abweichen):** Kurstypen „Lernpfadkurs“ und „Herkömmlicher Kurs“. Baustein „Seite“ (neuer Editor) ≠ „HTML-Seite“ (früher „Einzelne Seite“). Umfragen: Baustein „Umfrage“ (anonym) bzw. „Formular“ (personenbezogen); „Fragebogen“ ist der alte Baustein. Lernpfad je Baustein: *Durchführung* „Obligatorisch“/„Freiwillig“; *Erledigungskriterium* z. B. „Kursbaustein öffnen“, „Bestätigung durch Benutzer:in“, „Bestanden“, „Punkte“, „Durchführung erledigt“; Termine „Freigabedatum“ und „Zu bearbeiten bis“ (sperrt nicht). Reihenfolge am Struktur-Baustein/Kurs: „Abfolge der Lernschritte“ – „Sequenziell“ oder „Ohne Reihenfolge“. **Publizieren** (Editor-Änderungen sichtbar machen) ist getrennt vom **Kursstatus**: Teilnehmende haben nur im Status „Veröffentlicht“ (oder „Beendet“) Zugriff, nicht in „Vorbereitung“, „Review“, „Freigabe Betreuer:innen“; Zugang: Einstellungen → Reiter „Freigabe“ → „Zugang für Teilnehmer:innen“ auf „Buchbare und offene Angebote“ (bei „Privat“ keine Angebote möglich), dann „Angebot hinzufügen“ (Angebotsart z. B. Zugangscode, „Frei verfügbar“; ältere Versionen: „Buchungsmethode“). Feste Teilnehmerlisten: direkt über die Mitgliederverwaltung. Beim Anlegen heißt die Kurstyp-Auswahl „Kursdesign“: „Mit Lernpfad“ (feste Reihenfolge), „Mit Lernfortschritt“ (Lernpfadkurs ohne feste Reihenfolge), „Klassisch“ (= herkömmlicher Kurs). Kurseditor: Button „Kursvorschau“; Baustein Seite: Reiter „Seiteninhalt“, Button „Seite editieren“. Test-Baustein: „Test-Lernressource auswählen“, Reiter „Test-Konfiguration“. Fragenpool ist ein eigener Bereich (keine Lernressource); Klassifikation „Fachbereich“ und „Schlagworte“; aus ihm werden Tests erstellt. Der Begriff „Abschlusskriterium“ existiert nicht (→ „Erledigungskriterium“); ein Kriterium „Aufgabe abgegeben“ gibt es nicht. Prüfquelle: Sprachdateien LocalStrings_de.properties im OpenOLAT-Quellcode (https://github.com/OpenOLAT/OpenOLAT).
+- **OpenOLAT 20.3.13 auf olat.vcrp.de (selbst gesehen, November 2026):** Kurseditor-Button „Kursbausteine einfügen“; Dialog „Kurs erstellen“ mit Titel, Kennzeichen, Verwendungszweck, Durchführungszeitraum, Durchführungsformat, Kursdesign; Menü „Administration“: Einstellungen, Mitgliederverwaltung, Kurseditor, Dateien, Bewertungswerkzeug, To-dos, Erinnerung, Prüfungsverwaltung, Lernbereich, Kursstatistiken, Archivierung & Reporting, Kopieren, Kopieren mit Wizard, Als Template speichern, Inhalt exportieren, Löschen. Kursstatus-Menü: Review, Freigabe Betreuer*innen, Veröffentlicht, Beendet. „Mitglied hinzufügen“: Schritte Personensuche, Überprüfen, Berechtigungen, E-Mail-Benachrichtigung; Rollen Besitzer*in, Betreuer*in, Teilnehmer*in. Publizieren-Assistent: „Publizieren der Änderungen von Kursbausteinen“, „Änderung des Kurszugriffs“, „Katalogeintrag erstellen“ („Kurs in Katalog hinzufügen“ Ja/Nein), „Hinweise“; „Fertigstellen“ erst im letzten Schritt aktiv. Baustein „SCORM 1.2“: Reiter „Lerninhalt“ → „Auswählen oder importieren“ → „Datei importieren“; „Konfiguration Bewertung“ → „Resultat aus SCORM übertragen“: Nicht übertragen / Score übertragen / Passed übertragen / Completed übertragen, „Maximal erreichbare Punkte“, „Notwendige Punktzahl für 'bestanden'“; Teilnehmende: „Lernmodul starten“. Test-Baustein: Reiter „Test-Konfiguration“, Buttons „Auswählen“, „Erstellen“, „Import“. HTML-Seite: Reiter „Seiteninhalt“ → „Erstellen“ (Dateiname), Editor-Button „Quelltext“, „Speichern und schliessen“. Baustein „Seite“: „Seite editieren“ → „Inhalt hinzufügen“ (Text, Titel, Tabelle, …, „HTML-Textcode“) – `<iframe>` wird dort beim Speichern entfernt, Einbettungen daher über „HTML-Seite“. Fragenpool: „Meine Fragen“, „Frage erstellen“, „KI Frage (beta)“, „Import“ (ZIP-Datei von lokalem Computer, Test aus Autorenbereich, QTI 2.1 Excelimport über Copy&Paste). Rollenwechsel in der Kursansicht über „Rolle“.
+- **Panopto (video.hochschule-trier.de):** „Mein Ordner“, „Erstellen“ → „Medien hochladen“; Teilen-Dialog: „Wer darf auf dieses Video zugreifen“ – Nur bestimmte Personen und Gruppen / Ihre Organisation (nicht aufgeführt) / Ihre Organisation / Öffentlich (nicht aufgeführt) / Öffentlich im Internet; Reiter „Einbetten“, Button „Einbettungscode kopieren“.

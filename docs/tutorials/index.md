@@ -7,6 +7,7 @@ und endet mit einem **lauffähigen Ergebnis**.
 |---|---|---|---|
 | [Schnellstart: Claude Code & agentisches Arbeiten](claude-code-schnellstart.md) | Einsteiger:innen ohne Programmiererfahrung | 30 min | Claude Code läuft und hat eine erste Lehraufgabe erledigt |
 | [Schnellstart mit der Desktop-App: Claude Code ohne Terminal](claude-desktop-schnellstart.md) | Einsteiger:innen ohne Terminal-Erfahrung | 30 min | Desktop-App läuft, Agent hat eine erste Lehraufgabe erledigt |
+| [Remote Control: Claude Code vom Handy aus weitersteuern](claude-remote-control.md) | Alle, die Claude Code schon nutzen | 15 min | Sitzung am Rechner läuft, Steuerung und Erlaubnisse vom Smartphone |
 
 ## Geplant (Wünsche willkommen!)
 

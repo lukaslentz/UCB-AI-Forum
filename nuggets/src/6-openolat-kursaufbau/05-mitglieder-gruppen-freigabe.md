@@ -70,29 +70,10 @@ Damit Studierende in den Kurs kommen, richten Sie in den Einstellungen ein Angeb
 
 ## Klick für Klick: Freigeben und prüfen
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurs · Administration ▸ Einstellungen</div>
-<div class="body">
-<div class="side">
-<div>Info</div>
-<div class="hl"><span class="step">1</span> Freigabe</div>
-<div>Optionen</div>
-</div>
-<div class="main">
-
-<span class="step">2</span> Zugang für Teilnehmer:innen: Buchbare und offene Angebote, dann Angebot hinzufügen:
-<div class="field hl">Zugangscode: WERKSTOFF-WS</div>
-
-<span class="step">3</span> Status: <div class="field hl">Veröffentlicht ▾</div>
-
-<span class="step">4</span> Mit **Testkonto** als Teilnehmende:r durchklicken
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 6-openolat-kursaufbau/05-freigabe -->
 
 <!--
-So gehen Sie typischerweise vor. Erstens: Öffnen Sie in der Administration des Kurses die Einstellungen und dort den Bereich Freigabe. Zweitens: Stellen Sie den Zugang für Teilnehmerinnen und Teilnehmer auf buchbare und offene Angebote und fügen Sie dann ein Angebot hinzu, zum Beispiel einen Zugangscode. In älteren Versionen heißt das Buchungsmethode. Drittens: Setzen Sie den Status auf veröffentlicht. Viertens: Melden Sie sich mit einem Testkonto an und klicken Sie den Kurs aus Studierendensicht durch. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+So gehen Sie vor. Erstens: Öffnen Sie in der Administration die Einstellungen und dort den Reiter Freigabe. Zweitens: Stellen Sie den Zugang für Teilnehmerinnen und Teilnehmer auf buchbare und offene Angebote, speichern Sie und fügen Sie ein Angebot hinzu, zum Beispiel einen Zugangscode. Drittens: Setzen Sie oben den Status von Vorbereitung auf Veröffentlicht. Melden Sie sich danach mit einem Testkonto an und klicken Sie den Kurs aus Studierendensicht durch.
 -->
 
 ---

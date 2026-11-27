@@ -1,0 +1,24 @@
+{
+ "id": "7-fortgeschrittene-themen/03-bewertungswerkzeug",
+ "titel": "Bewertungswerkzeug öffnen",
+ "url": null,
+ "dauer": 21.97,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Administration ▸ Bewertungswerkzeug",
+   "t": 0.84
+  },
+  {
+   "n": 2,
+   "text": "Ansicht nach Teilnehmenden oder nach Kursbausteinen",
+   "t": 10.56
+  },
+  {
+   "n": 3,
+   "text": "Filtern, z. B. nach Status",
+   "t": 19.32
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

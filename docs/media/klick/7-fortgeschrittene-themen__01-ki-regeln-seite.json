@@ -1,0 +1,29 @@
+{
+ "id": "7-fortgeschrittene-themen/01-ki-regeln-seite",
+ "titel": "Seite KI-Regeln anlegen",
+ "url": null,
+ "dauer": 100.01,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Kursbausteine einfügen ▸ Seite",
+   "t": 0.63
+  },
+  {
+   "n": 2,
+   "text": "Titel: KI-Regeln dieser Veranstaltung",
+   "t": 13.69
+  },
+  {
+   "n": 3,
+   "text": "Text einfügen; im Lernpfad: obligatorisch, Bestätigung",
+   "t": 24.03
+  },
+  {
+   "n": 4,
+   "text": "Publizieren",
+   "t": 72.06
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

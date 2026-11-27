@@ -1,115 +1,115 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.137
+00:00:00.500 --> 00:00:02.692
 Willkommen zu diesem Nugget.
 
-00:00:02.137 --> 00:00:05.176
+00:00:02.692 --> 00:00:06.762
 Bisher haben wir vor allem über Chatbots gesprochen:
 
-00:00:05.176 --> 00:00:07.573
+00:00:06.762 --> 00:00:09.971
 Sie stellen eine Frage, die KI antwortet.
 
-00:00:07.573 --> 00:00:09.911
+00:00:09.971 --> 00:00:13.102
 Inzwischen gibt es aber auch KI-Agenten.
 
-00:00:09.911 --> 00:00:16.632
+00:00:13.102 --> 00:00:22.104
 Sie können selbstständig mehrere Arbeitsschritte ausführen, zum Beispiel Dateien bearbeiten oder Programme starten.
 
-00:00:16.632 --> 00:00:21.776
+00:00:22.104 --> 00:00:28.992
 In diesem Nugget erfahren Sie, wie Agenten arbeiten und worauf Sie dabei achten sollten.
 
-00:00:22.876 --> 00:00:25.563
+00:00:30.092 --> 00:00:33.667
 Ein Chatbot beantwortet Ihre Frage mit Text.
 
-00:00:25.563 --> 00:00:27.884
+00:00:33.667 --> 00:00:36.755
 Was Sie damit machen, liegt bei Ihnen.
 
-00:00:27.884 --> 00:00:30.448
+00:00:36.755 --> 00:00:40.168
 Ein Agent dagegen kann Werkzeuge benutzen.
 
-00:00:30.448 --> 00:00:34.540
+00:00:40.168 --> 00:00:45.612
 Er liest und schreibt Dateien, sucht im Web oder startet Programme.
 
-00:00:34.540 --> 00:00:37.593
+00:00:45.612 --> 00:00:49.675
 So erledigt er eine Aufgabe über mehrere Schritte.
 
-00:00:37.593 --> 00:00:38.082
+00:00:49.675 --> 00:00:50.325
 Wichtig:
 
-00:00:38.082 --> 00:00:40.341
+00:00:50.325 --> 00:00:53.331
 Im Kern steckt dasselbe Sprachmodell.
 
-00:00:40.341 --> 00:00:47.364
+00:00:53.331 --> 00:01:02.676
 Das Modell schlägt einen Werkzeugaufruf vor, die Software führt ihn aus und gibt das Ergebnis an das Modell zurück.
 
-00:00:48.464 --> 00:00:50.459
+00:01:03.776 --> 00:01:06.145
 Agenten arbeiten in einer Schleife.
 
-00:00:50.459 --> 00:00:53.821
+00:01:06.145 --> 00:01:10.139
 Zuerst planen sie und zerlegen die Aufgabe in Teilschritte.
 
-00:00:53.821 --> 00:00:58.380
+00:01:10.139 --> 00:01:15.555
 Dann handeln sie, indem sie ein Werkzeug aufrufen, etwa um eine Datei anzulegen.
 
-00:00:58.380 --> 00:01:03.281
+00:01:15.555 --> 00:01:21.376
 Anschließend prüfen sie das Ergebnis, zum Beispiel indem sie einen Test laufen lassen.
 
-00:01:03.281 --> 00:01:06.472
+00:01:21.376 --> 00:01:25.167
 Ist etwas falsch, korrigieren sie und beginnen von vorn.
 
-00:01:06.472 --> 00:01:12.570
+00:01:25.167 --> 00:01:32.410
 Das geht so lange weiter, bis die Aufgabe erledigt ist oder der Agent Sie um eine Entscheidung bitten muss.
 
-00:01:13.670 --> 00:01:15.030
+00:01:33.510 --> 00:01:35.354
 So kann das aussehen.
 
-00:01:15.030 --> 00:01:17.167
+00:01:35.354 --> 00:01:38.250
 Sie geben eine Aufgabe ein, hier:
 
-00:01:17.167 --> 00:01:20.793
+00:01:38.250 --> 00:01:43.167
 Erstelle fünf Übungsaufgaben mit Musterlösung und Tests.
 
-00:01:20.793 --> 00:01:21.311
+00:01:43.167 --> 00:01:43.869
 Erstens:
 
-00:01:21.311 --> 00:01:23.319
+00:01:43.869 --> 00:01:46.590
 Der Agent legt einen Plan fest.
 
-00:01:23.319 --> 00:01:23.902
+00:01:46.590 --> 00:01:47.380
 Zweitens:
 
-00:01:23.902 --> 00:01:27.140
+00:01:47.380 --> 00:01:51.770
 Bevor er eine Datei anlegt, fragt er um Erlaubnis.
 
-00:01:27.140 --> 00:01:32.061
+00:01:51.770 --> 00:01:58.441
 Diese Berechtigungen sind zentral, denn ein Agent handelt auf Ihrem Rechner.
 
-00:01:32.061 --> 00:01:32.644
+00:01:58.441 --> 00:01:59.231
 Drittens:
 
-00:01:32.644 --> 00:01:37.242
+00:01:59.231 --> 00:02:05.464
 Er führt die Tests aus, bemerkt einen Fehler und korrigiert ihn selbst.
 
-00:01:37.242 --> 00:01:40.350
+00:02:05.464 --> 00:02:09.678
 Prüfen müssen Sie das Ergebnis am Ende trotzdem.
 
-00:01:41.450 --> 00:01:42.272
+00:02:10.778 --> 00:02:11.896
 Zum Mitnehmen:
 
-00:01:42.272 --> 00:01:48.966
+00:02:11.896 --> 00:02:21.000
 Ein Agent ist ein Sprachmodell, das Werkzeuge nutzt und in einer Schleife aus Planen, Handeln und Prüfen arbeitet.
 
-00:01:48.966 --> 00:01:50.199
+00:02:21.000 --> 00:02:22.677
 Das ist sehr mächtig.
 
-00:01:50.199 --> 00:01:54.544
+00:02:22.677 --> 00:02:28.587
 Vergeben Sie Berechtigungen deshalb bewusst und prüfen Sie die Ergebnisse.
 
-00:01:54.544 --> 00:01:56.600
+00:02:28.587 --> 00:02:31.382
 Die Verantwortung bleibt bei Ihnen.
 
-00:01:56.600 --> 00:01:58.772
+00:02:31.382 --> 00:02:34.337
 Damit endet der Bereich KI verstehen.
 
-00:01:58.772 --> 00:02:04.468
+00:02:34.337 --> 00:02:42.084
 Wenn Sie Agenten selbst ausprobieren möchten, finden Sie Anleitungen im Bereich Fortgeschrittene.

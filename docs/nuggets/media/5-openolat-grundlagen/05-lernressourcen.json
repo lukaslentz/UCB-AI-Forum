@@ -1,8 +1,8 @@
 {
  "video": "05-lernressourcen.mp4",
  "vtt": "05-lernressourcen.vtt",
- "dauer": 117.79322,
- "hash": "ce9cb953715b",
+ "dauer": 153.703203,
+ "hash": "f94e6ef9f1ee",
  "titel": "Lernressourcen",
  "beschreibung": "Tests, Formulare und Dateien als Lernressourcen anlegen und mit dem Fragenpool wiederverwenden.",
  "folien": 5,
@@ -10,7 +10,10 @@
   "In diesem Nugget geht es um Lernressourcen. Sie erfahren, was eine Lernressource in OpenOLAT ist, welche Arten es gibt und wie Sie zum Beispiel einen Test einmal erstellen und dann in mehreren Kursen einsetzen. Das spart Arbeit und sorgt dafür, dass Korrekturen an einer Stelle überall ankommen.",
   "Wichtig ist die Unterscheidung zwischen Kursbaustein und Lernressource. Der Kursbaustein ist der Platzhalter im Kursmenü. Er legt fest, wo, wann und für wen etwas erscheint. Die Lernressource ist der eigentliche Inhalt, zum Beispiel ein Test, ein Formular, ein Wiki oder ein Ressourcenordner mit Dateien. Sie liegt eigenständig im Autorenbereich und wird im Kurs nur eingebunden.",
   "Besonders praktisch ist der Fragenpool, ein eigener Bereich neben dem Autorenbereich. Dort sammeln Sie einzelne Testfragen, ordnen sie nach Fachbereich und Schlagworten und können sie mit Kolleginnen und Kollegen teilen. Aus diesen Fragen stellen Sie dann Tests zusammen. So pflegen Sie jede Frage nur einmal und können für jedes Semester neue Tests daraus bauen. Auch KI-generierte Entwürfe gehören erst nach fachlicher Prüfung in den Pool.",
-  "So binden Sie einen vorhandenen Test typischerweise ein. Erstens: Fügen Sie im Kurseditor einen Baustein vom Typ Test ein. Zweitens: Öffnen Sie den Reiter für die Test-Konfiguration. Drittens: Klicken Sie auf Test-Lernressource auswählen, in älteren Versionen auf Wählen, erstellen oder importieren. Viertens: Wählen Sie Ihren Test aus dem Autorenbereich aus. Fünftens: Prüfen Sie die Kursvorschau und publizieren Sie. Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.",
+  "So binden Sie einen vorhandenen Test ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Test ein. Zweitens: Öffnen Sie den Reiter Test-Konfiguration. Drittens: Klicken Sie bei der Test-Lernressource auf Auswählen. Viertens: Wählen Sie unter Meine Einträge Ihren Test aus. Prüfen Sie danach die Kursvorschau und publizieren Sie.",
   "Zum Mitnehmen: Legen Sie Inhalte wie Tests als Lernressource an und binden Sie sie im Kurs nur ein. So können Sie dieselbe Ressource in vielen Kursen verwenden. Damit kennen Sie die Grundlagen von OpenOLAT. Im nächsten Bereich, Aufbau von OpenOLAT-Kursen, geht es darum, wie Sie Ihren Kurs didaktisch sinnvoll und übersichtlich gestalten."
+ ],
+ "klick": [
+  "5-openolat-grundlagen/05-test-einbinden"
  ]
 }

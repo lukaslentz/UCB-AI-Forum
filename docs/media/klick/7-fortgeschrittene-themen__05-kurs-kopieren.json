@@ -1,0 +1,29 @@
+{
+ "id": "7-fortgeschrittene-themen/05-kurs-kopieren",
+ "titel": "Kurs kopieren oder exportieren",
+ "url": null,
+ "dauer": 26.36,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Im Kurs: Menü Administration",
+   "t": 1.24
+  },
+  {
+   "n": 2,
+   "text": "Inhalt exportieren: Archivdatei herunterladen",
+   "t": 5.71
+  },
+  {
+   "n": 3,
+   "text": "Kopieren: für das nächste Semester",
+   "t": 10.5
+  },
+  {
+   "n": 4,
+   "text": "Neuen Titel mit dem passenden Semester vergeben",
+   "t": 14.96
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

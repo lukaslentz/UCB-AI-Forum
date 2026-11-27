@@ -1,0 +1,19 @@
+{
+ "video": "01-scorm-erstellen.mp4",
+ "vtt": "01-scorm-erstellen.vtt",
+ "dauer": 182.763203,
+ "hash": "b3e7dad7b8f0",
+ "titel": "SCORM-Lerneinheiten erstellen",
+ "beschreibung": "Was SCORM ist, warum Inhalt und Layout getrennt gehören und wie ein Paket in OpenOLAT Punkte überträgt.",
+ "folien": 5,
+ "skript": [
+  "In diesem Nugget lernen Sie SCORM kennen, ein Austauschformat für Lerneinheiten. Sie sehen, wie Sie mit einer Vorlage viele Pakete im gleichen Layout bauen, und wie Sie ein Paket in Ihren OpenOLAT-Kurs einbinden. Am Ende überträgt das Paket Punkte und den Status bestanden direkt in das Bewertungswerkzeug.",
+  "SCORM ist im Kern eine gepackte Datei mit Webseiten, Skripten, Bildern und Videos. Eine Beschreibungsdatei sagt dem Lernmanagementsystem, was darin steckt. OpenOLAT spielt das Paket im Kursbaustein SCORM eins Punkt zwei ab. Das Paket meldet zurück, wie viele Punkte jemand erreicht hat und ob die Lerneinheit bestanden ist. Weil alles im Paket liegt, braucht es keine externen Quellen.",
+  "Der wichtigste Trick ist die Trennung von Inhalt und Layout. Für jedes Modul schreiben Sie nur die Inhalte als Daten und die Grafiken. Stylesheet, Bedienung und SCORM-Anbindung liegen einmal in einer Vorlage. Ein Skript prüft die Inhalte und baut daraus das Paket. So sieht jedes Paket gleich aus, und eine Änderung am Layout wirkt beim nächsten Bauen auf alle Module.",
+  "So binden Sie das Paket ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ SCORM eins Punkt zwei ein. Zweitens: Wählen Sie im Reiter Lerninhalt Auswählen oder importieren, dann Datei importieren, und laden Sie die ZIP-Datei hoch. Drittens: Stellen Sie unter Bewertung Score übertragen ein, hier fünf Punkte maximal und bestanden ab vier. Viertens: Publizieren Sie den Kurs, hier ohne Katalogeintrag.",
+  "Zum Mitnehmen: Schreiben Sie Inhalte als Daten und legen Sie das Layout einmal in einer Vorlage fest. Dann ist jedes Paket reproduzierbar, und Punkte sowie der Status bestanden landen automatisch in OpenOLAT. Ein Beispielpaket mit allen Quellen finden Sie auf der Seite SCORM-Lerneinheiten. Im nächsten Nugget geht es um Tests mit ausgelosten Zahlenwerten."
+ ],
+ "klick": [
+  "8-scorm-und-video/01-scorm-importieren"
+ ]
+}

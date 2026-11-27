@@ -1,10 +1,10 @@
 {
  "video": "04-feedback-formativ.mp4",
- "hash": "e2a9834c43a3",
+ "hash": "6dcad63c3ed7",
  "titel": "Formatives Feedback, auch KI-gestützt",
  "beschreibung": "Was gutes Feedback ausmacht und wie KI mit einer Rubrik lernförderliche Rückmeldungen gibt.",
  "folien": 5,
- "dauer": 115.953003,
+ "dauer": 179.323203,
  "skript": [
   "Willkommen zu diesem Nugget über formatives Feedback. Formativ heißt: Das Feedback begleitet das Lernen und ist keine abschließende Note. Sie erfahren, was lernwirksames Feedback ausmacht, welche drei Fragen es beantworten sollte und wie Studierende mit einer Rubrik auch von einer KI brauchbare Rückmeldungen bekommen können.",
   "Nach Hattie und Timperley beantwortet gutes Feedback drei Fragen. Erstens: Wohin will ich? Das ist das Ziel, also der Feed-up. Zweitens: Wo stehe ich gerade? Das ist die Rückmeldung zum aktuellen Stand. Drittens: Was ist der nächste Schritt? Das ist der Feed-forward. Gerade dieser dritte Teil fehlt oft. Dabei hilft er Studierenden am meisten, weil er ihnen sagt, was sie konkret tun können.",
@@ -12,5 +12,6 @@
   "So kann KI-Feedback mit einer Rubrik aussehen. Erstens: Die Studierenden geben einen klaren Auftrag, zum Beispiel Feedback zu These, Belegen und Struktur, mit je einer Stärke und einem nächsten Schritt. Wichtig ist der Zusatz: Schreibe den Text nicht um. Zweitens fügen sie die Rubrik und ihren eigenen Entwurf ein, aber keine Daten anderer Personen. Drittens prüfen sie das Feedback, überarbeiten und reflektieren kurz, was sie übernommen haben.",
   "Zum Mitnehmen: Gutes Feedback klärt drei Dinge, das Ziel, den aktuellen Stand und den nächsten Schritt. Wenn Sie Studierenden eine klare Rubrik an die Hand geben, kann auch KI-Feedback das Lernen unterstützen, solange es kritisch geprüft wird. Im nächsten Nugget wechseln wir von der Lernphase zur Prüfung: Prüfen im KI-Zeitalter."
  ],
- "vtt": "04-feedback-formativ.vtt"
+ "vtt": "04-feedback-formativ.vtt",
+ "klick": []
 }

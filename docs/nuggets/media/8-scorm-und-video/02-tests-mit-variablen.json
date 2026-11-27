@@ -1,0 +1,19 @@
+{
+ "video": "02-tests-mit-variablen.mp4",
+ "vtt": "02-tests-mit-variablen.vtt",
+ "dauer": 179.00322,
+ "hash": "e3329a3c00c1",
+ "titel": "Tests mit ausgelosten Werten",
+ "beschreibung": "Rechenaufgaben, bei denen jede Person andere Zahlen bekommt – mit Toleranz, Rechenweg und Punkteschwelle in OpenOLAT.",
+ "folien": 5,
+ "skript": [
+  "Abschreiben lohnt sich nicht, wenn jede Person andere Zahlen bekommt. In diesem Nugget sehen Sie, wie Rechenaufgaben mit ausgelosten Werten aufgebaut sind, wie die Toleranz Rundungen auffängt und wie das Ergebnis mit einer Punkteschwelle in OpenOLAT ankommt. Das Beispiel stammt aus der Festigkeitslehre, das Prinzip passt aber zu jedem Fach mit Rechenaufgaben.",
+  "Eine Zahlenaufgabe besteht aus Auswahllisten für die Eingangswerte, Formeln für die abgeleiteten Größen und einer Bedingung. Die Bedingung verwirft technisch unsinnige Kombinationen. In den Aufgabentext werden die gezogenen Werte eingesetzt. Die Toleranz von einem Prozent fängt Rundungen ab. Nach dem Abgeben zeigt die Rückmeldung den Rechenweg mit genau den Zahlen, die diese Person bekommen hat.",
+  "Wählen Sie nur sinnvolle technische Zahlen, also Normmaße, runde Kräfte und übliche Werkstoffwerte. Die Bedingung sorgt dafür, dass keine Spannung über der Bruchfestigkeit herauskommt. Die Rückmeldung zeigt den Rechenweg mit den eigenen Zahlen und benennt den typischen Fehler. Aufgaben dürfen sich nicht aufeinander beziehen, denn die Werte sind ja jedes Mal andere.",
+  "So sieht es für Studierende aus. Erstens: Als Lehrende wechseln Sie oben über Rolle in die Ansicht als Teilnehmerin. Zweitens: Öffnen Sie den SCORM-Baustein und starten Sie das Lernmodul. Drittens: Bearbeiten Sie den Test, die Zahlenwerte sind ausgelost, und geben Sie ab. Viertens: Zurück im Kurs zeigt OpenOLAT fünf von fünf Punkten und den Status bestanden.",
+  "Zum Mitnehmen: Ausgeloste Werte, eine sinnvolle Toleranz und ein Rechenweg mit den eigenen Zahlen machen aus dem Test eine echte Übung. Abschreiben bringt nichts, Nachrechnen schon. Die Punkteschwelle stellen Sie im SCORM-Baustein ein. Ein Beispielpaket mit solchen Aufgaben können Sie herunterladen und in Ihrem Testkurs ausprobieren. Im nächsten Nugget erstellen Sie Auswahlfragen aus Ihren Folien."
+ ],
+ "klick": [
+  "8-scorm-und-video/02-scorm-test-punkte"
+ ]
+}

@@ -69,30 +69,10 @@ Bei der Aufgabe schreiben Sie zunächst eine klare Aufgabenstellung mit Bewertun
 
 ## Klick für Klick: Erledigungskriterium im Lernpfad
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Kurseditor · Aufgabe „KI-Antwort prüfen“</div>
-<div class="body">
-<div class="side">
-<div>Titel und Beschreibung</div>
-<div class="hl"><span class="step">1</span> Lernpfad</div>
-<div>Workflow</div>
-</div>
-<div class="main">
-
-<span class="step">2</span> Durchführung:
-<div class="field hl">◉ Obligatorisch &nbsp; ○ Freiwillig</div>
-
-<span class="step">3</span> Erledigungskriterium:
-<div class="field hl">Bestanden ▾</div>
-
-<span class="step">4</span> Zu bearbeiten bis: 30.11., 23:59 &nbsp; <span class="btn">Speichern</span> <span class="btn">Publizieren</span>
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 6-openolat-kursaufbau/04-erledigungskriterium -->
 
 <!--
-So legen Sie typischerweise fest, wann ein Baustein erledigt ist. Erstens: Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Bereich Lernpfad. Zweitens: Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist. Drittens: Wählen Sie das Erledigungskriterium, etwa Bestanden, wenn Sie die Aufgabe bewerten, oder Bestätigung durch Benutzerin oder Benutzer. Viertens: Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis, speichern Sie und publizieren Sie. Bezeichnungen können je nach Version und Hochschule leicht abweichen.
+So legen Sie fest, wann ein Baustein erledigt ist. Erstens: Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Reiter Lernpfad. Zweitens: Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist. Drittens: Wählen Sie das Erledigungskriterium, zum Beispiel Bestätigung durch Benutzerin oder Benutzer. Bei Tests und bewerteten Aufgaben gibt es zusätzlich Bestanden. Viertens: Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis, speichern Sie und publizieren Sie.
 -->
 
 ---

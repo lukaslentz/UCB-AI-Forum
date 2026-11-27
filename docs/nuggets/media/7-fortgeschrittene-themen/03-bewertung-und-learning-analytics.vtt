@@ -1,106 +1,106 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.070
+00:00:00.500 --> 00:00:02.328
 Willkommen zu diesem Nugget.
 
-00:00:02.070 --> 00:00:05.378
+00:00:02.328 --> 00:00:06.181
 OpenOLAT sammelt während des Semesters viele Informationen:
 
-00:00:05.378 --> 00:00:10.424
+00:00:06.181 --> 00:00:12.058
 wer welche Bausteine abgeschlossen hat, wie Tests ausgefallen sind, welche Abgaben fehlen.
 
-00:00:10.424 --> 00:00:19.844
+00:00:12.058 --> 00:00:23.028
 Sie erfahren, was Sie im Bewertungswerkzeug sehen, wie Sie diese Daten datenschutzbewusst auswerten und warum die Bewertung auch mit KI eine menschliche Aufgabe bleibt.
 
-00:00:20.944 --> 00:00:22.339
+00:00:23.928 --> 00:00:25.464
 So finden Sie die Daten.
 
-00:00:22.339 --> 00:00:22.804
+00:00:26.364 --> 00:00:27.033
 Erstens:
 
-00:00:22.804 --> 00:00:27.163
-Öffnen Sie im Kurs das Administrationsmenü und dort das Bewertungswerkzeug.
+00:00:27.033 --> 00:00:33.308
+Öffnen Sie im Kurs das Menü Administration und dort das Bewertungswerkzeug.
 
-00:00:27.163 --> 00:00:27.686
+00:00:36.084 --> 00:00:36.743
 Zweitens:
 
-00:00:27.686 --> 00:00:31.987
-Sie können die Ansicht nach Teilnehmenden oder nach Kursbausteinen wählen.
+00:00:36.743 --> 00:00:41.647
+Wählen Sie die Ansicht nach Teilnehmenden oder nach Kursbausteinen.
 
-00:00:31.987 --> 00:00:37.567
-Dort sehen Sie typischerweise den Fortschritt, ob ein Test bestanden ist, Punkte und den Status.
+00:00:41.647 --> 00:00:45.819
+Dort sehen Sie Fortschritt, Bestanden, Punkte und Status.
 
-00:00:37.567 --> 00:00:38.090
+00:00:45.819 --> 00:00:49.040
+Unser Demokurs hat noch keine Teilnehmenden.
+
+00:00:49.940 --> 00:00:50.489
 Drittens:
 
-00:00:38.090 --> 00:00:43.845
-Filtern Sie zum Beispiel nach dem Status nicht gestartet, um zu sehen, wer noch nicht begonnen hat.
+00:00:50.489 --> 00:00:55.556
+Filtern Sie zum Beispiel nach dem Status, um zu sehen, wer noch nicht begonnen hat.
 
-00:00:43.845 --> 00:00:47.274
-Die genauen Bezeichnungen können je nach Version abweichen.
-
-00:00:48.374 --> 00:00:50.642
+00:00:56.656 --> 00:00:59.538
 Mit diesen Daten gehen Sie sorgsam um.
 
-00:00:50.642 --> 00:00:52.671
+00:00:59.538 --> 00:01:02.117
 Sinnvoll ist der Blick auf Muster:
 
-00:00:52.671 --> 00:00:54.879
+00:01:02.117 --> 00:01:04.924
 An welchem Baustein brechen viele ab?
 
-00:00:54.879 --> 00:00:58.161
+00:01:04.924 --> 00:01:09.096
 Welche Testfrage wird auffällig oft falsch beantwortet?
 
-00:00:58.161 --> 00:01:01.981
+00:01:09.096 --> 00:01:13.950
 Nutzen Sie die Daten zweckgebunden, um Ihre Lehre zu verbessern.
 
-00:01:01.981 --> 00:01:08.486
+00:01:13.950 --> 00:01:22.218
 Tabu ist, Namen, Noten oder Studierendentexte in externe KI-Dienste ohne Freigabe der Hochschule zu kopieren.
 
-00:01:08.486 --> 00:01:10.992
+00:01:22.218 --> 00:01:25.404
 Ebenso die Überwachung einzelner Personen.
 
-00:01:10.992 --> 00:01:15.886
+00:01:25.404 --> 00:01:31.624
 Emotionserkennung mit KI ist in Bildungseinrichtungen sogar ausdrücklich verboten.
 
-00:01:16.986 --> 00:01:19.257
+00:01:32.724 --> 00:01:36.081
 Aus den Mustern folgt das Nachsteuern.
 
-00:01:19.257 --> 00:01:24.636
+00:01:36.081 --> 00:01:44.031
 Hängen viele an einem Baustein, ergänzen Sie eine Erklärung oder verschieben einen Termin.
 
-00:01:24.636 --> 00:01:28.879
+00:01:44.031 --> 00:01:50.302
 Fällt eine Testfrage aus dem Rahmen, prüfen Sie, ob sie fehlerhaft ist.
 
-00:01:28.879 --> 00:01:30.253
+00:01:50.302 --> 00:01:52.334
 Zum rechtlichen Rahmen:
 
-00:01:30.253 --> 00:01:36.707
+00:01:52.334 --> 00:02:01.874
 Nach der KI-Verordnung der Europäischen Union sind Systeme, die Lernergebnisse bewerten, Hochrisiko-Systeme.
 
-00:01:36.707 --> 00:01:42.026
+00:02:01.874 --> 00:02:09.736
 Verboten sind sie nicht, aber ab Dezember 2027 gelten Pflichten wie menschliche Aufsicht.
 
-00:01:42.026 --> 00:01:44.178
+00:02:09.736 --> 00:02:12.916
 Nutzen Sie nur freigegebene Systeme.
 
-00:01:44.178 --> 00:01:47.106
+00:02:12.916 --> 00:02:17.244
 Die Bewertungsentscheidung verantworten Prüfende.
 
-00:01:48.206 --> 00:01:48.980
+00:02:18.344 --> 00:02:19.545
 Zum Mitnehmen:
 
-00:01:48.980 --> 00:01:55.727
+00:02:19.545 --> 00:02:30.009
 Nutzen Sie Lernfortschritt und Bewertungswerkzeug als Frühwarnsystem für Ihre Lehre, nicht als Instrument zur Überwachung.
 
-00:01:55.727 --> 00:01:59.819
+00:02:30.009 --> 00:02:36.357
 Schauen Sie nach zwei bis drei Wochen gezielt hinein und steuern Sie nach.
 
-00:01:59.819 --> 00:02:02.363
+00:02:36.357 --> 00:02:40.302
 Die Bewertung selbst bleibt Ihre Entscheidung.
 
-00:02:02.363 --> 00:02:06.234
+00:02:40.302 --> 00:02:46.307
 Im nächsten Nugget geht es darum, Kurse für alle zugänglich zu machen:
 
-00:02:06.234 --> 00:02:07.340
+00:02:46.307 --> 00:02:48.022
 Barrierefreie Kurse.

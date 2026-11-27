@@ -29,6 +29,11 @@ heißt die Auswahl **Kursdesign**: *Mit Lernpfad* (Lernpfadkurs mit fester Reihe
 **Empfehlung:** Für neue Kurse den **Lernpfadkurs** verwenden – er ist für Studierende übersichtlicher und
 erfordert weniger Regel-Konfiguration.
 
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/5-openolat-grundlagen__03-kurs-anlegen.png" src="../../media/klick/5-openolat-grundlagen__03-kurs-anlegen.mp4"></video>
+  <figcaption>Kurs anlegen: Autorenbereich → Erstellen → Kurs → Titel → Kursdesign – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
+
 ## 3. Struktur im Kurseditor anlegen
 
 Typischer Aufbau: pro Woche/Thema ein **Struktur-Baustein**, darunter die Inhalte.
@@ -52,6 +57,11 @@ Kurs
 └── Material-Archiv                    (Ordner)
 ```
 
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/6-openolat-kursaufbau__02-woche-anlegen.png" src="../../media/klick/6-openolat-kursaufbau__02-woche-anlegen.mp4"></video>
+  <figcaption>Woche als Struktur-Baustein anlegen und Inhalte darunter einfügen – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
+
 ## 4. Die wichtigsten Kursbausteine
 
 | Baustein | Einsatz | Tipp |
@@ -68,6 +78,11 @@ Kurs
 | **Liste der Teilnehmer:innen / Mitteilungen / Kalender** | Organisation | Mitteilungen statt Massen-E-Mails |
 | **Externe Seite / LTI-Seite** | Einbinden externer Werkzeuge | Datenschutz des externen Dienstes prüfen |
 
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/6-openolat-kursaufbau__03-seite-befuellen.png" src="../../media/klick/6-openolat-kursaufbau__03-seite-befuellen.mp4"></video>
+  <figcaption>Seite einfügen, benennen und mit Text befüllen – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
+
 ## 5. Lernpfad konfigurieren
 
 Je Baustein lassen sich typischerweise festlegen:
@@ -77,6 +92,11 @@ Je Baustein lassen sich typischerweise festlegen:
   *Punkte* bzw. bausteinabhängig *Durchführung erledigt*
 - **Termine:** *Freigabedatum* und *Zu bearbeiten bis* (Achtung: Letzteres sperrt den Zugriff nicht)
 - **Abfolge der Lernschritte** (am Struktur-Baustein bzw. Kurs): *Sequenziell* oder *Ohne Reihenfolge*
+
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/6-openolat-kursaufbau__04-erledigungskriterium.png" src="../../media/klick/6-openolat-kursaufbau__04-erledigungskriterium.mp4"></video>
+  <figcaption>Lernpfad: Durchführung, Erledigungskriterium und Termin festlegen – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
 
 !!! tip "Nicht übersteuern"
     Strikt sequenzielle Pfade mit vielen obligatorischen Bausteinen frustrieren. Bewährt: Struktur empfohlen,
@@ -94,6 +114,16 @@ Je Baustein lassen sich typischerweise festlegen:
 - **Gruppen** für Übungsgruppen oder Gruppenaufgaben anlegen; Betreuende als Coaches eintragen.
 - **Rollen:** Besitzer:in (Lehrende), Betreuer:in/Coach (Tutor:innen), Teilnehmende.
 
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/5-openolat-grundlagen__02-mitglied-hinzufuegen.png" src="../../media/klick/5-openolat-grundlagen__02-mitglied-hinzufuegen.mp4"></video>
+  <figcaption>Mitglied hinzufügen: Mitgliederverwaltung → Person suchen → Rolle wählen – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
+
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/6-openolat-kursaufbau__05-freigabe.png" src="../../media/klick/6-openolat-kursaufbau__05-freigabe.mp4"></video>
+  <figcaption>Freigabe: Zugang, Angebot und Kursstatus – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
+
 ## 7. Testen und veröffentlichen
 
 1. **Kursvorschau** im Kurseditor nutzen bzw. mit einem Testkonto als Teilnehmende:r durchklicken.
@@ -104,6 +134,11 @@ Je Baustein lassen sich typischerweise festlegen:
    keinen Zugriff.
 4. Nach 2–3 Wochen kurz nachsteuern: Wo hängen Studierende? (Fortschrittsanzeige/Bewertungswerkzeug)
 
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/7-fortgeschrittene-themen__03-bewertungswerkzeug.png" src="../../media/klick/7-fortgeschrittene-themen__03-bewertungswerkzeug.mp4"></video>
+  <figcaption>Bewertungswerkzeug öffnen – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
+
 ## 8. Wiederverwenden
 
 - Kurs **kopieren** für das nächste Semester (Inhalte bleiben, Teilnehmende nicht).
@@ -112,3 +147,13 @@ Je Baustein lassen sich typischerweise festlegen:
 - **Tests** als Lernressourcen pflegen und in mehreren Kursen nutzen (Test-Baustein: *Test-Lernressource
   auswählen*). Einzelne **Fragen** im **Fragenpool** sammeln – einem eigenen Bereich (keine Lernressource),
   klassifiziert nach *Fachbereich* und *Schlagworten*; daraus lassen sich Tests erstellen.
+
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/7-fortgeschrittene-themen__05-kurs-kopieren.png" src="../../media/klick/7-fortgeschrittene-themen__05-kurs-kopieren.mp4"></video>
+  <figcaption>Kurs exportieren oder für das nächste Semester kopieren – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>
+
+<figure class="klick-video">
+  <video controls preload="none" muted playsinline poster="../../media/klick/5-openolat-grundlagen__05-test-einbinden.png" src="../../media/klick/5-openolat-grundlagen__05-test-einbinden.mp4"></video>
+  <figcaption>Test-Baustein einfügen und Test-Lernressource auswählen – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
+</figure>

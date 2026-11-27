@@ -4,11 +4,11 @@ KI-Tutoren, eigene Materialien, Agenten und lokale Modelle.
 
 !!! info "Hinweis zu den Videos"
     Die Videos werden automatisch aus den Folien erzeugt und mit einer synthetischen Stimme vertont.
-    Oberflächen in Klick-für-Klick-Anleitungen sind **schematisch** dargestellt; Menübezeichnungen können je nach Version abweichen.
+    Klick-für-Klick-Folien zeigen, wo vorhanden, **echte Bildschirmaufnahmen** (OpenOLAT 20.3 und Panopto, Stand November 2026), sonst schematische Darstellungen. Menübezeichnungen können je nach Version abweichen.
 
 ## Einen KI-Tutor mit Leitplanken bauen
 
-*Wie Sie mit einem Systemprompt aus einem Chatbot einen Tutor machen, der Lernen fördert statt ersetzt.* · 5 Folien · 2:09 min
+*Wie Sie mit einem Systemprompt aus einem Chatbot einen Tutor machen, der Lernen fördert statt ersetzt.* · 5 Folien · 2:53 min
 
 <video controls preload="none" width="100%" src="../media/4-fortgeschrittene/01-ki-tutor-mit-leitplanken.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/4-fortgeschrittene/01-ki-tutor-mit-leitplanken.vtt" default></video>
 
@@ -28,7 +28,7 @@ KI-Tutoren, eigene Materialien, Agenten und lokale Modelle.
 
 ## Mit eigenen Materialien arbeiten
 
-*Skript hochladen, Antworten belegen lassen: das Prinzip RAG, seine Grenzen und die rechtlichen Fragen.* · 5 Folien · 1:55 min
+*Skript hochladen, Antworten belegen lassen: das Prinzip RAG, seine Grenzen und die rechtlichen Fragen.* · 5 Folien · 2:20 min
 
 <video controls preload="none" width="100%" src="../media/4-fortgeschrittene/02-eigene-materialien-rag.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/4-fortgeschrittene/02-eigene-materialien-rag.vtt" default></video>
 
@@ -48,7 +48,7 @@ KI-Tutoren, eigene Materialien, Agenten und lokale Modelle.
 
 ## Claude Code in zehn Minuten installieren
 
-*Schritt für Schritt vom Terminal zum laufenden KI-Agenten – ohne Programmierkenntnisse.* · 5 Folien · 2:11 min
+*Schritt für Schritt vom Terminal zum laufenden KI-Agenten – ohne Programmierkenntnisse.* · 5 Folien · 3:02 min
 
 <video controls preload="none" width="100%" src="../media/4-fortgeschrittene/03-claude-code-installieren.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/4-fortgeschrittene/03-claude-code-installieren.vtt" default></video>
 
@@ -68,7 +68,7 @@ KI-Tutoren, eigene Materialien, Agenten und lokale Modelle.
 
 ## Agentisch arbeiten: Ziel, Plan, Prüfung
 
-*Einem KI-Agenten Aufgaben übertragen, den Plan kontrollieren und mit CLAUDE.md eigene Spielregeln festlegen.* · 5 Folien · 2:18 min
+*Einem KI-Agenten Aufgaben übertragen, den Plan kontrollieren und mit CLAUDE.md eigene Spielregeln festlegen.* · 5 Folien · 3:04 min
 
 <video controls preload="none" width="100%" src="../media/4-fortgeschrittene/04-agentisch-arbeiten-claude-md.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/4-fortgeschrittene/04-agentisch-arbeiten-claude-md.vtt" default></video>
 
@@ -88,7 +88,7 @@ KI-Tutoren, eigene Materialien, Agenten und lokale Modelle.
 
 ## Lokale Modelle für sensible Daten
 
-*Wann ein Sprachmodell auf dem eigenen Rechner sinnvoll ist – Prinzip, Vor- und Nachteile, Hardwarebedarf.* · 5 Folien · 2:20 min
+*Wann ein Sprachmodell auf dem eigenen Rechner sinnvoll ist – Prinzip, Vor- und Nachteile, Hardwarebedarf.* · 5 Folien · 3:11 min
 
 <video controls preload="none" width="100%" src="../media/4-fortgeschrittene/05-lokale-modelle.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/4-fortgeschrittene/05-lokale-modelle.vtt" default></video>
 

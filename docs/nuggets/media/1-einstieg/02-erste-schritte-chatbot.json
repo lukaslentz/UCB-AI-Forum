@@ -1,10 +1,10 @@
 {
  "video": "02-erste-schritte-chatbot.mp4",
- "hash": "461e0ad371f9",
+ "hash": "cbd44d397bf7",
  "titel": "Erste Schritte mit einem Chatbot",
  "beschreibung": "Zugang wählen, erste Unterhaltung führen und durch Nachfragen zum brauchbaren Ergebnis kommen.",
  "folien": 5,
- "dauer": 116.52301,
+ "dauer": 151.603203,
  "skript": [
   "In diesem Nugget probieren wir es praktisch aus. Sie erfahren, welchen Zugang Sie am besten nutzen, wie Sie eine erste Unterhaltung mit einem Chatbot führen und warum es sich lohnt, im selben Verlauf nachzufragen, statt immer wieder neu anzufangen. Sie brauchen dafür kein technisches Vorwissen, nur ein paar Minuten Zeit und eine konkrete Aufgabe aus Ihrer Lehre.",
   "Bevor Sie loslegen, lohnt sich ein Blick auf Ihre Hochschule. Viele Hochschulen stellen inzwischen eigene Zugänge bereit, oft mit Anmeldung über die Hochschulkennung. Dort ist der Datenschutz in der Regel vertraglich geklärt. Fragen Sie im Zweifel beim Rechenzentrum oder bei der Hochschuldidaktik nach. Wenn Sie ein privates Konto bei einem kommerziellen Anbieter nutzen, prüfen Sie die Bedingungen selbst und geben Sie dort keine personenbezogenen Daten ein.",
@@ -12,5 +12,6 @@
   "Die erste Antwort ist selten perfekt. Das ist auch nicht nötig. Der Chatbot kennt den bisherigen Verlauf der Unterhaltung. Sie können also einfach nachsteuern: Formuliere Frage 2 einfacher, passe das an Erstsemester an oder gib das als Tabelle aus. So nähern Sie sich in wenigen Schritten einem brauchbaren Ergebnis. Einen neuen Chat beginnen Sie erst, wenn Sie ein ganz neues Thema bearbeiten.",
   "Zum Mitnehmen: Nutzen Sie nach Möglichkeit den Zugang Ihrer Hochschule. Betrachten Sie die erste Antwort als Entwurf und arbeiten Sie im selben Chat durch gezieltes Nachfragen weiter. Und prüfen Sie das Ergebnis immer fachlich. Im nächsten Nugget geht es darum, wie Sie schon die erste Eingabe so formulieren, dass die Antwort besser passt: Gute Prompts in fünf Minuten."
  ],
- "vtt": "02-erste-schritte-chatbot.vtt"
+ "vtt": "02-erste-schritte-chatbot.vtt",
+ "klick": []
 }

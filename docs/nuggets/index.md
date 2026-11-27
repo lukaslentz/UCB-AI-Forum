@@ -12,6 +12,8 @@ Video von wenigen Minuten. Sie bauen innerhalb eines Bereichs aufeinander auf, l
 | [OpenOLAT-Grundlagen](5-openolat-grundlagen.md) | Oberfläche, Rollen, Kurseditor und Lernressourcen. | 5 |
 | [Aufbau von OpenOLAT-Kursen](6-openolat-kursaufbau.md) | Vom leeren Kurs zum strukturierten Lernpfad – Klick für Klick. | 5 |
 | [Fortgeschrittene Themen](7-fortgeschrittene-themen.md) | KI-Regeln, KI-generierte Tests, Analytics, Barrierefreiheit und OER. | 5 |
+| [SCORM und Video](8-scorm-und-video.md) | Lerneinheiten mit Tests und ausgelosten Werten, Videos über Panopto – Klick für Klick in OpenOLAT. | 5 |
+| [Folien erstellen](9-folien.md) | LaTeX Beamer oder PowerPoint, Grafiken mit TikZ und ein Beispiel aus der Vorlesung. | 3 |
 
 ## Selbst ein Nugget erstellen
 

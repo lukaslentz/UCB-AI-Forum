@@ -1,91 +1,85 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.912
+00:00:00.500 --> 00:00:03.412
 In diesem Nugget geht es um Lernressourcen.
 
-00:00:02.912 --> 00:00:12.221
+00:00:03.412 --> 00:00:14.652
 Sie erfahren, was eine Lernressource in OpenOLAT ist, welche Arten es gibt und wie Sie zum Beispiel einen Test einmal erstellen und dann in mehreren Kursen einsetzen.
 
-00:00:12.221 --> 00:00:16.932
+00:00:14.652 --> 00:00:20.340
 Das spart Arbeit und sorgt dafür, dass Korrekturen an einer Stelle überall ankommen.
 
-00:00:18.032 --> 00:00:22.172
+00:00:21.440 --> 00:00:26.798
 Wichtig ist die Unterscheidung zwischen Kursbaustein und Lernressource.
 
-00:00:22.172 --> 00:00:25.030
+00:00:26.798 --> 00:00:30.496
 Der Kursbaustein ist der Platzhalter im Kursmenü.
 
-00:00:25.030 --> 00:00:28.004
+00:00:30.496 --> 00:00:34.345
 Er legt fest, wo, wann und für wen etwas erscheint.
 
-00:00:28.004 --> 00:00:35.585
+00:00:34.345 --> 00:00:44.155
 Die Lernressource ist der eigentliche Inhalt, zum Beispiel ein Test, ein Formular, ein Wiki oder ein Ressourcenordner mit Dateien.
 
-00:00:35.585 --> 00:00:39.900
+00:00:44.155 --> 00:00:49.740
 Sie liegt eigenständig im Autorenbereich und wird im Kurs nur eingebunden.
 
-00:00:41.000 --> 00:00:45.854
+00:00:50.840 --> 00:00:57.586
 Besonders praktisch ist der Fragenpool, ein eigener Bereich neben dem Autorenbereich.
 
-00:00:45.854 --> 00:00:53.507
+00:00:57.586 --> 00:01:08.222
 Dort sammeln Sie einzelne Testfragen, ordnen sie nach Fachbereich und Schlagworten und können sie mit Kolleginnen und Kollegen teilen.
 
-00:00:53.507 --> 00:00:56.362
+00:01:08.222 --> 00:01:12.190
 Aus diesen Fragen stellen Sie dann Tests zusammen.
 
-00:00:56.362 --> 00:01:01.559
+00:01:12.190 --> 00:01:19.413
 So pflegen Sie jede Frage nur einmal und können für jedes Semester neue Tests daraus bauen.
 
-00:01:01.559 --> 00:01:05.956
+00:01:19.413 --> 00:01:25.524
 Auch KI-generierte Entwürfe gehören erst nach fachlicher Prüfung in den Pool.
 
-00:01:07.056 --> 00:01:10.475
-So binden Sie einen vorhandenen Test typischerweise ein.
+00:01:26.424 --> 00:01:29.080
+So binden Sie einen vorhandenen Test ein.
 
-00:01:10.475 --> 00:01:10.964
+00:01:29.980 --> 00:01:30.624
 Erstens:
 
-00:01:10.964 --> 00:01:14.383
-Fügen Sie im Kurseditor einen Baustein vom Typ Test ein.
+00:01:30.624 --> 00:01:35.452
+Fügen Sie im Kurseditor einen Kursbaustein vom Typ Test ein.
 
-00:01:14.383 --> 00:01:14.932
+00:01:42.680 --> 00:01:43.446
 Zweitens:
 
-00:01:14.932 --> 00:01:17.924
-Öffnen Sie den Reiter für die Test-Konfiguration.
+00:01:43.446 --> 00:01:46.936
+Öffnen Sie den Reiter Test-Konfiguration.
 
-00:01:17.924 --> 00:01:18.473
+00:01:47.836 --> 00:01:48.572
 Drittens:
 
-00:01:18.473 --> 00:01:24.945
-Klicken Sie auf Test-Lernressource auswählen, in älteren Versionen auf Wählen, erstellen oder importieren.
+00:01:48.572 --> 00:01:52.908
+Klicken Sie bei der Test-Lernressource auf Auswählen.
 
-00:01:24.945 --> 00:01:25.495
+00:01:53.808 --> 00:01:54.741
 Viertens:
 
-00:01:25.495 --> 00:01:28.487
-Wählen Sie Ihren Test aus dem Autorenbereich aus.
+00:01:54.741 --> 00:01:59.611
+Wählen Sie unter Meine Einträge Ihren Test aus.
 
-00:01:28.487 --> 00:01:29.036
-Fünftens:
+00:01:59.611 --> 00:02:05.310
+Prüfen Sie danach die Kursvorschau und publizieren Sie.
 
-00:01:29.036 --> 00:01:31.967
-Prüfen Sie die Kursvorschau und publizieren Sie.
-
-00:01:31.967 --> 00:01:36.424
-Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
-
-00:01:37.524 --> 00:01:38.345
+00:02:07.238 --> 00:02:08.316
 Zum Mitnehmen:
 
-00:01:38.345 --> 00:01:43.270
+00:02:08.316 --> 00:02:14.786
 Legen Sie Inhalte wie Tests als Lernressource an und binden Sie sie im Kurs nur ein.
 
-00:01:43.270 --> 00:01:46.787
+00:02:14.786 --> 00:02:19.408
 So können Sie dieselbe Ressource in vielen Kursen verwenden.
 
-00:01:46.787 --> 00:01:49.426
+00:02:19.408 --> 00:02:22.874
 Damit kennen Sie die Grundlagen von OpenOLAT.
 
-00:01:49.426 --> 00:01:57.106
+00:02:22.874 --> 00:02:32.964
 Im nächsten Bereich, Aufbau von OpenOLAT-Kursen, geht es darum, wie Sie Ihren Kurs didaktisch sinnvoll und übersichtlich gestalten.

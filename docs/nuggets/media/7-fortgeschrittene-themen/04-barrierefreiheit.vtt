@@ -1,94 +1,94 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.101
+00:00:00.500 --> 00:00:02.532
 Willkommen zu diesem Nugget.
 
-00:00:02.101 --> 00:00:05.759
+00:00:02.532 --> 00:00:07.176
 Barrierefreiheit hilft nicht nur Studierenden mit Behinderungen.
 
-00:00:05.759 --> 00:00:12.390
+00:00:07.176 --> 00:00:15.594
 Untertitel nutzen auch alle, die in der Bahn lernen, und klar strukturierte Dokumente lesen sich für jeden leichter.
 
-00:00:12.390 --> 00:00:20.450
+00:00:15.594 --> 00:00:25.826
 Sie lernen vier Grundregeln kennen und sehen, wie KI Ihnen bei Alternativtexten und Untertiteln Arbeit abnimmt, wenn Sie das Ergebnis prüfen.
 
-00:00:21.550 --> 00:00:23.775
+00:00:26.926 --> 00:00:29.691
 Vier Grundregeln decken schon viel ab.
 
-00:00:23.775 --> 00:00:24.244
+00:00:29.691 --> 00:00:30.273
 Erstens:
 
-00:00:24.244 --> 00:00:26.996
+00:00:30.273 --> 00:00:33.693
 Videos bekommen Untertitel oder ein Transkript.
 
-00:00:26.996 --> 00:00:27.524
+00:00:33.693 --> 00:00:34.348
 Zweitens:
 
-00:00:27.524 --> 00:00:33.790
+00:00:34.348 --> 00:00:42.134
 Bilder und Grafiken bekommen einen Alternativtext, der den Inhalt beschreibt, nicht nur das Wort Abbildung.
 
-00:00:33.790 --> 00:00:34.317
+00:00:42.134 --> 00:00:42.789
 Drittens:
 
-00:00:34.317 --> 00:00:40.993
+00:00:42.789 --> 00:00:51.084
 Dokumente brauchen echte Überschriften und eine sinnvolle Lesereihenfolge, damit Screenreader sie vorlesen können.
 
-00:00:40.993 --> 00:00:41.520
+00:00:51.084 --> 00:00:51.739
 Viertens:
 
-00:00:41.520 --> 00:00:48.138
+00:00:51.739 --> 00:00:59.962
 Achten Sie auf ausreichenden Kontrast und auf Linktexte, die sagen, wohin der Link führt, statt nur hier klicken.
 
-00:00:49.238 --> 00:00:50.045
+00:01:01.062 --> 00:01:02.135
 Ein Beispiel.
 
-00:00:50.045 --> 00:00:50.542
+00:01:02.135 --> 00:01:02.796
 Erstens:
 
-00:00:50.542 --> 00:01:00.167
+00:01:02.796 --> 00:01:15.592
 Sie laden eine eigene Grafik in einen freigegebenen KI-Dienst und bitten um einen Alternativtext von höchstens zwei Sätzen, der die zentrale Aussage nennt.
 
-00:01:00.167 --> 00:01:00.725
+00:01:15.592 --> 00:01:16.335
 Zweitens:
 
-00:01:00.725 --> 00:01:02.526
+00:01:16.335 --> 00:01:18.729
 Die KI liefert einen Entwurf.
 
-00:01:02.526 --> 00:01:03.768
+00:01:18.729 --> 00:01:20.381
 Drittens prüfen Sie:
 
-00:01:03.768 --> 00:01:06.935
+00:01:20.381 --> 00:01:24.591
 Stimmt die Aussage fachlich, fehlt etwas Wichtiges?
 
-00:01:06.935 --> 00:01:09.419
+00:01:24.591 --> 00:01:27.893
 Bei Untertiteln funktioniert es ähnlich.
 
-00:01:09.419 --> 00:01:15.504
+00:01:27.893 --> 00:01:35.984
 Automatische Spracherkennung erzeugt einen Entwurf, Fachbegriffe und Namen korrigieren Sie selbst.
 
-00:01:16.604 --> 00:01:18.463
+00:01:37.084 --> 00:01:39.519
 In OpenOLAT setzen Sie das so um.
 
-00:01:18.463 --> 00:01:23.253
+00:01:39.519 --> 00:01:45.792
 Wenn Sie im Editor ein Bild einfügen, füllen Sie das Feld für den Alternativtext aus.
 
-00:01:23.253 --> 00:01:30.240
+00:01:45.792 --> 00:01:54.943
 Videos binden Sie am besten über die Medienplattform Ihrer Hochschule ein, dort lassen sich Untertitel oft direkt verwalten.
 
-00:01:30.240 --> 00:01:35.987
+00:01:54.943 --> 00:02:02.470
 Dokumente strukturieren Sie schon in der Textverarbeitung mit Formatvorlagen und exportieren sie dann.
 
-00:01:35.987 --> 00:01:42.072
+00:02:02.470 --> 00:02:10.440
 Zum Schluss klicken Sie den Kurs mit einem Testkonto durch, idealerweise auch einmal mit einem Screenreader.
 
-00:01:43.172 --> 00:01:43.974
+00:02:11.540 --> 00:02:12.786
 Zum Mitnehmen:
 
-00:01:43.974 --> 00:01:47.237
+00:02:12.786 --> 00:02:17.861
 Barrierefreiheit ist gute Qualität für alle Studierenden.
 
-00:01:47.237 --> 00:01:53.879
+00:02:17.861 --> 00:02:28.187
 KI kann Ihnen bei Alternativtexten und Untertiteln viel Arbeit abnehmen, prüfen müssen Sie die Entwürfe aber selbst.
 
-00:01:53.879 --> 00:02:02.868
+00:02:28.187 --> 00:02:42.164
 Im nächsten und letzten Nugget dieser Reihe geht es darum, wie Sie Ihren fertigen Kurs wiederverwenden und als offene Bildungsmaterialien mit anderen teilen.

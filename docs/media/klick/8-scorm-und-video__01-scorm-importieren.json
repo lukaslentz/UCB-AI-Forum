@@ -1,0 +1,29 @@
+{
+ "id": "8-scorm-und-video/01-scorm-importieren",
+ "titel": "SCORM-Paket in OpenOLAT einbinden",
+ "url": null,
+ "dauer": 74.6,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Kursbausteine einfügen ▸ SCORM 1.2",
+   "t": 0.62
+  },
+  {
+   "n": 2,
+   "text": "Lerninhalt ▸ Auswählen oder importieren ▸ Datei importieren",
+   "t": 12.03
+  },
+  {
+   "n": 3,
+   "text": "Bewertung: Score übertragen, bestanden ab 4 von 5 Punkten",
+   "t": 38.62
+  },
+  {
+   "n": 4,
+   "text": "Publizieren (ohne Katalogeintrag)",
+   "t": 49.95
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

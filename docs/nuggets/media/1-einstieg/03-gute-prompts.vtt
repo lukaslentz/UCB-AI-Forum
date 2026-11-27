@@ -1,109 +1,109 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:05.096
+00:00:00.500 --> 00:00:06.250
 In diesem Nugget geht es um gute Prompts, also um gute Eingaben an einen Chatbot.
 
-00:00:05.096 --> 00:00:07.253
+00:00:06.250 --> 00:00:08.947
 Sie brauchen dafür keine Geheimtricks.
 
-00:00:07.253 --> 00:00:12.870
+00:00:08.947 --> 00:00:15.974
 Fünf einfache Bausteine reichen, damit die Antworten deutlich besser zu Ihrer Veranstaltung passen.
 
-00:00:12.870 --> 00:00:18.034
+00:00:15.974 --> 00:00:22.434
 Am Ende sehen Sie ein Beispiel aus der Lehre, einmal ohne und einmal mit diesen Bausteinen.
 
-00:00:19.134 --> 00:00:21.787
+00:00:23.534 --> 00:00:27.021
 Ein guter Prompt beantwortet fünf Fragen.
 
-00:00:21.787 --> 00:00:27.612
+00:00:27.021 --> 00:00:34.677
 Die Rolle legt fest, aus welcher Perspektive geantwortet wird, etwa als erfahrene Tutorin.
 
-00:00:27.612 --> 00:00:30.071
+00:00:34.677 --> 00:00:37.909
 Der Kontext beschreibt Ihre Situation:
 
-00:00:30.071 --> 00:00:32.854
+00:00:37.909 --> 00:00:41.566
 Fach, Semester, Vorwissen der Studierenden.
 
-00:00:32.854 --> 00:00:35.572
+00:00:41.566 --> 00:00:45.139
 Die Aufgabe sagt klar, was entstehen soll.
 
-00:00:35.572 --> 00:00:38.549
+00:00:45.139 --> 00:00:49.051
 Das Format regelt Länge, Struktur und Sprache.
 
-00:00:38.549 --> 00:00:43.144
+00:00:49.051 --> 00:00:55.090
 Und ein kurzes Beispiel zeigt, wie das Ergebnis ungefähr aussehen soll.
 
-00:00:43.144 --> 00:00:47.286
+00:00:55.090 --> 00:01:00.534
 Nicht jeder Prompt braucht alle fünf, aber jeder Baustein hilft.
 
-00:00:48.386 --> 00:00:50.195
+00:01:01.634 --> 00:01:03.967
 Hier sehen Sie den Unterschied.
 
-00:00:50.195 --> 00:00:52.237
+00:01:03.967 --> 00:01:06.602
 Links ein typischer erster Versuch:
 
-00:00:52.237 --> 00:00:54.455
+00:01:06.602 --> 00:01:09.462
 Mach mir Quizfragen zur Photosynthese.
 
-00:00:54.455 --> 00:00:58.189
+00:01:09.462 --> 00:01:14.279
 Das Ergebnis ist oft zu allgemein, mal zu leicht, mal zu schwer.
 
-00:00:58.189 --> 00:01:00.698
+00:01:14.279 --> 00:01:17.515
 Rechts dieselbe Bitte mit allen Bausteinen:
 
-00:01:00.698 --> 00:01:09.276
+00:01:17.515 --> 00:01:28.580
 eine Rolle als Tutor, der Kontext erstes Semester, eine klare Aufgabe, ein festes Format mit fünf Fragen und Begründungen sowie eine Beispielfrage.
 
-00:01:09.276 --> 00:01:13.886
+00:01:28.580 --> 00:01:34.526
 So erhalten Sie deutlich passgenauere Fragen, die Sie trotzdem fachlich prüfen.
 
-00:01:14.986 --> 00:01:16.868
+00:01:35.626 --> 00:01:37.861
 Noch vier Tipps für den Alltag.
 
-00:01:16.868 --> 00:01:17.354
+00:01:37.861 --> 00:01:38.437
 Erstens:
 
-00:01:17.354 --> 00:01:20.814
+00:01:38.437 --> 00:01:42.546
 Seien Sie konkret und nennen Sie Fach, Niveau und Umfang.
 
-00:01:20.814 --> 00:01:21.360
+00:01:42.546 --> 00:01:43.195
 Zweitens:
 
-00:01:21.360 --> 00:01:25.306
+00:01:43.195 --> 00:01:47.880
 Verbessern Sie schrittweise, indem Sie im selben Chat nachfragen.
 
-00:01:25.306 --> 00:01:25.852
+00:01:47.880 --> 00:01:48.529
 Drittens:
 
-00:01:25.852 --> 00:01:31.680
+00:01:48.529 --> 00:01:55.449
 Speichern Sie Prompts, die gut funktioniert haben, zum Beispiel in einem einfachen Textdokument.
 
-00:01:31.680 --> 00:01:34.837
+00:01:55.449 --> 00:01:59.197
 So bauen Sie nach und nach Ihre eigene Sammlung auf.
 
-00:01:34.837 --> 00:01:35.383
+00:01:59.197 --> 00:01:59.846
 Viertens:
 
-00:01:35.383 --> 00:01:39.572
+00:01:59.846 --> 00:02:04.820
 Namen oder andere personenbezogene Daten gehören nicht in den Prompt.
 
-00:01:40.672 --> 00:01:41.541
+00:02:05.920 --> 00:02:07.094
 Zum Mitnehmen:
 
-00:01:41.541 --> 00:01:45.327
+00:02:07.094 --> 00:02:12.210
 Ein Chatbot kann nur mit dem arbeiten, was Sie ihm mitteilen.
 
-00:01:45.327 --> 00:01:51.845
+00:02:12.210 --> 00:02:21.017
 Je klarer Sie Rolle, Kontext, Aufgabe, Format und Beispiel beschreiben, desto passender wird die Antwort.
 
-00:01:51.845 --> 00:01:55.383
+00:02:21.017 --> 00:02:25.798
 Die Prüfung des Ergebnisses bleibt trotzdem Ihre Aufgabe.
 
-00:01:55.383 --> 00:01:58.486
+00:02:25.798 --> 00:02:29.991
 Im nächsten Nugget klären wir eine wichtige Frage:
 
-00:01:58.486 --> 00:01:59.976
+00:02:29.991 --> 00:02:32.004
 Was darf ich eigentlich?
 
-00:01:59.976 --> 00:02:01.900
+00:02:32.004 --> 00:02:34.604
 Datenschutz und Recht in Kürze.

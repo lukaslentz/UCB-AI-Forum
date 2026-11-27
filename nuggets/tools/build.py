@@ -8,9 +8,9 @@ Aufruf (aus nuggets/):
     python3 tools/build.py --force
 
 Voraussetzungen: Node (npx @marp-team/marp-cli), ffmpeg, piper-tts mit deutscher Stimme
-(Pfad über PIPER_VOICE, Standard: tools/voices/de-thorsten-low.onnx), Chromium (CHROME_PATH).
+(Pfad über PIPER_VOICE, Standard: tools/voices/de-kerstin-low.onnx), Chromium (CHROME_PATH).
 """
-import argparse, hashlib, json, os, re, subprocess, sys, tempfile, wave
+import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]          # nuggets/
@@ -19,9 +19,13 @@ THEME = ROOT / "theme" / "nugget.css"
 TOOLS = ROOT / "tools"
 DOCS = ROOT.parent / "docs" / "nuggets"             # docs/nuggets
 MEDIA = DOCS / "media"
-VOICE = Path(os.environ.get("PIPER_VOICE", TOOLS / "voices" / "de-thorsten-low.onnx"))
+VOICE = Path(os.environ.get("PIPER_VOICE", TOOLS / "voices" / "de-kerstin-low.onnx"))
 if "CHROME_PATH" not in os.environ and Path("/opt/pw-browsers/chromium").exists():
     os.environ["CHROME_PATH"] = "/opt/pw-browsers/chromium"
+NPX = shutil.which("npx") or "npx"                  # unter Windows npx.cmd
+if sys.platform == "win32" and not sys.flags.utf8_mode:
+    # Quellen, Theme und JSON sind UTF-8; ohne UTF-8-Modus liest Windows cp1252 (falsche Hashes, Abbruch)
+    sys.exit(subprocess.call([sys.executable, "-X", "utf8", *sys.argv]))
 
 BEREICHE = {
     "1-einstieg": ("Einstieg", "Für alle, die gerade anfangen: Was ist KI, wie fange ich an, was muss ich beachten?"),
@@ -31,6 +35,8 @@ BEREICHE = {
     "5-openolat-grundlagen": ("OpenOLAT-Grundlagen", "Oberfläche, Rollen, Kurseditor und Lernressourcen."),
     "6-openolat-kursaufbau": ("Aufbau von OpenOLAT-Kursen", "Vom leeren Kurs zum strukturierten Lernpfad – Klick für Klick."),
     "7-fortgeschrittene-themen": ("Fortgeschrittene Themen", "KI-Regeln, KI-generierte Tests, Analytics, Barrierefreiheit und OER."),
+    "8-scorm-und-video": ("SCORM und Video", "Lerneinheiten mit Tests und ausgelosten Werten, Videos über Panopto – Klick für Klick in OpenOLAT."),
+    "9-folien": ("Folien erstellen", "LaTeX Beamer oder PowerPoint, Grafiken mit TikZ und ein Beispiel aus der Vorlesung."),
 }
 
 # Aussprachehilfen für die Sprachsynthese (nur Vertonung, nicht Folientext)
@@ -38,7 +44,8 @@ AUSSPRACHE = [
     (r"\bz\. ?B\.", "zum Beispiel"), (r"\bd\. ?h\.", "das heißt"), (r"\bu\. ?a\.", "unter anderem"),
     (r"\bbzw\.", "beziehungsweise"), (r"\bca\.", "circa"), (r"\bggf\.", "gegebenenfalls"), (r"\bvgl\.", "vergleiche"),
     (r"\bOpenOLAT\b", "Open Olat"), (r"\bOLAT\b", "Olat"), (r"\bClaude Code\b", "Klohd Kohd"), (r"\bClaude\b", "Klohd"),
-    (r"\bCLAUDE\.md\b", "Klohd Punkt M D"), (r"\bChatGPT\b", "Tschätt G P T"), (r"\bLLMs?\b", "L L M"),
+    (r"\bCLAUDE\.md\b", "Klohd Punkt M D"), (r"\bSCORM\b", "Skorm"), (r"\bTikZ\b", "Tickz"),
+    (r"\bLaTeX\b", "Latech"), (r"\bBeamer\b", "Biemer"), (r"\biframe\b", "Ei-Frehm"), (r"\bChatGPT\b", "Tschätt G P T"), (r"\bLLMs?\b", "L L M"),
     (r"\bRAG\b", "Rack"), (r"\bQTI\b", "Q T I"), (r"\bLMS\b", "L M S"), (r"\bDSGVO\b", "D S G V O"),
     (r"\bPrompts\b", "Prommpts"), (r"\bPrompt\b", "Prommpt"), (r"\bOER\b", "O E R"), (r"\bAI Act\b", "A I Äckt"),
     (r"\bLearning Analytics\b", "Lörning Änalitiks"), (r"\bFeedback\b", "Fiedbäck"), (r"\bTerminal\b", "Törminal"),
@@ -69,12 +76,76 @@ def parse(md: Path):
             meta[k.strip()] = v.strip().strip('"')
     body = text[fm.end():]
     slides = re.split(r"\n---\n", body)
-    notes = []
+    notes, klicks = [], []
     for s in slides:
-        cs = re.findall(r"<!--(.*?)-->", s, re.S)
-        cs = [c.strip() for c in cs if not re.fullmatch(rf"(?:\s*_?{DIREKTIVEN}\s*:[^\n]*\n?)+", c.strip())]
+        cs = [c.strip() for c in re.findall(r"<!--(.*?)-->", s, re.S)]
+        klicks.append(next((c.split(":", 1)[1].strip() for c in cs if c.startswith("klick:")), None))
+        cs = [c for c in cs if not c.startswith("klick:")
+              and not re.fullmatch(rf"(?:\s*_?{DIREKTIVEN}\s*:[^\n]*\n?)+", c)]
         notes.append(" ".join(cs))
-    return meta, notes, text
+    return meta, notes, klicks, text
+
+# ---------- Echte Klick-für-Klick-Aufnahmen (tools/record.mjs → docs/media/klick/) ----------
+KLICK = ROOT.parent / "docs" / "media" / "klick"
+ORDINAL = r"\b(?:Erstens|Zweitens|Drittens|Viertens|Fünftens|Sechstens|Siebtens|Achtens|Neuntens|Zehntens)\b"
+
+def klick_name(cid):
+    return cid.replace("/", "__")
+
+def klick_info(cid):
+    p = KLICK / f"{klick_name(cid)}.json"
+    if not p.exists() or not (KLICK / f"{klick_name(cid)}.mp4").exists():
+        sys.exit(f"Aufnahme fehlt: {p.with_suffix('.mp4')}\n  → erst aufnehmen: node tools/record.mjs {cid}")
+    return json.loads(p.read_text(encoding="utf-8"))
+
+def marp_quelle(text, out: Path):
+    """Ersetzt <!-- klick: ID --> durch das Vorschaubild der Aufnahme (Pfad relativ zum Ausgabeordner)."""
+    def rep(m):
+        cid = m.group(1)
+        info = klick_info(cid)
+        rel = os.path.relpath(KLICK / f"{klick_name(cid)}.png", out).replace("\\", "/")
+        return (f'<div class="klick"><img src="{rel}" alt="Bildschirmaufnahme: {info.get("titel") or cid}"></div>\n\n'
+                f'<div class="klick-hint">Originalaufnahme · im Video Klick für Klick · Stand {info.get("aufgenommen", "")}</div>')
+    return re.sub(r"<!--\s*klick:\s*(\S+?)\s*-->", rep, text)
+
+def tts(text, wav):
+    subprocess.run([sys.executable, "-m", "piper", "-m", str(VOICE), "-f", str(wav), "--sentence-silence", "0.35"],
+                   input=sprechtext(text), text=True, capture_output=True, check=True)
+    return wav_len(wav)
+
+AUDIO = ["-c:a", "aac", "-b:a", "64k", "-ar", "44100", "-ac", "1"]
+
+def seg_folie(png, wav, d, seg):
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "25", "-i", str(png),
+        "-i", str(wav), "-af", "adelay=500|500,apad", "-t", f"{d:.2f}",
+        "-vf", "scale=1280:720,format=yuv420p", "-c:v", "libx264", "-tune", "stillimage",
+        "-crf", "28", "-r", "25", *AUDIO, str(seg)])
+
+def seg_klick(cid, note, td: Path, i, t0):
+    """Clip + Sprechertext synchron: Text wird an „Erstens, Zweitens …“ geteilt, jeder Teil beginnt mit seinem Schritt."""
+    info, clip = klick_info(cid), KLICK / f"{klick_name(cid)}.mp4"
+    teile = [x.strip() for x in re.split(rf"(?={ORDINAL})", note) if x.strip()]
+    marken = [m["t"] for m in info["schritte"] if isinstance(m.get("n"), int)]
+    starts = [0.0] + marken
+    if len(teile) == len(marken) and marken and re.match(ORDINAL, teile[0]):
+        starts = [0.0] + marken[1:]   # Text beginnt direkt mit „Erstens“: erster Teil ab Clipbeginn
+    if len(teile) != len(starts) or any(b <= a for a, b in zip(starts, starts[1:])):
+        print(f"  Hinweis: {cid}: {len(teile)} Textteile, {len(marken)} Schritte – Clip läuft ohne Feinabstimmung")
+        teile, starts = [note], [0.0]
+    ends = starts[1:] + [info["dauer"]]
+    segs, vtt, t = [], [], t0
+    for j, (txt, a, b) in enumerate(zip(teile, starts, ends)):
+        wav, seg = td / f"k{i:02}_{j:02}.wav", td / f"k{i:02}_{j:02}.mp4"
+        ad, vd = tts(txt, wav), b - a
+        d = max(ad + 0.9, vd + (0.6 if j == len(teile) - 1 else 0))
+        sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.3f}", "-t", f"{vd:.3f}", "-i", str(clip), "-i", str(wav),
+            "-filter_complex", f"[0:v]fps=25,scale=1280:720,tpad=stop_mode=clone:stop_duration={d:.2f},format=yuv420p[v];"
+                               f"[1:a]adelay=300|300,apad[a]",
+            "-map", "[v]", "-map", "[a]", "-t", f"{d:.2f}", "-c:v", "libx264", "-crf", "26", "-r", "25", *AUDIO, str(seg)])
+        vtt += untertitel(txt, t + 0.3, t + ad + 0.3)
+        segs.append(seg)
+        t += d
+    return segs, vtt, t
 
 def sprechtext(t):
     for pat, rep in AUSSPRACHE:
@@ -87,46 +158,60 @@ def wav_len(p):
 
 def build_deck(md: Path, args):
     bereich, slug = md.parent.name, md.stem
-    meta, notes, text = parse(md)
+    meta, notes, klicks, text = parse(md)
     out = MEDIA / bereich
     out.mkdir(parents=True, exist_ok=True)
-    digest = hashlib.sha1((text + THEME.read_text() + json.dumps(AUSSPRACHE)).encode()).hexdigest()[:12]
+    clips = "".join((KLICK / f"{klick_name(k)}.json").read_text(encoding="utf-8")
+                    for k in klicks if k and (KLICK / f"{klick_name(k)}.json").exists())
+    digest = hashlib.sha1((text + THEME.read_text() + json.dumps(AUSSPRACHE) + clips).encode()).hexdigest()[:12]
     info_p = out / f"{slug}.json"
     info = json.loads(info_p.read_text()) if info_p.exists() else {}
-    marp = ["npx", "--prefix", str(TOOLS), "marp", "--no-stdin", "--html", "--allow-local-files", "--theme", str(THEME)]
+    marp = [NPX, "--prefix", str(TOOLS), "marp", "--no-stdin", "--html", "--allow-local-files", "--theme", str(THEME)]
+    # Marp-Quelle mit eingesetzten Vorschaubildern neben die Ausgabe legen (relative Bildpfade passen dann online)
+    quelle = out / f".{slug}.src.md"
+    quelle.write_text(marp_quelle(text, out), encoding="utf-8")
+    try:
+        if args.force or info.get("hash") != digest or not (out / f"{slug}.html").exists():
+            sh(marp + [str(quelle), "-o", str(out / f"{slug}.html")])
+            sh(marp + ["--pdf", str(quelle), "-o", str(out / f"{slug}.pdf")])
+            info["video"] = info["vtt"] = info["dauer"] = None
+            # veraltete Videos nicht weiter ausliefern
+            (out / f"{slug}.mp4").unlink(missing_ok=True)
+            (out / f"{slug}.vtt").unlink(missing_ok=True)
+        dauer = info.get("dauer")
+        if not args.no_video and (args.force or info.get("hash") != digest or not info.get("video")
+                                  or not info.get("vtt")):
+            dauer = build_video(md, quelle, notes, klicks, out, slug, marp)
+            info["video"], info["vtt"] = f"{slug}.mp4", f"{slug}.vtt"
+    finally:
+        quelle.unlink(missing_ok=True)
+    info.update(hash=digest, titel=meta.get("title", slug), beschreibung=meta.get("description", ""),
+                folien=len(notes), dauer=dauer, skript=notes, klick=[k for k in klicks if k])
+    info_p.write_text(json.dumps(info, ensure_ascii=False, indent=1))
+    print(f"✓ {bereich}/{slug}" + (f" ({dauer:.0f} s)" if dauer else ""))
 
-    if args.force or info.get("hash") != digest or not (out / f"{slug}.html").exists():
-        sh(marp + [str(md), "-o", str(out / f"{slug}.html")])
-        sh(marp + ["--pdf", str(md), "-o", str(out / f"{slug}.pdf")])
-        info["video"] = info["vtt"] = info["dauer"] = None
-        # veraltete Videos nicht weiter ausliefern
-        (out / f"{slug}.mp4").unlink(missing_ok=True)
-        (out / f"{slug}.vtt").unlink(missing_ok=True)
-    dauer = info.get("dauer")
-    if not args.no_video and (args.force or info.get("hash") != digest or not info.get("video")
-                              or not info.get("vtt")):
+def build_video(md, quelle, notes, klicks, out, slug, marp):
         with tempfile.TemporaryDirectory() as td:
             td = Path(td)
-            sh(marp + ["--images", "png", str(md), "-o", str(td / "s.png")])
+            sh(marp + ["--images", "png", str(quelle), "-o", str(td / "s.png")])
             pngs = sorted(td.glob("s.*.png"))
             if len(pngs) != len(notes):
                 sys.exit(f"{md}: {len(pngs)} Folien, aber {len(notes)} Notizblöcke")
             segs, vtt, t0 = [], ["WEBVTT", ""], 0.0
-            for i, (png, note) in enumerate(zip(pngs, notes)):
-                wav = td / f"a{i:02}.wav"
+            for i, (png, note, klick) in enumerate(zip(pngs, notes, klicks)):
                 if not note:
                     sys.exit(f"{md}: Folie {i+1} hat keinen Sprechertext")
-                subprocess.run([sys.executable, "-m", "piper", "-m", str(VOICE), "-f", str(wav),
-                                "--sentence-silence", "0.35"], input=sprechtext(note), text=True,
-                               capture_output=True, check=True)
-                d = wav_len(wav) + 1.2
+                if klick:
+                    s, v, t0 = seg_klick(klick, note, td, i, t0)
+                    segs += s
+                    vtt += v
+                    continue
+                wav = td / f"a{i:02}.wav"
+                d = tts(note, wav) + 1.2
                 vtt += untertitel(note, t0 + 0.5, t0 + d - 0.6)
                 t0 += d
                 seg = td / f"v{i:02}.mp4"
-                sh(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "2", "-i", str(png),
-                    "-i", str(wav), "-af", "adelay=500|500,apad", "-t", f"{d:.2f}",
-                    "-vf", "scale=1280:720,format=yuv420p", "-c:v", "libx264", "-tune", "stillimage",
-                    "-crf", "28", "-r", "2", "-c:a", "aac", "-b:a", "64k", "-ar", "44100", "-ac", "1", str(seg)])
+                seg_folie(png, wav, d, seg)
                 segs.append(seg)
             lst = td / "list.txt"
             lst.write_text("".join(f"file '{s}'\n" for s in segs))
@@ -135,11 +220,7 @@ def build_deck(md: Path, args):
             dauer = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
                               "csv=p=0", str(out / f"{slug}.mp4")]))
             (out / f"{slug}.vtt").write_text("\n".join(vtt), encoding="utf-8")
-        info["video"], info["vtt"] = f"{slug}.mp4", f"{slug}.vtt"
-    info.update(hash=digest, titel=meta.get("title", slug), beschreibung=meta.get("description", ""),
-                folien=len(notes), dauer=dauer, skript=notes)
-    info_p.write_text(json.dumps(info, ensure_ascii=False, indent=1))
-    print(f"✓ {bereich}/{slug}" + (f" ({dauer:.0f} s)" if dauer else ""))
+            return dauer
 
 def vtt_zeit(s):
     return f"{int(s // 3600):02}:{int(s % 3600 // 60):02}:{s % 60:06.3f}"
@@ -171,7 +252,7 @@ def build_pages():
         page = [f"# {name}", "", desc, "",
                 '!!! info "Hinweis zu den Videos"',
                 "    Die Videos werden automatisch aus den Folien erzeugt und mit einer synthetischen Stimme vertont.",
-                "    Oberflächen in Klick-für-Klick-Anleitungen sind **schematisch** dargestellt; Menübezeichnungen können je nach Version abweichen.", ""]
+                "    Klick-für-Klick-Folien zeigen, wo vorhanden, **echte Bildschirmaufnahmen** (OpenOLAT 20.3 und Panopto, Stand November 2026), sonst schematische Darstellungen. Menübezeichnungen können je nach Version abweichen.", ""]
         for md in decks:
             ip = MEDIA / key / f"{md.stem}.json"
             if not ip.exists():
@@ -202,7 +283,7 @@ def main():
     args = ap.parse_args()
     if not args.pages_only:
         for md in sorted(SRC.glob("*/*.md")):
-            if args.only and not str(md.relative_to(SRC)).startswith(args.only):
+            if args.only and not md.relative_to(SRC).as_posix().startswith(args.only.replace("\\", "/")):
                 continue
             build_deck(md, args)
     build_pages()

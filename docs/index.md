@@ -25,9 +25,15 @@ Künstliche Intelligenz (KI) sinnvoll, reflektiert und rechtssicher in der Hochs
 
 -   :material-school-outline: **OpenOLAT-Kurse**
 
-    Wie man Kurse sinnvoll aufbaut – inkl. Vorlage und Checkliste.
+    Kurse sinnvoll aufbauen, SCORM-Lerneinheiten mit Tests, Videos über Panopto – mit Klick-für-Klick-Videos.
 
     [:octicons-arrow-right-24: Zu OpenOLAT](openolat/index.md)
+
+-   :material-presentation: **Folien erstellen**
+
+    LaTeX Beamer oder PowerPoint, Grafiken mit TikZ, Beispiel aus der Vorlesung.
+
+    [:octicons-arrow-right-24: Zu den Folien](folien/index.md)
 
 -   :material-rocket-launch-outline: **Tutorials**
 
@@ -37,7 +43,7 @@ Künstliche Intelligenz (KI) sinnvoll, reflektiert und rechtssicher in der Hochs
 
 -   :material-play-box-outline: **Nuggets**
 
-    Kurze Info-Häppchen: je fünf Folien und ein vertontes Video – in 7 Bereichen.
+    Kurze Info-Häppchen: je fünf Folien und ein vertontes Video – in 9 Bereichen.
 
     [:octicons-arrow-right-24: Zu den Nuggets](nuggets/index.md)
 

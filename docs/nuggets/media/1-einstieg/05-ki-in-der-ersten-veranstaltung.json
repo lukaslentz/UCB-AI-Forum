@@ -1,10 +1,10 @@
 {
  "video": "05-ki-in-der-ersten-veranstaltung.mp4",
- "hash": "47333457d1f6",
+ "hash": "fa64e6620d2a",
  "titel": "KI in der ersten eigenen Veranstaltung",
  "beschreibung": "Klein anfangen, ein Szenario wählen, Regeln transparent machen und danach auswerten.",
  "folien": 5,
- "dauer": 111.92322,
+ "dauer": 146.153203,
  "skript": [
   "Sie haben einen Chatbot ausprobiert, kennen gute Prompts und die wichtigsten Regeln. Jetzt stellt sich die Frage: Wie bringe ich KI in meine eigene Veranstaltung? In diesem Nugget lernen Sie ein einfaches Vorgehen in vier Schritten kennen. Es hilft Ihnen, einen ersten Versuch überschaubar zu halten und daraus zu lernen.",
   "Das Vorgehen hat vier Schritte. Erstens: Fangen Sie klein an, mit einer Veranstaltung und vielleicht nur einer Sitzung. Zweitens: Wählen Sie ein einziges Szenario, das zu einem Ihrer Lernziele passt. Drittens: Klären Sie die Regeln schriftlich und gleich zu Beginn. Viertens: Werten Sie danach aus, was funktioniert hat und was nicht. So bleibt der Aufwand überschaubar, und Sie sammeln echte Erfahrungen.",
@@ -12,5 +12,6 @@
   "Legen Sie zu Beginn schriftlich fest, was erlaubt ist und was nicht. Im Beispiel ist Feedback auf Entwürfe erlaubt, den ganzen Text erzeugen zu lassen dagegen nicht. Begründen Sie diese Regeln und besprechen Sie sie mit den Studierenden, dann werden sie eher akzeptiert. Legen Sie auch Ihre eigene KI-Nutzung offen. Und holen Sie am Ende eine kurze Rückmeldung ein. Sie ist die Grundlage für Ihre Auswertung.",
   "Zum Mitnehmen: Ein Szenario, klare Regeln und eine ehrliche Auswertung genügen für den Anfang. So wird aus dem ersten Versuch echte Erfahrung, auf der Sie aufbauen können. Damit endet der Bereich Einstieg. Wenn Sie tiefer einsteigen möchten, wie KI zu Ihren Lernzielen passt, geht es weiter mit dem Bereich Didaktische Grundlagen."
  ],
- "vtt": "05-ki-in-der-ersten-veranstaltung.vtt"
+ "vtt": "05-ki-in-der-ersten-veranstaltung.vtt",
+ "klick": []
 }

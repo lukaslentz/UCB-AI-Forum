@@ -1,106 +1,109 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:03.812
+00:00:00.500 --> 00:00:04.603
 Willkommen zum ersten Nugget im Bereich OpenOLAT-Kursaufbau.
 
-00:00:03.812 --> 00:00:08.117
+00:00:04.603 --> 00:00:09.936
 Bevor Sie den ersten Baustein anlegen, treffen Sie eine Grundsatzentscheidung:
 
-00:00:08.117 --> 00:00:11.539
+00:00:09.936 --> 00:00:14.176
 Soll Ihr Kurs ein Lernpfad werden oder ein herkömmlicher Kurs?
 
-00:00:11.539 --> 00:00:20.260
+00:00:14.176 --> 00:00:24.980
 In den nächsten Minuten vergleichen wir beide Varianten, Sie bekommen eine einfache Entscheidungshilfe, und Sie sehen, wo Sie die Auswahl in OpenOLAT treffen.
 
-00:00:21.360 --> 00:00:24.087
+00:00:26.080 --> 00:00:29.652
 Der Lernpfad führt Studierende durch den Kurs.
 
-00:00:24.087 --> 00:00:26.517
+00:00:29.652 --> 00:00:32.835
 Die Studierenden sehen ihren Fortschritt.
 
-00:00:26.517 --> 00:00:29.481
+00:00:32.835 --> 00:00:36.718
 Es gibt auch eine Variante ohne feste Reihenfolge.
 
-00:00:29.481 --> 00:00:36.476
+00:00:36.718 --> 00:00:45.881
 Für jeden Baustein legen Sie fest, ob er obligatorisch ist, wann er freigeschaltet wird und wann er als erledigt gilt.
 
-00:00:36.476 --> 00:00:39.025
+00:00:45.881 --> 00:00:49.219
 Der herkömmliche Kurs ist frei navigierbar.
 
-00:00:39.025 --> 00:00:42.879
+00:00:49.219 --> 00:00:54.267
 Wer was wann sieht, steuern Sie dort über Regeln und Bedingungen.
 
-00:00:42.879 --> 00:00:47.384
+00:00:54.267 --> 00:01:00.168
 Das ist sehr flexibel, erfordert aber mehr Konfiguration und mehr Erfahrung.
 
-00:00:48.484 --> 00:00:49.337
+00:01:01.268 --> 00:01:02.539
 Fragen Sie sich:
 
-00:00:49.337 --> 00:00:54.936
+00:01:02.539 --> 00:01:10.879
 Sollen Studierende Schritt für Schritt durch Einheiten gehen, und wollen Sie Fortschritt sichtbar machen?
 
-00:00:54.936 --> 00:00:57.069
+00:01:10.879 --> 00:01:14.056
 Dann ist der Lernpfad die richtige Wahl.
 
-00:00:57.069 --> 00:01:02.935
+00:01:14.056 --> 00:01:22.793
 Haben Sie dagegen einen bestehenden Kurs mit vielen Sonderregeln, kann der herkömmliche Kurs sinnvoll bleiben.
 
-00:01:02.935 --> 00:01:05.174
+00:01:22.793 --> 00:01:26.129
 Für neue Kurse empfehlen wir den Lernpfad.
 
-00:01:05.174 --> 00:01:09.760
+00:01:26.129 --> 00:01:32.960
 Er ist für Studierende übersichtlicher und für Sie mit weniger Regelaufwand verbunden.
 
-00:01:10.860 --> 00:01:12.822
-So gehen Sie typischerweise vor.
+00:01:33.860 --> 00:01:34.820
+So gehen Sie vor.
 
-00:01:12.822 --> 00:01:13.313
+00:01:35.720 --> 00:01:36.363
 Erstens:
 
-00:01:13.313 --> 00:01:17.544
-Öffnen Sie den Autorenbereich und wählen Sie Erstellen und dann Kurs.
+00:01:36.363 --> 00:01:38.776
+Öffnen Sie den Autorenbereich.
 
-00:01:17.544 --> 00:01:18.096
+00:01:39.870 --> 00:01:40.786
 Zweitens:
 
-00:01:18.096 --> 00:01:20.672
-Vergeben Sie einen aussagekräftigen Titel.
+00:01:40.786 --> 00:01:44.350
+Wählen Sie Erstellen und dann Kurs.
 
-00:01:20.672 --> 00:01:21.224
+00:01:47.470 --> 00:01:48.345
 Drittens:
 
-00:01:21.224 --> 00:01:23.677
-Wählen Sie beim Kursdesign Mit Lernpfad.
+00:01:48.345 --> 00:01:52.430
+Vergeben Sie einen aussagekräftigen Titel.
 
-00:01:23.677 --> 00:01:29.748
-Die Variante Mit Lernfortschritt ist ebenfalls ein Lernpfadkurs, allerdings ohne feste Reihenfolge.
-
-00:01:29.748 --> 00:01:32.385
-Klassisch steht für den herkömmlichen Kurs.
-
-00:01:32.385 --> 00:01:32.937
+00:01:55.370 --> 00:01:56.161
 Viertens:
 
-00:01:32.937 --> 00:01:34.532
+00:01:56.161 --> 00:01:59.676
+Wählen Sie beim Kursdesign Mit Lernpfad.
+
+00:01:59.676 --> 00:02:07.235
+Mit Lernfortschritt ist ebenfalls ein Lernpfadkurs, allerdings ohne feste Reihenfolge.
+
+00:02:07.235 --> 00:02:11.014
+Klassisch steht für den herkömmlichen Kurs.
+
+00:02:11.914 --> 00:02:12.724
+Fünftens:
+
+00:02:12.724 --> 00:02:15.065
 Klicken Sie auf Erstellen.
 
-00:01:34.532 --> 00:01:36.617
-Danach öffnet sich der Kurseditor.
+00:02:15.065 --> 00:02:20.376
+Der neue Kurs öffnet sich und steht im Status Vorbereitung.
 
-00:01:36.617 --> 00:01:41.584
-Die genauen Bezeichnungen können je nach Version und Hochschule leicht abweichen.
-
-00:01:42.684 --> 00:01:43.485
+00:02:21.476 --> 00:02:22.681
 Zum Mitnehmen:
 
-00:01:43.485 --> 00:01:47.492
+00:02:22.681 --> 00:02:28.704
 Die Kursart ist eine Grundsatzentscheidung, die Sie am Anfang treffen.
 
-00:01:47.492 --> 00:01:49.495
+00:02:28.704 --> 00:02:31.716
 Im Zweifel wählen Sie den Lernpfad.
 
-00:01:49.495 --> 00:01:53.845
+00:02:31.716 --> 00:02:38.255
 Er führt Ihre Studierenden durch den Kurs und spart Ihnen viel Regelaufwand.
 
-00:01:53.845 --> 00:01:59.626
+00:02:38.255 --> 00:02:46.946
 Im nächsten Nugget füllen wir den neuen Kurs mit Leben und legen die Kursstruktur Woche für Woche an.

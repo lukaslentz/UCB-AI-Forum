@@ -1,0 +1,28 @@
+% Zugstab – TikZ als standalone-Dokument: eine Datei = ein Bild.
+% Übersetzen:  lualatex zugstab.tex   →  zugstab.pdf  →  pdftocairo -svg zugstab.pdf zugstab.svg
+% Dieselbe Datei lässt sich in Beamer-Folien (\includegraphics{zugstab.pdf}), in Skripten und in SCORM (SVG) nutzen.
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Segoe UI}   % nur Windows – auf anderen Systemen Zeile entfernen oder andere Schrift wählen
+\usetikzlibrary{arrows.meta,patterns,decorations.pathreplacing}
+\definecolor{ucbgruen}{HTML}{298836}
+\definecolor{kraft}{HTML}{C0392B}
+\begin{document}
+\begin{tikzpicture}[>={Stealth[length=3mm]}]
+  % Einspannung
+  \fill[pattern=north east lines] (-0.4,-1.0) rectangle (0,1.0);
+  \draw[thick] (0,-1.0) -- (0,1.0);
+  % Stab
+  \filldraw[fill=gray!25,draw=black,thick] (0,-0.35) rectangle (7,0.35);
+  % Schnitt und Fläche
+  \draw[ucbgruen,very thick,dashed] (4.2,-0.75) -- (4.2,0.75);
+  \node[ucbgruen,above] at (4.2,0.75) {Schnitt, Fläche $A$};
+  % Kraft
+  \draw[->,kraft,line width=1.6pt] (7,0) -- (8.6,0) node[right] {$F$};
+  % Normalkraft am Schnittufer
+  \draw[->,kraft,thick] (4.2,-1.25) -- (5.3,-1.25) node[right] {$N = F$};
+  % Länge
+  \draw[decorate,decoration={brace,amplitude=6pt,mirror},gray] (0,-0.55) -- (4.15,-0.55)
+    node[midway,below=7pt] {\small Stababschnitt};
+\end{tikzpicture}
+\end{document}

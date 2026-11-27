@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.434
+Videos machen Lerneinheiten anschaulich.
+
+00:00:03.434 --> 00:00:06.588
+In diesem Nugget vergleichen Sie zwei Wege:
+
+00:00:06.588 --> 00:00:12.823
+kurze Clips direkt als Datei ins SCORM-Paket legen oder Videos aus Panopto einbetten.
+
+00:00:12.823 --> 00:00:15.537
+Sie erfahren, wann welcher Weg passt.
+
+00:00:15.537 --> 00:00:23.019
+Beide Wege lassen sich in derselben Vorlage verwenden, das Layout der Lerneinheit bleibt dabei gleich.
+
+00:00:23.019 --> 00:00:28.960
+Am Ende wissen Sie, worauf Sie bei Größe, Freigabe und Untertiteln achten müssen.
+
+00:00:30.060 --> 00:00:31.219
+Der erste Weg:
+
+00:00:31.219 --> 00:00:34.449
+Das Video liegt als MP4-Datei im Paket.
+
+00:00:34.449 --> 00:00:38.673
+Es läuft ohne Internet, aber das Paket wird größer.
+
+00:00:38.673 --> 00:00:39.915
+Der zweite Weg:
+
+00:00:39.915 --> 00:00:42.979
+Sie betten das Video aus Panopto ein.
+
+00:00:42.979 --> 00:00:51.758
+Das Paket bleibt klein, Untertitel und Statistik liefert Panopto, aber es braucht eine Internetverbindung.
+
+00:00:51.758 --> 00:00:57.224
+Kurze Clips gehören ins Paket, Vorlesungsvideos auf die Plattform.
+
+00:00:58.324 --> 00:01:02.022
+In der Vorlage ist ein Video nur eine Zeile.
+
+00:01:02.022 --> 00:01:07.821
+Für einen kurzen Clip nennen Sie die Datei und eine Bildunterschrift.
+
+00:01:07.821 --> 00:01:11.099
+Das Skript kopiert die Datei ins Paket.
+
+00:01:11.099 --> 00:01:17.990
+Für ein Video aus Panopto setzen Sie den Einbettungscode als HTML in einen Absatz.
+
+00:01:17.990 --> 00:01:21.520
+Das Layout bleibt in beiden Fällen gleich.
+
+00:01:22.620 --> 00:01:24.431
+Achten Sie auf die Größe.
+
+00:01:24.431 --> 00:01:31.822
+Clips sollten unter etwa zwanzig Megabyte bleiben und im Format H zweihundertvierundsechzig vorliegen.
+
+00:01:31.822 --> 00:01:39.936
+Bei Panopto muss die Freigabe für alle Kursteilnehmenden passen, sonst sehen Studierende nur eine Fehlermeldung.
+
+00:01:39.936 --> 00:01:46.602
+Denken Sie an Untertitel oder ein Transkript und verzichten Sie auf automatisches Abspielen.
+
+00:01:47.702 --> 00:01:48.862
+Zum Mitnehmen:
+
+00:01:48.862 --> 00:01:56.896
+Kurze Clips legen Sie direkt ins Paket, lange Videos gehören nach Panopto und werden eingebettet.
+
+00:01:56.896 --> 00:02:05.097
+In beiden Fällen sorgen Untertitel oder ein Transkript dafür, dass alle Studierenden folgen können.
+
+00:02:05.097 --> 00:02:12.634
+Prüfen Sie die Videos einmal in der Ansicht als Teilnehmerin, bevor Sie den Kurs freigeben.
+
+00:02:12.634 --> 00:02:16.196
+Weiter geht es im Bereich Folien erstellen.

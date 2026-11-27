@@ -51,25 +51,10 @@ Es gibt zwei Wege. Kopieren nutzen Sie für das nächste Semester. Inhalte und S
 
 ## Klick für Klick: Kurs kopieren oder exportieren
 
-<div class="ui">
-<div class="bar"><span class="dots"></span> Autorenbereich</div>
-<div class="body"><div class="side">
-<div>Meine Einträge</div>
-<div class="hl">Thermodynamik WS</div>
-<div>Thermodynamik SS</div>
-</div><div class="main">
-
-<span class="step">1</span> Im <strong>Autorenbereich</strong> den Kurs wählen
-<span class="step">2</span> Menü <strong>Administration</strong> → <span class="btn">Kopieren</span> oder <span class="btn">Inhalt exportieren</span>
-<span class="step">3</span> Beim Kopieren: neuen Titel und Semester vergeben
-<span class="step">4</span> Export: ZIP-Datei herunterladen, <strong>vorher</strong> auf Personendaten prüfen
-
-</div></div>
-</div>
-<div class="hint">Schematische Darstellung – Bezeichnungen können je nach Version abweichen</div>
+<!-- klick: 7-fortgeschrittene-themen/05-kurs-kopieren -->
 
 <!--
-So gehen Sie typischerweise vor. Erstens: Öffnen Sie im Autorenbereich Ihren Kurs. Zweitens: Wählen Sie im Administrationsmenü Kopieren oder Inhalt exportieren. Drittens: Beim Kopieren vergeben Sie einen neuen Titel mit dem passenden Semester. Viertens: Beim Export laden Sie die Archivdatei herunter. Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken. Die Menüpunkte können je nach Version etwas anders heißen.
+So gehen Sie vor. Erstens: Öffnen Sie im Kurs das Menü Administration. Zweitens: Mit Inhalt exportieren laden Sie eine Archivdatei herunter. Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken. Drittens: Mit Kopieren legen Sie eine Kopie für das nächste Semester an. Viertens: Vergeben Sie einen neuen Titel mit dem passenden Semester und bestätigen Sie mit Kopieren.
 -->
 
 ---

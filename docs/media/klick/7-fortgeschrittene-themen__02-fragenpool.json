@@ -1,0 +1,29 @@
+{
+ "id": "7-fortgeschrittene-themen/02-fragenpool",
+ "titel": "Fragen in den Fragenpool übernehmen",
+ "url": null,
+ "dauer": 54.29,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Fragenpool ▸ Meine Fragen",
+   "t": 0.63
+  },
+  {
+   "n": 2,
+   "text": "Import: QTI-Archiv oder Excelimport per Kopieren und Einfügen",
+   "t": 14.67
+  },
+  {
+   "n": 3,
+   "text": "Frage erstellen: Titel und Fragetyp",
+   "t": 25.83
+  },
+  {
+   "n": 4,
+   "text": "KI Frage (beta): Vorschläge aus eigenem Text – immer prüfen",
+   "t": 42.09
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

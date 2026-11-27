@@ -1,0 +1,17 @@
+{
+ "video": "05-videos-in-scorm.mp4",
+ "vtt": "05-videos-in-scorm.vtt",
+ "dauer": 136.863203,
+ "hash": "82abbf3f972d",
+ "titel": "Videos in SCORM",
+ "beschreibung": "Kurze Clips als MP4 ins Paket oder Vorlesungsvideos aus Panopto einbetten – Vor- und Nachteile.",
+ "folien": 5,
+ "skript": [
+  "Videos machen Lerneinheiten anschaulich. In diesem Nugget vergleichen Sie zwei Wege: kurze Clips direkt als Datei ins SCORM-Paket legen oder Videos aus Panopto einbetten. Sie erfahren, wann welcher Weg passt. Beide Wege lassen sich in derselben Vorlage verwenden, das Layout der Lerneinheit bleibt dabei gleich. Am Ende wissen Sie, worauf Sie bei Größe, Freigabe und Untertiteln achten müssen.",
+  "Der erste Weg: Das Video liegt als MP4-Datei im Paket. Es läuft ohne Internet, aber das Paket wird größer. Der zweite Weg: Sie betten das Video aus Panopto ein. Das Paket bleibt klein, Untertitel und Statistik liefert Panopto, aber es braucht eine Internetverbindung. Kurze Clips gehören ins Paket, Vorlesungsvideos auf die Plattform.",
+  "In der Vorlage ist ein Video nur eine Zeile. Für einen kurzen Clip nennen Sie die Datei und eine Bildunterschrift. Das Skript kopiert die Datei ins Paket. Für ein Video aus Panopto setzen Sie den Einbettungscode als HTML in einen Absatz. Das Layout bleibt in beiden Fällen gleich.",
+  "Achten Sie auf die Größe. Clips sollten unter etwa zwanzig Megabyte bleiben und im Format H zweihundertvierundsechzig vorliegen. Bei Panopto muss die Freigabe für alle Kursteilnehmenden passen, sonst sehen Studierende nur eine Fehlermeldung. Denken Sie an Untertitel oder ein Transkript und verzichten Sie auf automatisches Abspielen.",
+  "Zum Mitnehmen: Kurze Clips legen Sie direkt ins Paket, lange Videos gehören nach Panopto und werden eingebettet. In beiden Fällen sorgen Untertitel oder ein Transkript dafür, dass alle Studierenden folgen können. Prüfen Sie die Videos einmal in der Ansicht als Teilnehmerin, bevor Sie den Kurs freigeben. Weiter geht es im Bereich Folien erstellen."
+ ],
+ "klick": []
+}

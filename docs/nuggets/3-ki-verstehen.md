@@ -4,11 +4,11 @@ Wie Sprachmodelle funktionieren – und wo ihre Grenzen liegen.
 
 !!! info "Hinweis zu den Videos"
     Die Videos werden automatisch aus den Folien erzeugt und mit einer synthetischen Stimme vertont.
-    Oberflächen in Klick-für-Klick-Anleitungen sind **schematisch** dargestellt; Menübezeichnungen können je nach Version abweichen.
+    Klick-für-Klick-Folien zeigen, wo vorhanden, **echte Bildschirmaufnahmen** (OpenOLAT 20.3 und Panopto, Stand November 2026), sonst schematische Darstellungen. Menübezeichnungen können je nach Version abweichen.
 
 ## Wie ein Sprachmodell funktioniert
 
-*Vom Training bis zur Antwort: was im Inneren eines Chatbots passiert – ohne Formeln.* · 5 Folien · 2:05 min
+*Vom Training bis zur Antwort: was im Inneren eines Chatbots passiert – ohne Formeln.* · 5 Folien · 3:18 min
 
 <video controls preload="none" width="100%" src="../media/3-ki-verstehen/01-wie-ein-sprachmodell-funktioniert.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/3-ki-verstehen/01-wie-ein-sprachmodell-funktioniert.vtt" default></video>
 
@@ -28,7 +28,7 @@ Wie Sprachmodelle funktionieren – und wo ihre Grenzen liegen.
 
 ## Token und Kontextfenster
 
-*Warum Sprachmodelle in Wortstücken rechnen und lange Chats scheinbar vergessen.* · 5 Folien · 2:08 min
+*Warum Sprachmodelle in Wortstücken rechnen und lange Chats scheinbar vergessen.* · 5 Folien · 2:47 min
 
 <video controls preload="none" width="100%" src="../media/3-ki-verstehen/02-token-und-kontextfenster.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/3-ki-verstehen/02-token-und-kontextfenster.vtt" default></video>
 
@@ -48,7 +48,7 @@ Wie Sprachmodelle funktionieren – und wo ihre Grenzen liegen.
 
 ## Halluzinationen erkennen und vermeiden
 
-*Warum KI überzeugend Falsches sagt – und wie Sie Antworten wirksam prüfen.* · 5 Folien · 2:05 min
+*Warum KI überzeugend Falsches sagt – und wie Sie Antworten wirksam prüfen.* · 5 Folien · 2:46 min
 
 <video controls preload="none" width="100%" src="../media/3-ki-verstehen/03-halluzinationen.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/3-ki-verstehen/03-halluzinationen.vtt" default></video>
 
@@ -68,7 +68,7 @@ Wie Sprachmodelle funktionieren – und wo ihre Grenzen liegen.
 
 ## Bias und Fairness
 
-*Woher Verzerrungen in KI kommen, wen sie treffen und wie Sie das in der Lehre aufgreifen.* · 5 Folien · 2:11 min
+*Woher Verzerrungen in KI kommen, wen sie treffen und wie Sie das in der Lehre aufgreifen.* · 5 Folien · 3:04 min
 
 <video controls preload="none" width="100%" src="../media/3-ki-verstehen/04-bias-und-fairness.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/3-ki-verstehen/04-bias-und-fairness.vtt" default></video>
 
@@ -88,7 +88,7 @@ Wie Sprachmodelle funktionieren – und wo ihre Grenzen liegen.
 
 ## Vom Chatbot zum Agenten
 
-*Was KI-Agenten von Chatbots unterscheidet: Werkzeuge, eigene Arbeitsschritte, Berechtigungen.* · 5 Folien · 2:05 min
+*Was KI-Agenten von Chatbots unterscheidet: Werkzeuge, eigene Arbeitsschritte, Berechtigungen.* · 5 Folien · 2:42 min
 
 <video controls preload="none" width="100%" src="../media/3-ki-verstehen/05-chatbot-vs-agent.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/3-ki-verstehen/05-chatbot-vs-agent.vtt" default></video>
 

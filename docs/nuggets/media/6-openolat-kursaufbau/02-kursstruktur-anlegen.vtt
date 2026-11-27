@@ -1,94 +1,91 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:03.987
+00:00:00.500 --> 00:00:04.808
 Willkommen zum zweiten Nugget im Bereich OpenOLAT-Kursaufbau.
 
-00:00:03.987 --> 00:00:06.789
+00:00:04.808 --> 00:00:08.269
 Ihr Kurs ist angelegt, nun braucht er ein Gerüst.
 
-00:00:06.789 --> 00:00:18.452
+00:00:08.269 --> 00:00:22.676
 Sie erfahren, wie Sie mit Struktur-Bausteinen Wochen oder Themen gliedern, warum ein immer gleiches Muster pro Einheit so hilfreich ist und wie Sie die Struktur im Kurseditor Schritt für Schritt aufbauen.
 
-00:00:19.552 --> 00:00:22.613
+00:00:23.776 --> 00:00:28.147
 Bewährt hat sich ein festes Muster für jede Einheit.
 
-00:00:22.613 --> 00:00:26.615
+00:00:28.147 --> 00:00:33.864
 Zuerst das Ziel, also eine kurze Seite mit Lernzielen und Überblick.
 
-00:00:26.615 --> 00:00:29.264
+00:00:33.864 --> 00:00:37.646
 Dann der Input, etwa ein Video oder ein Text.
 
-00:00:29.264 --> 00:00:33.266
+00:00:37.646 --> 00:00:43.363
 Danach eine Aktivität, zum Beispiel eine Übung oder eine Diskussion.
 
-00:00:33.266 --> 00:00:36.150
+00:00:43.363 --> 00:00:47.482
 Zum Schluss Feedback, etwa über einen Selbsttest.
 
-00:00:36.150 --> 00:00:43.802
+00:00:47.482 --> 00:00:58.410
 Wenn jede Woche gleich aufgebaut ist, finden sich Studierende sofort zurecht, und Sie selbst bauen neue Wochen deutlich schneller.
 
-00:00:44.902 --> 00:00:47.143
+00:00:59.510 --> 00:01:02.279
 So sieht das Ergebnis im Kursbaum aus.
 
-00:00:47.143 --> 00:00:49.384
+00:01:02.279 --> 00:01:05.048
 Ganz oben steht eine Willkommensseite.
 
-00:00:49.384 --> 00:00:54.869
+00:01:05.048 --> 00:01:11.826
 Darunter ein Bereich Organisatorisches, in dem auch die KI-Regeln Ihrer Veranstaltung stehen.
 
-00:00:54.869 --> 00:01:00.294
+00:01:11.826 --> 00:01:18.530
 Dann folgt für jede Woche ein Struktur-Baustein, und darunter immer dieselben vier Elemente.
 
-00:01:00.294 --> 00:01:03.302
+00:01:18.530 --> 00:01:22.247
 Am Ende steht ein Bereich zur Prüfungsvorbereitung.
 
-00:01:03.302 --> 00:01:08.256
+00:01:22.247 --> 00:01:28.368
 Benennen Sie jeden Baustein klar und sprechend, nicht etwa Neue Seite oder Ordner 1.
 
-00:01:09.356 --> 00:01:12.132
-Im Kurseditor gehen Sie typischerweise so vor.
+00:01:29.268 --> 00:01:31.732
+Im Kurseditor gehen Sie so vor.
 
-00:01:12.132 --> 00:01:12.614
+00:01:32.632 --> 00:01:33.113
 Erstens:
 
-00:01:12.614 --> 00:01:16.657
+00:01:33.113 --> 00:01:37.144
 Markieren Sie im Kursbaum die Stelle, an der die Woche stehen soll.
 
-00:01:16.657 --> 00:01:17.200
+00:01:38.044 --> 00:01:38.908
 Zweitens:
 
-00:01:17.200 --> 00:01:20.942
-Klicken Sie auf Kursbaustein einfügen und wählen Sie Struktur.
+00:01:38.908 --> 00:01:44.956
+Klicken Sie auf Kursbausteine einfügen und wählen Sie Struktur.
 
-00:01:20.942 --> 00:01:21.485
+00:01:46.524 --> 00:01:47.055
 Drittens:
 
-00:01:21.485 --> 00:01:23.476
-Geben Sie einen klaren Titel ein.
+00:01:47.055 --> 00:01:52.012
+Geben Sie einen klaren Titel ein, etwa die Woche mit ihrem Thema, und speichern Sie.
 
-00:01:23.476 --> 00:01:24.019
+00:01:56.804 --> 00:01:57.464
 Viertens:
 
-00:01:24.019 --> 00:01:27.217
-Fügen Sie darunter die Inhalte nach Ihrem Muster ein.
+00:01:57.464 --> 00:02:03.989
+Fügen Sie darunter die Inhalte nach Ihrem Muster ein, hier eine Seite mit den Lernzielen.
 
-00:01:27.217 --> 00:01:31.622
-Die Bezeichnungen können je nach Version und Hochschule leicht abweichen.
-
-00:01:31.622 --> 00:01:34.820
+00:02:03.989 --> 00:02:07.874
 Änderungen werden erst nach dem Publizieren sichtbar.
 
-00:01:35.920 --> 00:01:36.755
+00:02:17.764 --> 00:02:19.013
 Zum Mitnehmen:
 
-00:01:36.755 --> 00:01:40.809
+00:02:19.013 --> 00:02:25.081
 Eine Woche, ein Muster, nämlich Ziel, Input, Aktivität und Feedback.
 
-00:01:40.809 --> 00:01:46.772
+00:02:25.081 --> 00:02:34.003
 Wer die Struktur einmal sauber anlegt, spart jede Woche Zeit und gibt den Studierenden Orientierung.
 
-00:01:46.772 --> 00:01:50.052
+00:02:34.003 --> 00:02:38.911
 Im nächsten Nugget schauen wir genauer auf die Inhalte:
 
-00:01:50.052 --> 00:01:53.808
+00:02:38.911 --> 00:02:44.532
 Welche Kursbausteine gibt es, und wofür setzen Sie welchen ein?

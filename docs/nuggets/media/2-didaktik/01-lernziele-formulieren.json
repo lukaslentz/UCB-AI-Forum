@@ -1,10 +1,10 @@
 {
  "video": "01-lernziele-formulieren.mp4",
- "hash": "dc364b49d020",
+ "hash": "790bb346e8e8",
  "titel": "Lernziele kompetenzorientiert formulieren",
  "beschreibung": "Wie Sie Lernziele mit Taxonomiestufen und prüfbaren Verben formulieren – die Basis jedes KI-Einsatzes.",
  "folien": 5,
- "dauer": 123.89322,
+ "dauer": 168.99322,
  "skript": [
   "Willkommen zu diesem Nugget. Bevor wir über KI in der Lehre sprechen, klären wir die wichtigste Grundlage: das Lernziel. Sie erfahren, wie Sie Lernziele so formulieren, dass sie beobachtbar und prüfbar sind. Und Sie sehen, warum genau das hilft zu entscheiden, wann ein KI-Werkzeug sinnvoll ist und wann es eher stört.",
   "Ein gutes Lernziel beschreibt ein Ergebnis aus Sicht der Studierenden. Also nicht: In der Sitzung behandeln wir Regression. Sondern: Die Studierenden können eine Regression durchführen und deuten. Dazu gehören ein beobachtbares Verb, ein klarer Gegenstand und, wenn nötig, Bedingungen, etwa welche Hilfsmittel erlaubt sind. Der Prüfstein ist einfach: Können Sie sich eine Aufgabe vorstellen, an der man das Erreichen des Ziels erkennt?",
@@ -12,5 +12,6 @@
   "Hier ein Beispiel. Vorher heißt es: Die Studierenden kennen die Grundlagen der Regressionsanalyse. Das ist unklar, denn was genau heißt kennen? Nachher wird es konkret: Die Studierenden führen eine Regression an einem gegebenen Datensatz durch, interpretieren die Ergebnisse und beurteilen die Annahmen kritisch. Jetzt sehen Sie sofort, welche Aufgaben passen. Und Sie sehen auch: Das Rechnen kann eine KI übernehmen, das begründete Urteil müssen die Studierenden selbst zeigen.",
   "Zum Mitnehmen: Denken Sie immer vom Lernziel her, nicht vom Werkzeug. Formulieren Sie es aus Sicht der Studierenden und mit einem beobachtbaren Verb. Dann wird es prüfbar, und Sie können entscheiden, ob KI dabei hilft. Im nächsten Nugget sehen Sie, wie Lernziel, Lernaktivität und Prüfung zusammenpassen: Constructive Alignment."
  ],
- "vtt": "01-lernziele-formulieren.vtt"
+ "vtt": "01-lernziele-formulieren.vtt",
+ "klick": []
 }

@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.061
+Gute Auswahlfragen zu schreiben kostet Zeit.
+
+00:00:04.061 --> 00:00:13.610
+Oft stehen die besten Fragen aber schon auf Ihren Folien, nämlich in den Kontrollfragen und bei den typischen Fehlern.
+
+00:00:13.610 --> 00:00:22.107
+In diesem Nugget machen Sie daraus mit KI-Unterstützung Auswahlfragen und prüfen sie anschließend selbst.
+
+00:00:22.107 --> 00:00:28.338
+Das spart Zeit und sorgt dafür, dass der Test genau zu Ihrer Vorlesung passt.
+
+00:00:29.438 --> 00:00:33.069
+Schauen Sie zuerst auf Ihre eigenen Folien.
+
+00:00:33.069 --> 00:00:39.232
+Die Kontrollfragen am Ende eines Foliensatzes sind ideale Ausgangspunkte.
+
+00:00:39.232 --> 00:00:46.155
+Warnkästen mit typischen Fehlern liefern die falschen Antworten, die Distraktoren.
+
+00:00:46.155 --> 00:00:54.936
+Dazu kommen Merksätze, Definitionen und Gültigkeitsgrenzen, also die Frage, wann eine Formel nicht gilt.
+
+00:00:54.936 --> 00:01:00.762
+So prüft der Test, was Sie in der Vorlesung tatsächlich betont haben.
+
+00:01:01.862 --> 00:01:07.264
+Ein guter Prompt nennt den Foliensatz, die Zahl der Fragen und das Format.
+
+00:01:07.264 --> 00:01:14.637
+Entscheidend ist der Hinweis, dass die falschen Antworten typische Fehlvorstellungen abbilden sollen.
+
+00:01:14.637 --> 00:01:18.872
+Sonst entstehen Antworten, die offensichtlich falsch sind.
+
+00:01:18.872 --> 00:01:22.157
+Bitten Sie um eine Begründung zu jeder Frage.
+
+00:01:22.157 --> 00:01:27.778
+Und laden Sie nur eigene Materialien hoch, keine geschützten Lehrbuchkapitel.
+
+00:01:28.878 --> 00:01:32.522
+Prüfen Sie jede Frage, bevor sie in den Test geht.
+
+00:01:32.522 --> 00:01:33.178
+Fachlich:
+
+00:01:33.178 --> 00:01:39.227
+Ist genau eine Antwort richtig, sind die falschen plausibel, stimmt die Begründung?
+
+00:01:39.227 --> 00:01:39.737
+Formal:
+
+00:01:39.737 --> 00:01:45.787
+Sind die Antworten etwa gleich lang, gibt es keine Fallen mit doppelter Verneinung?
+
+00:01:45.787 --> 00:01:50.524
+Die Reihenfolge der Antworten mischt das Paket beim Start selbst.
+
+00:01:51.624 --> 00:01:52.691
+Zum Mitnehmen:
+
+00:01:52.691 --> 00:02:05.875
+Nutzen Sie Kontrollfragen und typische Fehler von Ihren eigenen Folien, lassen Sie die KI daraus Auswahlfragen im passenden Format machen und prüfen Sie jede Frage fachlich.
+
+00:02:05.875 --> 00:02:12.582
+Das Ergebnis passt direkt in eine SCORM-Lerneinheit oder in den Fragenpool von OpenOLAT.
+
+00:02:12.582 --> 00:02:16.392
+Im nächsten Nugget geht es um Videos über Panopto.

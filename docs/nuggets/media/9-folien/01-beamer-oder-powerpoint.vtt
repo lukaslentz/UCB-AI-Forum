@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.541
+Beamer oder PowerPoint, darüber wird gern gestritten.
+
+00:00:04.541 --> 00:00:10.793
+Dabei sind beide Werkzeuge gut, sie passen nur zu unterschiedlichen Arbeitsweisen.
+
+00:00:10.793 --> 00:00:18.417
+In diesem Nugget sehen Sie dieselbe Folie in beiden Werkzeugen und eine einfache Entscheidungshilfe.
+
+00:00:18.417 --> 00:00:26.194
+Am Ende können Sie für Ihre eigene Veranstaltung begründet entscheiden, welches Werkzeug besser passt.
+
+00:00:27.294 --> 00:00:33.250
+Links sehen Sie eine Folie aus LaTeX Beamer, rechts dieselbe Folie in PowerPoint.
+
+00:00:33.250 --> 00:00:34.868
+Der Inhalt ist gleich:
+
+00:00:34.868 --> 00:00:40.457
+ein Definitionskasten mit der Formel für die Normalspannung und eine Skizze.
+
+00:00:40.457 --> 00:00:44.354
+Die Skizze ist in beiden Fällen dieselbe TikZ-Grafik.
+
+00:00:44.354 --> 00:00:50.972
+Der Unterschied liegt vor allem im Formelsatz und darin, wie man zu diesem Ergebnis kommt.
+
+00:00:52.072 --> 00:01:01.886
+Beamer punktet mit Formeln in Druckqualität, maßstäblichen Zeichnungen und einem Layout, das die Vorlage erzwingt.
+
+00:01:01.886 --> 00:01:12.045
+Weil die Quelle eine Textdatei ist, lassen sich Änderungen verfolgen und KI-Agenten können zuverlässig daran arbeiten.
+
+00:01:12.045 --> 00:01:24.872
+PowerPoint ist sofort produktiv, stark bei Bildern, Videos und Animationen, erlaubt gemeinsames Bearbeiten und prüft die Barrierefreiheit gleich mit.
+
+00:01:25.972 --> 00:01:35.167
+Haben Sie viele Formeln und technische Skizzen und sollen dieselben Inhalte auch in Skript, Übungsblatt und Lerneinheit erscheinen, nehmen Sie Beamer.
+
+00:01:35.167 --> 00:01:41.849
+Stehen Bilder, Videos und Animationen im Vordergrund oder arbeiten viele Personen mit, nehmen Sie PowerPoint.
+
+00:01:41.849 --> 00:01:47.060
+Und Mischformen funktionieren gut, zum Beispiel TikZ-Grafiken als Bild in PowerPoint.
+
+00:01:48.160 --> 00:01:49.422
+Zum Mitnehmen:
+
+00:01:49.422 --> 00:01:54.017
+Nicht das Werkzeug entscheidet, sondern Ihr Inhalt.
+
+00:01:54.017 --> 00:02:03.209
+Für Formeln und Zeichnungen spielt Beamer seine Stärken aus, für Medien und Zusammenarbeit PowerPoint.
+
+00:02:03.209 --> 00:02:10.598
+Beide Beispieldateien finden Sie zum Herunterladen auf der Seite Folien erstellen.
+
+00:02:10.598 --> 00:02:14.023
+Mischformen sind ausdrücklich erlaubt.
+
+00:02:14.023 --> 00:02:18.348
+Im nächsten Nugget geht es um Grafiken mit TikZ.

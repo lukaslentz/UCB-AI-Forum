@@ -1,0 +1,34 @@
+{
+ "id": "5-openolat-grundlagen/03-kurs-anlegen",
+ "titel": "Einen Kurs anlegen",
+ "url": null,
+ "dauer": 31.23,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Autorenbereich öffnen",
+   "t": 0.82
+  },
+  {
+   "n": 2,
+   "text": "Erstellen ▸ Kurs",
+   "t": 4.97
+  },
+  {
+   "n": 3,
+   "text": "Titel eingeben",
+   "t": 12.57
+  },
+  {
+   "n": 4,
+   "text": "Kursdesign wählen: Mit Lernpfad",
+   "t": 20.47
+  },
+  {
+   "n": 5,
+   "text": "Erstellen",
+   "t": 24.13
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}

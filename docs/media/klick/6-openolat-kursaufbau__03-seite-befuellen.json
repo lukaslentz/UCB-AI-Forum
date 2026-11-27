@@ -1,0 +1,29 @@
+{
+ "id": "6-openolat-kursaufbau/03-seite-befuellen",
+ "titel": "Seite einfügen und befüllen",
+ "url": null,
+ "dauer": 56.42,
+ "schritte": [
+  {
+   "n": 1,
+   "text": "Kursbausteine einfügen ▸ Seite",
+   "t": 0.62
+  },
+  {
+   "n": 2,
+   "text": "Sprechenden Titel vergeben",
+   "t": 13.34
+  },
+  {
+   "n": 3,
+   "text": "Seiteninhalt ▸ Seite editieren",
+   "t": 22.71
+  },
+  {
+   "n": 4,
+   "text": "Inhalt hinzufügen ▸ Text – wird automatisch gespeichert",
+   "t": 31.36
+  }
+ ],
+ "aufgenommen": "2026-11-27"
+}
