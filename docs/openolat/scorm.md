@@ -144,7 +144,9 @@ Kurze Clips (unter 20 MB) gehören ins Paket, Vorlesungsaufzeichnungen in die Me
    den Status, den das Paket selbst meldet (im Beispiel: bestanden ab 80 %).
 4. **Speichern**, dann **Publizieren**: Der Assistent führt mit *Weiter* durch die Schritte (beim Katalogeintrag
    *Nein* wählen, wenn der Kurs nicht im Katalog erscheinen soll) und endet mit **Fertigstellen**. Für Studierende
-   sichtbar wird der Kurs erst mit dem Status *Veröffentlicht*.
+   sichtbar wird der Kurs erst mit dem Status *Veröffentlicht* (oben in der Werkzeugleiste unter **Status**,
+   z. B. *Vorbereitung ▾ → Veröffentlicht*). Zum Selbsttesten muss der Kurs nicht veröffentlicht sein: Als
+   Besitzer*in funktioniert der Rollenwechsel auch im Status *Vorbereitung* (so in den Videos).
 5. In Lernpfadkursen im Reiter **Lernpfad** als Erledigungskriterium *Bestanden* wählen – sonst können
    Teilnehmende den Baustein auch ohne Bestehen „als erledigt markieren“.
 

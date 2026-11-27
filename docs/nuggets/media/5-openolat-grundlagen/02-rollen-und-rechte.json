@@ -1,8 +1,8 @@
 {
  "video": "02-rollen-und-rechte.mp4",
  "vtt": "02-rollen-und-rechte.vtt",
- "dauer": 172.08322,
- "hash": "ef5b5858102a",
+ "dauer": 154.703203,
+ "hash": "d17f8ae5cc2a",
  "titel": "Rollen und Rechte",
  "beschreibung": "Besitzer, Betreuer, Teilnehmende: wer in einem OpenOLAT-Kurs was sehen und tun darf.",
  "folien": 5,
@@ -10,7 +10,7 @@
   "In diesem Nugget geht es um Rollen und Rechte in OpenOLAT. Sie erfahren, welche Rollen es in einem Kurs gibt, was die jeweilige Rolle sehen und bearbeiten darf und wie Sie Kolleginnen, Tutoren und Studierende in Ihren Kurs eintragen. Das ist wichtig, damit niemand versehentlich zu viel oder zu wenig Zugriff hat.",
   "In einem Kurs gibt es drei grundlegende Rollen. Besitzer sind in der Regel die Lehrenden. Sie dürfen alles, also den Kurseditor nutzen, Einstellungen ändern und Mitglieder verwalten. Betreuer, oft auch Coach genannt, sind typischerweise Tutorinnen und Tutoren. Sie betreuen Teilnehmende, bewerten Abgaben und moderieren Foren, ändern aber nicht den Aufbau. Teilnehmer sind die Studierenden. Sie nutzen die Inhalte, geben Aufgaben ab und diskutieren mit.",
   "Neben den Rollen im Kurs gibt es Rollen im gesamten System. Wichtig für Sie ist die Rolle Autor. Nur damit sehen Sie den Autorenbereich und können neue Kurse und Lernressourcen erstellen. Diese Rolle vergibt Ihre Hochschule. Wenn Sie den Autorenbereich nicht sehen, wenden Sie sich an den E-Learning-Support. Alternativ kann Sie jemand als Mitbesitzer in einen bestehenden Kurs eintragen.",
-  "So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin, Betreuer oder Teilnehmerin, und bestätigen Sie mit Fertigstellen. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.",
+  "So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer, und bestätigen Sie mit Fertigstellen. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.",
   "Zum Mitnehmen: Vergeben Sie so viele Rechte wie nötig, aber so wenige wie möglich. Tutorinnen und Tutoren tragen Sie als Betreuer ein, nicht als Besitzer. So können sie gut unterstützen, ohne versehentlich den Kursaufbau zu verändern. Im nächsten Nugget legen wir gemeinsam einen eigenen Kurs an."
  ],
  "klick": [

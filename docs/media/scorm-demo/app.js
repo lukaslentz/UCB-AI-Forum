@@ -63,7 +63,8 @@
     for (const { a, w, el } of aufgaben) {
       let ok;
       if (a.typ === "num") {
-        const v = parseFloat((el.querySelector("input").value || "").replace(",", "."));
+        const roh = (el.querySelector("input").value || "").replace(/\s+/g, "");
+        const v = /^-?\d+([.,]\d+)?$/.test(roh) ? parseFloat(roh.replace(",", ".")) : NaN;   // nur eine Zahl
         const soll = w[a.a];
         ok = isFinite(v) && Math.abs(v - soll) <= Math.abs(soll) * a.tol;
       } else {

@@ -1,94 +1,94 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.039
+00:00:00.500 --> 00:00:04.048
 In diesem Nugget geht es um Rollen und Rechte in OpenOLAT.
 
-00:00:04.039 --> 00:00:14.656
+00:00:04.048 --> 00:00:14.692
 Sie erfahren, welche Rollen es in einem Kurs gibt, was die jeweilige Rolle sehen und bearbeiten darf und wie Sie Kolleginnen, Tutoren und Studierende in Ihren Kurs eintragen.
 
-00:00:14.656 --> 00:00:19.476
+00:00:14.692 --> 00:00:19.524
 Das ist wichtig, damit niemand versehentlich zu viel oder zu wenig Zugriff hat.
 
-00:00:20.576 --> 00:00:24.202
+00:00:20.624 --> 00:00:23.791
 In einem Kurs gibt es drei grundlegende Rollen.
 
-00:00:24.202 --> 00:00:27.366
+00:00:23.791 --> 00:00:26.554
 Besitzer sind in der Regel die Lehrenden.
 
-00:00:27.366 --> 00:00:34.464
+00:00:26.554 --> 00:00:32.753
 Sie dürfen alles, also den Kurseditor nutzen, Einstellungen ändern und Mitglieder verwalten.
 
-00:00:34.464 --> 00:00:40.405
+00:00:32.753 --> 00:00:37.941
 Betreuer, oft auch Coach genannt, sind typischerweise Tutorinnen und Tutoren.
 
-00:00:40.405 --> 00:00:47.734
+00:00:37.941 --> 00:00:44.343
 Sie betreuen Teilnehmende, bewerten Abgaben und moderieren Foren, ändern aber nicht den Aufbau.
 
-00:00:47.734 --> 00:00:50.280
+00:00:44.343 --> 00:00:46.566
 Teilnehmer sind die Studierenden.
 
-00:00:50.280 --> 00:00:55.064
+00:00:46.566 --> 00:00:50.744
 Sie nutzen die Inhalte, geben Aufgaben ab und diskutieren mit.
 
-00:00:56.164 --> 00:01:00.501
+00:00:51.844 --> 00:00:55.695
 Neben den Rollen im Kurs gibt es Rollen im gesamten System.
 
-00:01:00.501 --> 00:01:03.147
+00:00:55.695 --> 00:00:58.046
 Wichtig für Sie ist die Rolle Autor.
 
-00:01:03.147 --> 00:01:09.763
+00:00:58.046 --> 00:01:03.921
 Nur damit sehen Sie den Autorenbereich und können neue Kurse und Lernressourcen erstellen.
 
-00:01:09.763 --> 00:01:12.410
+00:01:03.921 --> 00:01:06.271
 Diese Rolle vergibt Ihre Hochschule.
 
-00:01:12.410 --> 00:01:18.511
+00:01:06.271 --> 00:01:11.689
 Wenn Sie den Autorenbereich nicht sehen, wenden Sie sich an den E-Learning-Support.
 
-00:01:18.511 --> 00:01:24.318
+00:01:11.689 --> 00:01:16.846
 Alternativ kann Sie jemand als Mitbesitzer in einen bestehenden Kurs eintragen.
 
-00:01:25.218 --> 00:01:27.282
+00:01:17.746 --> 00:01:19.682
 So tragen Sie Personen ein.
 
-00:01:28.182 --> 00:01:28.834
+00:01:20.582 --> 00:01:21.062
 Erstens:
 
-00:01:28.834 --> 00:01:35.110
+00:01:21.062 --> 00:01:25.686
 Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung.
 
-00:01:36.522 --> 00:01:37.354
+00:01:28.922 --> 00:01:29.485
 Zweitens:
 
-00:01:37.354 --> 00:01:40.682
+00:01:29.485 --> 00:01:31.738
 Klicken Sie auf Mitglied hinzufügen.
 
-00:01:41.582 --> 00:01:42.353
+00:01:33.392 --> 00:01:33.933
 Drittens:
 
-00:01:42.353 --> 00:01:50.494
+00:01:33.933 --> 00:01:39.648
 Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus.
 
-00:02:06.102 --> 00:02:06.844
+00:01:57.912 --> 00:01:58.484
 Viertens:
 
-00:02:06.844 --> 00:02:16.155
-Wählen Sie die passende Rolle, also Besitzerin, Betreuer oder Teilnehmerin, und bestätigen Sie mit Fertigstellen.
+00:01:58.484 --> 00:02:08.333
+Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer, und bestätigen Sie mit Fertigstellen.
 
-00:02:16.155 --> 00:02:23.076
+00:02:08.333 --> 00:02:13.670
 Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
 
-00:02:24.176 --> 00:02:25.482
+00:02:14.770 --> 00:02:15.690
 Zum Mitnehmen:
 
-00:02:25.482 --> 00:02:31.730
+00:02:15.690 --> 00:02:20.095
 Vergeben Sie so viele Rechte wie nötig, aber so wenige wie möglich.
 
-00:02:31.730 --> 00:02:38.351
+00:02:20.095 --> 00:02:24.763
 Tutorinnen und Tutoren tragen Sie als Betreuer ein, nicht als Besitzer.
 
-00:02:38.351 --> 00:02:45.718
+00:02:24.763 --> 00:02:29.957
 So können sie gut unterstützen, ohne versehentlich den Kursaufbau zu verändern.
 
-00:02:45.718 --> 00:02:51.406
+00:02:29.957 --> 00:02:33.968
 Im nächsten Nugget legen wir gemeinsam einen eigenen Kurs an.

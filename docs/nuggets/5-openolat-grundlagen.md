@@ -28,7 +28,7 @@ Oberfläche, Rollen, Kurseditor und Lernressourcen.
 
 ## Rollen und Rechte
 
-*Besitzer, Betreuer, Teilnehmende: wer in einem OpenOLAT-Kurs was sehen und tun darf.* · 5 Folien · 2:52 min
+*Besitzer, Betreuer, Teilnehmende: wer in einem OpenOLAT-Kurs was sehen und tun darf.* · 5 Folien · 2:34 min
 
 <video controls preload="none" width="100%" src="../media/5-openolat-grundlagen/02-rollen-und-rechte.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/5-openolat-grundlagen/02-rollen-und-rechte.vtt" default></video>
 
@@ -41,7 +41,7 @@ Oberfläche, Rollen, Kurseditor und Lernressourcen.
 
     **Folie 3:** Neben den Rollen im Kurs gibt es Rollen im gesamten System. Wichtig für Sie ist die Rolle Autor. Nur damit sehen Sie den Autorenbereich und können neue Kurse und Lernressourcen erstellen. Diese Rolle vergibt Ihre Hochschule. Wenn Sie den Autorenbereich nicht sehen, wenden Sie sich an den E-Learning-Support. Alternativ kann Sie jemand als Mitbesitzer in einen bestehenden Kurs eintragen.
 
-    **Folie 4:** So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin, Betreuer oder Teilnehmerin, und bestätigen Sie mit Fertigstellen. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
+    **Folie 4:** So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer, und bestätigen Sie mit Fertigstellen. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
 
     **Folie 5:** Zum Mitnehmen: Vergeben Sie so viele Rechte wie nötig, aber so wenige wie möglich. Tutorinnen und Tutoren tragen Sie als Betreuer ein, nicht als Besitzer. So können sie gut unterstützen, ohne versehentlich den Kursaufbau zu verändern. Im nächsten Nugget legen wir gemeinsam einen eigenen Kurs an.
 
