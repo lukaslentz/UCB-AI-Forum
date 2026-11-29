@@ -55,7 +55,7 @@ Für Aktivität und Rückmeldung sind drei weitere Bausteine zentral. Im Forum s
 <!-- klick: 6-openolat-kursaufbau/03-seite-befuellen -->
 
 <!--
-Probieren wir es mit einer Seite aus. Erstens: Klicken Sie im Kurseditor auf Kursbausteine einfügen und wählen Sie Seite. Zweitens: Vergeben Sie einen sprechenden Titel und speichern Sie. Drittens: Wechseln Sie zum Reiter Seiteninhalt und klicken Sie auf Seite editieren. Viertens: Wählen Sie Inhalt hinzufügen, dann Text, und schreiben Sie los. Änderungen werden automatisch gespeichert. Danach publizieren Sie den Kurs.
+Probieren wir es mit einer Seite aus. Erstens: Klicken Sie im Kurseditor auf Kursbausteine einfügen und wählen Sie Seite. Zweitens: Vergeben Sie einen sprechenden Titel und speichern Sie. Drittens: Wechseln Sie zum Reiter Seiteninhalt und klicken Sie auf Seite editieren. Viertens: Wählen Sie Inhalt hinzufügen, dann Text, und schreiben Sie los. Änderungen werden automatisch gespeichert. Das anschließende Publizieren zeigt das Video nicht mehr.
 -->
 
 ---

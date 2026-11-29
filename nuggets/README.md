@@ -95,6 +95,16 @@ Bekannte Eigenheiten von OpenOLAT 20.3: Der Kurseditor bleibt nach einer Aufnahm
 (Editor-Clips melden sich deshalb vorher per SSO neu an); nach Eingabe im Dialog „Kopieren“ meldet Abbrechen
 fälschlich „abgemeldet“.
 
+**Vertonte Fassungen für die Website-Seiten:** `python tools/vertonen.py` legt unter
+`docs/media/klick/vertont/` je Clip ein vertontes MP4 mit Untertiteln (`.vtt`) an. Der Sprechertext stammt aus der
+Nugget-Folie, die den Clip zeigt; bei längerem Text bleibt das Bild am Schrittende stehen. Die stummen Originale
+bleiben unverändert, weil `build.py` sie für die Nugget-Videos braucht. Nach einer Neuaufnahme oder einer Änderung des
+Sprechertexts erneut ausführen (unveränderte Clips werden übersprungen) und die Dateien mit committen.
+Läuft ein Schritt im Bild deutlich länger als sein Text, lässt sich ein **Teilschritt** setzen: in der Clip-JSON
+`{"n": 3, "t": 60.0, "teil": true}` ergänzen und den zugehörigen Satz im Sprechertext mit „Anschließend“ oder „Zum Schluss“ beginnen
+(Beispiel: `7-fortgeschrittene-themen__01-ki-regeln-seite.json`; bei einer Neuaufnahme erneut eintragen).
+Sprechertexte beschreiben nur, was im Clip zu sehen ist; nicht Gezeigtes ausdrücklich so benennen.
+
 ## Verbindliche Fakten-Referenz (Stand November 2026)
 
 Alle Seiten und Nuggets verwenden für diese Punkte dieselben, geprüften Aussagen:

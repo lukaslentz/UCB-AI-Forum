@@ -27,7 +27,7 @@ Willkommen zu diesem Nugget. OpenOLAT sammelt während des Semesters viele Infor
 <!-- klick: 7-fortgeschrittene-themen/03-bewertungswerkzeug -->
 
 <!--
-So finden Sie die Daten. Erstens: Öffnen Sie im Kurs das Menü Administration und dort das Bewertungswerkzeug. Zweitens: Wählen Sie die Ansicht nach Teilnehmenden oder nach Kursbausteinen. Dort sehen Sie Fortschritt, Bestanden, Punkte und Status. Unser Demokurs hat noch keine Teilnehmenden. Drittens: Filtern Sie zum Beispiel nach dem Status, um zu sehen, wer noch nicht begonnen hat.
+So finden Sie die Daten. Erstens: Öffnen Sie im Kurs das Menü Administration und dort das Bewertungswerkzeug. Zweitens: Die Übersicht zeigt, wie viele Teilnehmende bestanden haben, nicht bestanden haben oder noch keine Angabe haben. Links wählen Sie den ganzen Kurs oder einzelne Kursbausteine. Drittens: Daneben liegt der Reiter Teilnehmerinnen mit der Liste aus Fortschritt, Punkten und Status. Diese Liste können Sie filtern, zum Beispiel nach dem Status. Weil unser Demokurs noch keine Teilnehmenden hat, öffnen wir sie hier nicht.
 -->
 
 ---

@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:01.612
+Jetzt in OpenOLAT.
+
+00:00:02.512 --> 00:00:03.064
+Erstens:
+
+00:00:03.064 --> 00:00:08.512
+Fügen Sie im Kurseditor einen Kursbaustein HTML-Seite ein und benennen Sie ihn.
+
+00:00:21.442 --> 00:00:22.027
+Zweitens:
+
+00:00:22.027 --> 00:00:26.834
+Erstellen Sie im Reiter Seiteninhalt eine neue Seite mit einem Dateinamen.
+
+00:00:34.542 --> 00:00:35.068
+Drittens:
+
+00:00:35.068 --> 00:00:39.630
+Öffnen Sie den Quelltext, fügen Sie den Einbettungscode ein und speichern Sie.
+
+00:00:50.042 --> 00:00:50.557
+Viertens:
+
+00:00:50.557 --> 00:00:55.994
+Klicken Sie auf Publizieren und gehen Sie mit Weiter durch die ersten Schritte des Assistenten.
+
+00:01:01.182 --> 00:01:05.942
+Anschließend wählen Sie beim Katalogeintrag Nein und schließen mit Fertigstellen ab.
+
+00:01:05.942 --> 00:01:09.228
+OpenOLAT meldet dann, dass die Änderungen publiziert sind.
+
+00:01:18.382 --> 00:01:20.828
+Zum Schluss wechseln Sie zurück in den Kurs:
+
+00:01:20.828 --> 00:01:23.774
+Die Seite zeigt nun den Panopto-Player mit dem Video.

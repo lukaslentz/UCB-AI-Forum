@@ -1,8 +1,8 @@
 {
  "video": "02-tikz-standalone.mp4",
  "vtt": "02-tikz-standalone.vtt",
- "dauer": 129.383203,
- "hash": "5eb047bc833b",
+ "dauer": 108.14322,
+ "hash": "867ed953f303",
  "titel": "Grafiken mit TikZ als standalone",
  "beschreibung": "Eine Datei je Grafik: einmal zeichnen, als PDF, SVG und PNG in Folien, Skript, PowerPoint und SCORM verwenden.",
  "folien": 5,

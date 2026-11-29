@@ -73,7 +73,7 @@ Damit Studierende in den Kurs kommen, richten Sie in den Einstellungen ein Angeb
 <!-- klick: 6-openolat-kursaufbau/05-freigabe -->
 
 <!--
-So gehen Sie vor. Erstens: Öffnen Sie in der Administration die Einstellungen und dort den Reiter Freigabe. Zweitens: Stellen Sie den Zugang für Teilnehmerinnen und Teilnehmer auf buchbare und offene Angebote, speichern Sie und fügen Sie ein Angebot hinzu, zum Beispiel einen Zugangscode. Drittens: Setzen Sie oben den Status von Vorbereitung auf Veröffentlicht. Melden Sie sich danach mit einem Testkonto an und klicken Sie den Kurs aus Studierendensicht durch.
+So gehen Sie vor. Erstens: Öffnen Sie in der Administration die Einstellungen und dort den Reiter Freigabe. Zweitens: Stellen Sie den Zugang für Teilnehmerinnen und Teilnehmer auf buchbare und offene Angebote, speichern Sie und fügen Sie ein Angebot hinzu, zum Beispiel einen Zugangscode. Unser Demokurs bleibt privat, deshalb zeigt das Video nur, wo diese Einstellungen liegen. Drittens: Oben im Menü Status setzen Sie den Kurs von Vorbereitung auf Veröffentlicht. Auch das deuten wir hier nur an, der Demokurs bleibt in Vorbereitung. Melden Sie sich danach mit einem Testkonto an und klicken Sie den Kurs aus Studierendensicht durch.
 -->
 
 ---

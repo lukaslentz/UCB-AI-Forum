@@ -10,7 +10,7 @@ Speicherplatz im Kurs, dasselbe Video in mehreren Kursen.
 ## 1. Video nach Panopto hochladen
 
 <figure class="klick-video">
-  <video controls preload="none" muted playsinline poster="../../media/klick/8-scorm-und-video__03-panopto-hochladen.png" src="../../media/klick/8-scorm-und-video__03-panopto-hochladen.mp4"></video>
+  <video controls preload="none" playsinline poster="../../media/klick/8-scorm-und-video__03-panopto-hochladen.png" src="../../media/klick/vertont/8-scorm-und-video__03-panopto-hochladen.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../../media/klick/vertont/8-scorm-und-video__03-panopto-hochladen.vtt"></video>
   <figcaption>Mein Ordner → Erstellen → Medien hochladen → Datei auswählen – Originalaufnahme in Panopto (Hochschule Trier), Stand November 2026</figcaption>
 </figure>
 
@@ -26,7 +26,7 @@ Speicherplatz im Kurs, dasselbe Video in mehreren Kursen.
 ## 2. Freigabe einstellen und Einbettungscode kopieren
 
 <figure class="klick-video">
-  <video controls preload="none" muted playsinline poster="../../media/klick/8-scorm-und-video__04-panopto-einbettcode.png" src="../../media/klick/8-scorm-und-video__04-panopto-einbettcode.mp4"></video>
+  <video controls preload="none" playsinline poster="../../media/klick/8-scorm-und-video__04-panopto-einbettcode.png" src="../../media/klick/vertont/8-scorm-und-video__04-panopto-einbettcode.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../../media/klick/vertont/8-scorm-und-video__04-panopto-einbettcode.vtt"></video>
   <figcaption>Teilen → Zugriff „Ihre Organisation (nicht aufgeführt)“ → Einbetten → Einbettungscode kopieren – Originalaufnahme, Stand November 2026</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ Speicherplatz im Kurs, dasselbe Video in mehreren Kursen.
 ## 3. In OpenOLAT einbetten (Kursbaustein „HTML-Seite“)
 
 <figure class="klick-video">
-  <video controls preload="none" muted playsinline poster="../../media/klick/8-scorm-und-video__05-panopto-in-olat.png" src="../../media/klick/8-scorm-und-video__05-panopto-in-olat.mp4"></video>
+  <video controls preload="none" playsinline poster="../../media/klick/8-scorm-und-video__05-panopto-in-olat.png" src="../../media/klick/vertont/8-scorm-und-video__05-panopto-in-olat.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../../media/klick/vertont/8-scorm-und-video__05-panopto-in-olat.vtt"></video>
   <figcaption>HTML-Seite einfügen → Seiteninhalt erstellen → Quelltext → Einbettungscode einfügen → Speichern und schließen → publizieren – Originalaufnahme in OpenOLAT 20.3, Stand November 2026</figcaption>
 </figure>
 

@@ -1,64 +1,64 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:06.696
+00:00:00.500 --> 00:00:06.372
 TikZ zeichnet Grafiken direkt in LaTeX, mit Koordinaten und in derselben Schrift wie der Text.
 
-00:00:06.696 --> 00:00:10.518
+00:00:06.372 --> 00:00:09.996
 In diesem Nugget lernen Sie das standalone-Prinzip kennen:
 
-00:00:10.518 --> 00:00:18.428
+00:00:09.996 --> 00:00:17.492
 Jede Grafik ist eine eigene kleine Datei, die Sie in Folien, Skript, PowerPoint und SCORM-Lerneinheiten wiederverwenden.
 
-00:00:18.428 --> 00:00:22.580
+00:00:17.492 --> 00:00:21.428
 Das spart doppelte Arbeit und sorgt für ein einheitliches Bild.
 
-00:00:23.680 --> 00:00:30.319
+00:00:22.528 --> 00:00:28.576
 Die Dokumentklasse standalone macht die Seite genau so groß wie die Grafik plus einem kleinen Rand.
 
-00:00:30.319 --> 00:00:35.281
+00:00:28.576 --> 00:00:33.097
 Darin steht ein TikZ-Bild, hier ein eingespannter Stab mit einer Zugkraft.
 
-00:00:35.281 --> 00:00:37.226
+00:00:33.097 --> 00:00:34.869
 Mehr braucht die Datei nicht.
 
-00:00:37.226 --> 00:00:42.926
+00:00:34.869 --> 00:00:40.062
 Jede Grafik bekommt ihre eigene Datei, und ein Fehler betrifft nur diese eine Grafik.
 
-00:00:44.026 --> 00:00:50.891
+00:00:41.162 --> 00:00:46.588
 Übersetzen Sie die Datei mit LuaLaTeX, dann haben Sie ein PDF für Beamer und Skript.
 
-00:00:50.891 --> 00:00:59.718
+00:00:46.588 --> 00:00:53.564
 Mit dem Poppler-Werkzeug pdftocairo wird daraus ein SVG für Webseiten und SCORM oder ein PNG für PowerPoint.
 
-00:00:59.718 --> 00:01:10.506
+00:00:53.564 --> 00:01:02.090
 Darunter sehen Sie eine Grafik aus der Vorlesung Technische Mechanik zwei, gezeichnet mit einem eigenen Paket für Mechanik-Elemente.
 
-00:01:11.606 --> 00:01:20.557
+00:01:03.190 --> 00:01:09.447
 Damit alle Grafiken gleich aussehen, gehören Farben und Zeichenelemente in ein gemeinsames Paket.
 
-00:01:20.557 --> 00:01:27.293
+00:01:09.447 --> 00:01:14.156
 Farbe trägt Bedeutung, zum Beispiel Kräfte immer rot und Bemaßungen grau.
 
-00:01:27.293 --> 00:01:30.522
+00:01:14.156 --> 00:01:16.413
 Zwei Schriftgrößen im Bild genügen.
 
-00:01:30.522 --> 00:01:35.689
+00:01:16.413 --> 00:01:20.025
 Und schauen Sie sich jede Grafik nach dem Übersetzen an:
 
-00:01:35.689 --> 00:01:40.580
+00:01:20.025 --> 00:01:23.444
 Überlappen Beschriftungen, zeigen die Pfeile richtig?
 
-00:01:41.680 --> 00:01:42.826
+00:01:24.544 --> 00:01:25.517
 Zum Mitnehmen:
 
-00:01:42.826 --> 00:01:46.508
+00:01:25.517 --> 00:01:28.646
 Jede Grafik ist eine eigene standalone-Datei.
 
-00:01:46.508 --> 00:01:55.019
+00:01:28.646 --> 00:01:35.876
 Einmal übersetzt, verwenden Sie sie als PDF, SVG oder PNG in Folien, Skript, PowerPoint und Lerneinheit.
 
-00:01:55.019 --> 00:02:03.776
+00:01:35.876 --> 00:01:43.315
 KI-Agenten schreiben solchen TikZ-Code übrigens gut, wenn Sie ihnen Ihr Stilpaket und Ihre Regeln mitgeben.
 
-00:02:03.776 --> 00:02:08.686
+00:01:43.315 --> 00:01:47.486
 Im nächsten Nugget sehen Sie ein Beispiel aus der Vorlesung.

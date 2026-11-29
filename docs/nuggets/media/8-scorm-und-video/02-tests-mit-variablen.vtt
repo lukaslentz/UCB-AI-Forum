@@ -1,82 +1,82 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.873
+00:00:00.500 --> 00:00:04.559
 Abschreiben lohnt sich nicht, wenn jede Person andere Zahlen bekommt.
 
-00:00:04.873 --> 00:00:16.788
+00:00:04.559 --> 00:00:15.619
 In diesem Nugget sehen Sie, wie Rechenaufgaben mit ausgelosten Werten aufgebaut sind, wie die Toleranz Rundungen auffängt und wie das Ergebnis mit einer Punkteschwelle in OpenOLAT ankommt.
 
-00:00:16.788 --> 00:00:23.252
+00:00:15.619 --> 00:00:21.620
 Das Beispiel stammt aus der Festigkeitslehre, das Prinzip passt aber zu jedem Fach mit Rechenaufgaben.
 
-00:00:24.352 --> 00:00:34.528
+00:00:22.720 --> 00:00:30.358
 Eine Zahlenaufgabe besteht aus Auswahllisten für die Eingangswerte, Formeln für die abgeleiteten Größen und einer Bedingung.
 
-00:00:34.528 --> 00:00:39.205
+00:00:30.358 --> 00:00:33.868
 Die Bedingung verwirft technisch unsinnige Kombinationen.
 
-00:00:39.205 --> 00:00:43.965
+00:00:33.868 --> 00:00:37.441
 In den Aufgabentext werden die gezogenen Werte eingesetzt.
 
-00:00:43.965 --> 00:00:48.068
+00:00:37.441 --> 00:00:40.521
 Die Toleranz von einem Prozent fängt Rundungen ab.
 
-00:00:48.068 --> 00:00:56.684
+00:00:40.521 --> 00:00:46.988
 Nach dem Abgeben zeigt die Rückmeldung den Rechenweg mit genau den Zahlen, die diese Person bekommen hat.
 
-00:00:57.784 --> 00:01:06.478
+00:00:48.088 --> 00:00:54.341
 Wählen Sie nur sinnvolle technische Zahlen, also Normmaße, runde Kräfte und übliche Werkstoffwerte.
 
-00:01:06.478 --> 00:01:13.855
+00:00:54.341 --> 00:00:59.646
 Die Bedingung sorgt dafür, dass keine Spannung über der Bruchfestigkeit herauskommt.
 
-00:01:13.855 --> 00:01:21.934
+00:00:59.646 --> 00:01:05.457
 Die Rückmeldung zeigt den Rechenweg mit den eigenen Zahlen und benennt den typischen Fehler.
 
-00:01:21.934 --> 00:01:29.750
+00:01:05.457 --> 00:01:11.078
 Aufgaben dürfen sich nicht aufeinander beziehen, denn die Werte sind ja jedes Mal andere.
 
-00:01:30.650 --> 00:01:34.234
+00:01:11.978 --> 00:01:14.362
 So sieht es für Studierende aus.
 
-00:01:35.134 --> 00:01:35.707
+00:01:15.262 --> 00:01:15.719
 Erstens:
 
-00:01:35.707 --> 00:01:41.006
+00:01:15.719 --> 00:01:19.950
 Als Lehrende wechseln Sie oben über Rolle in die Ansicht als Teilnehmerin.
 
-00:01:41.906 --> 00:01:42.551
+00:01:21.692 --> 00:01:22.226
 Zweitens:
 
-00:01:42.551 --> 00:01:46.850
+00:01:22.226 --> 00:01:25.788
 Öffnen Sie den SCORM-Baustein und starten Sie das Lernmodul.
 
-00:01:52.236 --> 00:01:52.805
+00:01:31.722 --> 00:01:32.275
 Drittens:
 
-00:01:52.805 --> 00:01:57.484
+00:01:32.275 --> 00:01:36.826
 Bearbeiten Sie den Test, die Zahlenwerte sind ausgelost, und geben Sie ab.
 
-00:02:20.146 --> 00:02:21.171
+00:01:59.332 --> 00:01:59.896
 Viertens:
 
-00:02:21.171 --> 00:02:29.938
+00:01:59.896 --> 00:02:04.724
 Zurück im Kurs zeigt OpenOLAT fünf von fünf Punkten und den Status bestanden.
 
-00:02:31.038 --> 00:02:32.003
+00:02:07.732 --> 00:02:08.592
 Zum Mitnehmen:
 
-00:02:32.003 --> 00:02:40.275
+00:02:08.592 --> 00:02:15.959
 Ausgeloste Werte, eine sinnvolle Toleranz und ein Rechenweg mit den eigenen Zahlen machen aus dem Test eine echte Übung.
 
-00:02:40.275 --> 00:02:43.377
+00:02:15.959 --> 00:02:18.722
 Abschreiben bringt nichts, Nachrechnen schon.
 
-00:02:43.377 --> 00:02:47.030
+00:02:18.722 --> 00:02:21.976
 Die Punkteschwelle stellen Sie im SCORM-Baustein ein.
 
-00:02:47.030 --> 00:02:53.854
+00:02:21.976 --> 00:02:28.055
 Ein Beispielpaket mit solchen Aufgaben können Sie herunterladen und in Ihrem Testkurs ausprobieren.
 
-00:02:53.854 --> 00:02:58.266
+00:02:28.055 --> 00:02:31.984
 Im nächsten Nugget erstellen Sie Auswahlfragen aus Ihren Folien.

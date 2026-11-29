@@ -1,94 +1,94 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:03.575
+00:00:00.500 --> 00:00:03.058
 Willkommen zum letzten Nugget dieser Reihe.
 
-00:00:03.575 --> 00:00:11.083
+00:00:03.058 --> 00:00:09.305
 Ein gut gebauter Kurs steckt voller Arbeit, und es wäre schade, ihn nach einem Semester liegen zu lassen.
 
-00:00:11.083 --> 00:00:24.884
+00:00:09.305 --> 00:00:20.788
 Sie erfahren, wie Sie einen Kurs für das nächste Semester kopieren, wie Sie ihn exportieren und worauf Sie achten, wenn Sie ihn als offenes Bildungsmaterial mit Kolleginnen und Kollegen teilen.
 
-00:00:25.984 --> 00:00:27.399
+00:00:21.888 --> 00:00:23.027
 Es gibt zwei Wege.
 
-00:00:27.399 --> 00:00:30.937
+00:00:23.027 --> 00:00:25.874
 Kopieren nutzen Sie für das nächste Semester.
 
-00:00:30.937 --> 00:00:40.687
+00:00:25.874 --> 00:00:33.720
 Inhalte und Struktur bleiben erhalten, die Teilnehmenden werden nicht übernommen, und Sie passen nur Termine und Details an.
 
-00:00:40.687 --> 00:00:48.628
+00:00:33.720 --> 00:00:40.110
 Exportieren erzeugt eine Archivdatei, die andere Lehrende in ihr eigenes OpenOLAT importieren können.
 
-00:00:48.628 --> 00:00:55.783
+00:00:40.110 --> 00:00:45.868
 Tests sind in OpenOLAT ohnehin eigene Lernressourcen, und Fragen pflegen Sie im Fragenpool.
 
-00:00:55.783 --> 00:01:01.130
+00:00:45.868 --> 00:00:50.170
 Dann können Sie sie in mehreren Kursen verwenden und gezielt teilen.
 
-00:01:02.030 --> 00:01:03.342
+00:00:51.070 --> 00:00:52.382
 So gehen Sie vor.
 
-00:01:04.242 --> 00:01:05.055
+00:00:53.282 --> 00:00:53.804
 Erstens:
 
-00:01:05.055 --> 00:01:09.426
+00:00:53.804 --> 00:00:56.610
 Öffnen Sie im Kurs das Menü Administration.
 
-00:01:10.326 --> 00:01:11.037
+00:00:57.510 --> 00:00:58.157
 Zweitens:
 
-00:01:11.037 --> 00:01:15.698
+00:00:58.157 --> 00:01:02.397
 Mit Inhalt exportieren laden Sie eine Archivdatei herunter.
 
-00:01:15.698 --> 00:01:20.596
+00:01:02.397 --> 00:01:06.852
 Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken.
 
-00:01:21.496 --> 00:01:22.399
+00:01:07.752 --> 00:01:08.271
 Drittens:
 
-00:01:22.399 --> 00:01:28.616
+00:01:08.271 --> 00:01:11.848
 Mit Kopieren legen Sie eine Kopie für das nächste Semester an.
 
-00:01:29.516 --> 00:01:30.166
+00:01:12.748 --> 00:01:13.293
 Viertens:
 
-00:01:30.166 --> 00:01:36.668
-Vergeben Sie einen neuen Titel mit dem passenden Semester und bestätigen Sie mit Kopieren.
+00:01:13.293 --> 00:01:20.748
+Vergeben Sie einen neuen Titel mit dem passenden Semester und bestätigen Sie mit Kopieren; im Demokurs brechen wir hier ab.
 
-00:01:41.716 --> 00:01:47.144
+00:01:24.948 --> 00:01:29.689
 Für das Teilen als offenes Bildungsmaterial gilt eine kurze Checkliste.
 
-00:01:47.144 --> 00:01:53.490
+00:01:29.689 --> 00:01:35.231
 Geben Sie eine Lizenz an, zum Beispiel Creative Commons Namensnennung in Version 4.
 
-00:01:53.490 --> 00:01:57.542
+00:01:35.231 --> 00:01:38.769
 Teilen Sie nur Material, an dem Sie die Rechte haben.
 
-00:01:57.542 --> 00:02:03.659
+00:01:38.769 --> 00:01:44.111
 Entfernen Sie alle personenbezogenen Daten wie Namen, Forenbeiträge und Abgaben.
 
-00:02:03.659 --> 00:02:06.411
+00:01:44.111 --> 00:01:46.515
 Legen Sie offen, wo KI geholfen hat.
 
-00:02:06.411 --> 00:02:12.910
+00:01:46.515 --> 00:01:52.190
 Und dann teilen Sie Ihren Kurs im Forum dieser Seite im Bereich Dateien und Material.
 
-00:02:14.010 --> 00:02:15.055
+00:01:53.290 --> 00:01:54.185
 Zum Mitnehmen:
 
-00:02:15.055 --> 00:02:25.880
+00:01:54.185 --> 00:02:03.450
 Gute Lehre wird besser, wenn man sie teilt, offen lizenziert, ohne personenbezogene Daten und mit einem ehrlichen Hinweis auf den Einsatz von KI.
 
-00:02:25.880 --> 00:02:29.912
+00:02:03.450 --> 00:02:06.901
 Damit sind Sie am Ende dieser Nugget-Reihe angekommen.
 
-00:02:29.912 --> 00:02:31.927
+00:02:06.901 --> 00:02:08.626
 Vielen Dank fürs Mitmachen.
 
-00:02:31.927 --> 00:02:37.302
+00:02:08.626 --> 00:02:13.227
 Erzählen Sie uns im Forum, was bei Ihnen funktioniert hat und was nicht.
 
-00:02:37.302 --> 00:02:39.766
+00:02:13.227 --> 00:02:15.336
 Wir freuen uns auf den Austausch.

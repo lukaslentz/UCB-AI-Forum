@@ -1,109 +1,109 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.920
+00:00:00.500 --> 00:00:02.356
 Willkommen zu diesem Nugget.
 
-00:00:02.920 --> 00:00:07.933
+00:00:02.356 --> 00:00:06.199
 Ein Chatbot beantwortet jede Frage sofort und vollständig.
 
-00:00:07.933 --> 00:00:11.304
+00:00:06.199 --> 00:00:08.784
 Für das Lernen ist das nicht immer gut.
 
-00:00:11.304 --> 00:00:22.022
+00:00:08.784 --> 00:00:17.001
 In den nächsten Minuten sehen Sie, wie Sie einem Chatbot feste Regeln mitgeben, sodass er wie ein geduldiger Tutor arbeitet.
 
-00:00:22.022 --> 00:00:29.110
+00:00:17.001 --> 00:00:22.436
 Er stellt Rückfragen, gibt Hinweise in Stufen und verrät die Lösung nicht einfach.
 
-00:00:29.110 --> 00:00:34.382
+00:00:22.436 --> 00:00:26.478
 Am Ende wissen Sie, wie Sie so einen Tutor selbst einrichten.
 
-00:00:35.482 --> 00:00:37.172
+00:00:27.578 --> 00:00:28.952
 Warum dieser Aufwand?
 
-00:00:37.172 --> 00:00:44.256
+00:00:28.952 --> 00:00:34.711
 Eine Studie von Bastani und Kollegen aus dem Jahr 2025 liefert einen deutlichen Hinweis.
 
-00:00:44.256 --> 00:00:57.859
+00:00:34.711 --> 00:00:45.770
 In einem Feldexperiment mit rund tausend Schülerinnen und Schülern im Fach Mathematik verbesserte freier Zugang zu einem Sprachmodell zwar die Leistungen in den Übungen.
 
-00:00:57.859 --> 00:01:04.057
+00:00:45.770 --> 00:00:50.809
 In der späteren Prüfung ohne KI schnitten diese Lernenden aber schlechter ab.
 
-00:01:04.057 --> 00:01:10.497
+00:00:50.809 --> 00:00:56.044
 Eine Variante mit didaktischen Leitplanken milderte diesen Effekt weitgehend ab.
 
-00:01:10.497 --> 00:01:13.636
+00:00:56.044 --> 00:00:58.596
 Die Regeln machen also den Unterschied.
 
-00:01:14.736 --> 00:01:22.747
+00:00:59.696 --> 00:01:05.992
 Das Herzstück ist der Systemprompt, also eine dauerhafte Anweisung, die vor jedem Gespräch gilt.
 
-00:01:22.747 --> 00:01:27.837
+00:01:05.992 --> 00:01:09.992
 Er beschreibt zuerst die Rolle, hier ein Tutor für Statistik.
 
-00:01:27.837 --> 00:01:29.923
+00:01:09.992 --> 00:01:11.632
 Dann folgen klare Regeln:
 
-00:01:29.923 --> 00:01:37.683
+00:01:11.632 --> 00:01:17.731
 keine fertige Lösung, erst nachfragen, in Stufen helfen, Rechenschritte selbst machen lassen.
 
-00:01:37.683 --> 00:01:42.940
+00:01:17.731 --> 00:01:21.863
 Testen Sie Ihren Tutor gründlich, bevor Studierende ihn nutzen.
 
-00:01:42.940 --> 00:01:47.029
+00:01:21.863 --> 00:01:25.076
 Versuchen Sie ruhig, ihm die Lösung zu entlocken.
 
-00:01:47.029 --> 00:01:49.866
+00:01:25.076 --> 00:01:27.306
 Ganz dicht sind solche Regeln nie.
 
-00:01:50.966 --> 00:01:53.223
+00:01:28.406 --> 00:01:30.331
 So richten Sie den Tutor ein.
 
-00:01:53.223 --> 00:01:58.203
+00:01:30.331 --> 00:01:34.578
 Viele Chatbots bieten dafür Projekte oder eigene Assistenten an.
 
-00:01:58.203 --> 00:01:58.825
+00:01:34.578 --> 00:01:35.109
 Erstens:
 
-00:01:58.825 --> 00:02:04.662
+00:01:35.109 --> 00:01:40.087
 Klicken Sie in der Seitenleiste auf Neues Projekt oder Assistent erstellen.
 
-00:02:04.662 --> 00:02:05.362
+00:01:40.087 --> 00:01:40.684
 Zweitens:
 
-00:02:05.362 --> 00:02:07.307
+00:01:40.684 --> 00:01:42.343
 Vergeben Sie einen Namen.
 
-00:02:07.307 --> 00:02:08.008
+00:01:42.343 --> 00:01:42.940
 Drittens:
 
-00:02:08.008 --> 00:02:12.755
+00:01:42.940 --> 00:01:46.989
 Fügen Sie Ihren Systemprompt in das Feld für Anweisungen ein.
 
-00:02:12.755 --> 00:02:13.455
+00:01:46.989 --> 00:01:47.586
 Viertens:
 
-00:02:13.455 --> 00:02:18.124
+00:01:47.586 --> 00:01:51.568
 Speichern Sie und testen Sie mit einer echten Übungsaufgabe.
 
-00:02:18.124 --> 00:02:24.894
+00:01:51.568 --> 00:01:57.342
 Nutzen Sie für Studierende bevorzugt einen Zugang, den Ihre Hochschule freigegeben hat.
 
-00:02:25.994 --> 00:02:27.096
+00:01:58.442 --> 00:01:59.419
 Zum Mitnehmen:
 
-00:02:27.096 --> 00:02:30.639
+00:01:59.419 --> 00:02:02.561
 Ein guter KI-Tutor fragt mehr, als er verrät.
 
-00:02:30.639 --> 00:02:37.724
+00:02:02.561 --> 00:02:08.844
 Die Leitplanken legen Sie im Systemprompt fest, mit Rolle, Regeln und gestuften Hinweisen.
 
-00:02:37.724 --> 00:02:43.157
+00:02:08.844 --> 00:02:13.661
 Und bevor Studierende den Tutor nutzen, probieren Sie ihn selbst aus.
 
-00:02:43.157 --> 00:02:50.242
+00:02:13.661 --> 00:02:19.944
 Im nächsten Nugget geht es darum, wie Sie einem Chatbot Ihre eigenen Materialien mitgeben:
 
-00:02:50.242 --> 00:02:52.840
+00:02:19.944 --> 00:02:22.248
 Mit eigenen Materialien arbeiten.

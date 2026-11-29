@@ -72,7 +72,7 @@ Bei der Aufgabe schreiben Sie zunächst eine klare Aufgabenstellung mit Bewertun
 <!-- klick: 6-openolat-kursaufbau/04-erledigungskriterium -->
 
 <!--
-So legen Sie fest, wann ein Baustein erledigt ist. Erstens: Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Reiter Lernpfad. Zweitens: Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist. Drittens: Wählen Sie das Erledigungskriterium, zum Beispiel Bestätigung durch Benutzerin oder Benutzer. Bei Tests und bewerteten Aufgaben gibt es zusätzlich Bestanden. Viertens: Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis, speichern Sie und publizieren Sie.
+So legen Sie fest, wann ein Baustein erledigt ist. Erstens: Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Reiter Lernpfad. Zweitens: Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist. Drittens: Wählen Sie das Erledigungskriterium, zum Beispiel Bestätigung durch Benutzerin oder Benutzer. Bei Tests und bewerteten Aufgaben gibt es zusätzlich Bestanden. Viertens: Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis und speichern Sie. Das anschließende Publizieren zeigt das Video nicht mehr.
 -->
 
 ---

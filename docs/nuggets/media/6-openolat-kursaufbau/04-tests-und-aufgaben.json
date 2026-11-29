@@ -1,8 +1,8 @@
 {
  "video": "04-tests-und-aufgaben.mp4",
  "vtt": "04-tests-und-aufgaben.vtt",
- "dauer": 169.81322,
- "hash": "4ed39c57cd6f",
+ "dauer": 150.303203,
+ "hash": "a925c1febcc0",
  "titel": "Tests und Aufgaben einrichten",
  "beschreibung": "Selbsttest oder Test, Aufgabe mit Abgabe und Bewertung – inklusive KI-Regel und Erledigungskriterium.",
  "folien": 5,
@@ -10,7 +10,7 @@
   "Willkommen zum vierten Nugget im Bereich OpenOLAT-Kursaufbau. Hier geht es um die Bausteine, bei denen Studierende selbst aktiv werden: Tests und Aufgaben. Sie erfahren, wann Sie einen Selbsttest und wann einen Test einsetzen, wie Sie eine Aufgabe mit Abgabe und Bewertung einrichten, wo die KI-Regel hingehört und wie Sie im Lernpfad festlegen, wann ein Baustein als erledigt gilt.",
   "Selbsttest und Test sehen ähnlich aus, haben aber unterschiedliche Zwecke. Der Selbsttest dient dem Üben. Studierende können ihn beliebig oft wiederholen und erhalten sofort Rückmeldung. Der Test dient der Leistungsfeststellung. Hier legen Sie Versuche, Zeitbegrenzung und Bestehensgrenze fest, und die Ergebnisse landen im Bewertungswerkzeug. Beide greifen auf einen Test als Lernressource zu. Fragen pflegen Sie am besten im Fragenpool.",
   "Bei der Aufgabe schreiben Sie zunächst eine klare Aufgabenstellung mit Bewertungskriterien. Ganz wichtig: Die KI-Regel gehört direkt in die Aufgabenstellung, nicht nur in ein allgemeines Dokument. Formulieren Sie konkret, was erlaubt ist und wie die Nutzung dokumentiert wird. Dann legen Sie Abgabefrist und Bewertungsart fest. Zum Schluss geben Sie Rückmeldung, schriftlich oder als Datei. Und denken Sie an den Datenschutz: Abgaben gehören nicht in externe KI-Dienste.",
-  "So legen Sie fest, wann ein Baustein erledigt ist. Erstens: Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Reiter Lernpfad. Zweitens: Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist. Drittens: Wählen Sie das Erledigungskriterium, zum Beispiel Bestätigung durch Benutzerin oder Benutzer. Bei Tests und bewerteten Aufgaben gibt es zusätzlich Bestanden. Viertens: Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis, speichern Sie und publizieren Sie.",
+  "So legen Sie fest, wann ein Baustein erledigt ist. Erstens: Öffnen Sie im Kurseditor den Baustein und wechseln Sie zum Reiter Lernpfad. Zweitens: Legen Sie bei Durchführung fest, ob er obligatorisch oder freiwillig ist. Drittens: Wählen Sie das Erledigungskriterium, zum Beispiel Bestätigung durch Benutzerin oder Benutzer. Bei Tests und bewerteten Aufgaben gibt es zusätzlich Bestanden. Viertens: Setzen Sie bei Bedarf einen Termin bei Zu bearbeiten bis und speichern Sie. Das anschließende Publizieren zeigt das Video nicht mehr.",
   "Zum Mitnehmen: Der Selbsttest ist zum Üben da, der Test zum Prüfen. Jede Aufgabe sagt klar, was mit KI erlaubt ist und wie die Nutzung dokumentiert wird. Und im Lernpfad legen Sie fest, wann ein Baustein als erledigt gilt. Im nächsten Nugget bringen wir Studierende in den Kurs: Mitglieder, Gruppen und Freigabe."
  ],
  "klick": [

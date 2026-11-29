@@ -44,7 +44,7 @@ Ein pauschales Verbot ist kaum durchsetzbar. Bewährt hat sich eine Tabelle nach
 <!-- klick: 7-fortgeschrittene-themen/01-ki-regeln-seite -->
 
 <!--
-So bringen Sie die Regeln in den Kurs. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Seite ein. Zweitens: Vergeben Sie einen eindeutigen Titel, etwa KI-Regeln dieser Veranstaltung. Drittens: Fügen Sie den Text ein. Im Reiter Lernpfad stellen Sie die Durchführung auf obligatorisch und wählen als Erledigungskriterium Bestätigung durch Benutzerin oder Benutzer. Viertens: Klicken Sie auf Publizieren, wählen Sie beim Katalogeintrag Nein, wenn der Kurs dort nicht erscheinen soll, und schließen Sie mit Fertigstellen ab.
+So bringen Sie die Regeln in den Kurs. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Seite ein. Zweitens: Vergeben Sie einen eindeutigen Titel, etwa KI-Regeln dieser Veranstaltung. Drittens: Öffnen Sie im Reiter Seiteninhalt die Seite zum Editieren und fügen Sie über Inhalt hinzufügen einen Textblock ein. Anschließend schreiben Sie die Regeln hinein, hier kurz gefasst: KI zum Üben und für Feedback ist erlaubt, KI-Anteile in Abgaben werden gekennzeichnet, in der Klausur ist KI nicht erlaubt. Die Seite speichert automatisch. Anschließend stellen Sie im Reiter Lernpfad die Durchführung auf obligatorisch und wählen als Erledigungskriterium Bestätigung durch Benutzerin oder Benutzer. Speichern Sie die Einstellungen. Viertens: Klicken Sie auf Publizieren und gehen Sie mit Weiter durch die ersten Schritte des Assistenten. Anschließend wählen Sie beim Katalogeintrag Nein, wenn der Kurs dort nicht erscheinen soll, und schließen mit Fertigstellen ab.
 -->
 
 ---

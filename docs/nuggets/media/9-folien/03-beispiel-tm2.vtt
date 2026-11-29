@@ -1,70 +1,70 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:10.029
+00:00:00.500 --> 00:00:08.905
 In diesem Nugget schauen wir in echte Vorlesungsfolien, die Festigkeitslehre in Technischer Mechanik zwei am Umwelt-Campus Birkenfeld.
 
-00:00:10.029 --> 00:00:19.842
+00:00:08.905 --> 00:00:17.561
 Sie sehen, wie die Folien aufgebaut sind, welche Farblogik die Kästen haben und wie Folien, Handout und SCORM-Lerneinheit zusammenspielen.
 
-00:00:19.842 --> 00:00:25.460
+00:00:17.561 --> 00:00:22.516
 Die Folien sind vollständig in LaTeX Beamer geschrieben, alle Grafiken in TikZ.
 
-00:00:26.560 --> 00:00:36.583
+00:00:23.616 --> 00:00:32.536
 Links eine Folie mit Definition und Skizze, rechts ein Kasten mit den beiden Standardaufgaben Festigkeitsnachweis und Dimensionierung.
 
-00:00:36.583 --> 00:00:38.303
+00:00:32.536 --> 00:00:34.067
 Jede Folie zeigt wenig:
 
-00:00:38.303 --> 00:00:42.192
+00:00:34.067 --> 00:00:37.529
 einen Titel, einen oder zwei Kästen und eine Skizze.
 
-00:00:42.192 --> 00:00:47.727
+00:00:37.529 --> 00:00:42.455
 Der Rest der Seite bleibt frei, denn dort wird in der Vorlesung gerechnet.
 
-00:00:47.727 --> 00:00:50.270
+00:00:42.455 --> 00:00:44.718
 So bleibt die Folie übersichtlich.
 
-00:00:51.370 --> 00:00:55.398
+00:00:45.818 --> 00:00:48.542
 Die Kästen folgen einer festen Farblogik.
 
-00:00:55.398 --> 00:00:56.478
+00:00:48.542 --> 00:00:49.273
 Grün heißt:
 
-00:00:56.478 --> 00:01:04.828
+00:00:49.273 --> 00:00:54.921
 Das gehört in die Formelsammlung, und davon gibt es höchstens einen Kasten pro Folie.
 
-00:01:04.828 --> 00:01:15.929
+00:00:54.921 --> 00:01:02.429
 Orange steht für Begriffe, Annahmen und Rechenrezepte, Rot für typische Fehler, Blau für Aufgaben und Rechenwege.
 
-00:01:15.929 --> 00:01:21.528
+00:01:02.429 --> 00:01:06.216
 So erkennen Studierende auf einen Blick, was wofür steht.
 
-00:01:22.628 --> 00:01:25.747
+00:01:07.316 --> 00:01:09.670
 Aus einer Quelle entstehen drei Dinge.
 
-00:01:25.747 --> 00:01:40.026
+00:01:09.670 --> 00:01:20.450
 Die Folien für die Vorlesung, ein Handout mit Platz zum Mitschreiben und eine SCORM-Lerneinheit zum Nacharbeiten, die alles ausführlich erklärt und mit einem Test abschließt.
 
-00:01:40.026 --> 00:01:44.704
+00:01:20.450 --> 00:01:23.981
 Die Regeln dafür stehen in einer schriftlichen Anweisung.
 
-00:01:44.704 --> 00:01:50.531
+00:01:23.981 --> 00:01:28.380
 Die nutzt auch ein KI-Agent, wenn er Folien oder Lerneinheiten ergänzt.
 
-00:01:50.531 --> 00:01:54.224
+00:01:28.380 --> 00:01:31.168
 Die fachliche Kontrolle bleibt beim Dozenten.
 
-00:01:55.324 --> 00:01:56.430
+00:01:32.268 --> 00:01:33.129
 Zum Mitnehmen:
 
-00:01:56.430 --> 00:02:03.064
+00:01:33.129 --> 00:01:38.292
 Wenig auf der Folie, eine klare Farblogik und alles Ausführliche in der Lerneinheit.
 
-00:02:03.064 --> 00:02:10.489
+00:01:38.292 --> 00:01:44.070
 Wenn alle Ergebnisse aus einer Quelle kommen, bleiben Folien, Handout und Lerneinheit stimmig.
 
-00:02:10.489 --> 00:02:17.124
+00:01:44.070 --> 00:01:49.234
 Beispieldateien für Beamer und PowerPoint finden Sie auf der Seite Folien erstellen.
 
-00:02:17.124 --> 00:02:20.362
+00:01:49.234 --> 00:01:51.754
 Übertragen lässt sich das auf jedes Fach.

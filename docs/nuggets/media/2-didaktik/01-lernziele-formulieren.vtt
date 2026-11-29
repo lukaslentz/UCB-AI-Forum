@@ -1,106 +1,106 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.841
+00:00:00.500 --> 00:00:02.329
 Willkommen zu diesem Nugget.
 
-00:00:02.841 --> 00:00:09.279
+00:00:02.329 --> 00:00:07.358
 Bevor wir über KI in der Lehre sprechen, klären wir die wichtigste Grundlage:
 
-00:00:09.279 --> 00:00:10.366
+00:00:07.358 --> 00:00:08.208
 das Lernziel.
 
-00:00:10.366 --> 00:00:17.557
+00:00:08.208 --> 00:00:13.825
 Sie erfahren, wie Sie Lernziele so formulieren, dass sie beobachtbar und prüfbar sind.
 
-00:00:17.557 --> 00:00:26.754
+00:00:13.825 --> 00:00:21.010
 Und Sie sehen, warum genau das hilft zu entscheiden, wann ein KI-Werkzeug sinnvoll ist und wann es eher stört.
 
-00:00:27.854 --> 00:00:33.532
+00:00:22.110 --> 00:00:26.592
 Ein gutes Lernziel beschreibt ein Ergebnis aus Sicht der Studierenden.
 
-00:00:33.532 --> 00:00:34.424
+00:00:26.592 --> 00:00:27.296
 Also nicht:
 
-00:00:34.424 --> 00:00:37.669
+00:00:27.296 --> 00:00:29.857
 In der Sitzung behandeln wir Regression.
 
-00:00:37.669 --> 00:00:38.317
+00:00:29.857 --> 00:00:30.370
 Sondern:
 
-00:00:38.317 --> 00:00:43.428
+00:00:30.370 --> 00:00:34.403
 Die Studierenden können eine Regression durchführen und deuten.
 
-00:00:43.428 --> 00:00:53.648
+00:00:34.403 --> 00:00:42.471
 Dazu gehören ein beobachtbares Verb, ein klarer Gegenstand und, wenn nötig, Bedingungen, etwa welche Hilfsmittel erlaubt sind.
 
-00:00:53.648 --> 00:00:55.757
+00:00:42.471 --> 00:00:44.136
 Der Prüfstein ist einfach:
 
-00:00:55.757 --> 00:01:02.570
+00:00:44.136 --> 00:00:49.514
 Können Sie sich eine Aufgabe vorstellen, an der man das Erreichen des Ziels erkennt?
 
-00:01:03.670 --> 00:01:10.796
+00:00:50.614 --> 00:00:56.647
 Hilfreich ist die überarbeitete Taxonomie nach Anderson und Krathwohl, die auf Bloom zurückgeht.
 
-00:01:10.796 --> 00:01:15.546
+00:00:56.647 --> 00:01:00.668
 Sie unterscheidet sechs Stufen, vom Erinnern bis zum Erschaffen.
 
-00:01:15.546 --> 00:01:17.847
+00:01:00.668 --> 00:01:02.616
 Jede Stufe hat typische Verben.
 
-00:01:17.847 --> 00:01:24.899
+00:01:02.616 --> 00:01:08.586
 Vermeiden Sie im Lernziel Verben wie wissen oder verstehen, denn die kann man nicht beobachten.
 
-00:01:24.899 --> 00:01:32.693
+00:01:08.586 --> 00:01:15.184
 Verstehen ist zwar der Name einer Stufe, zeigt sich aber erst an Verben wie erklären oder zusammenfassen.
 
-00:01:32.693 --> 00:01:36.552
+00:01:15.184 --> 00:01:18.452
 Die unteren Stufen erledigt ein Chatbot oft mühelos.
 
-00:01:36.552 --> 00:01:41.006
+00:01:18.452 --> 00:01:22.222
 Entscheiden Sie deshalb bewusst, welche Stufe Sie anstreben.
 
-00:01:42.106 --> 00:01:43.508
+00:01:23.322 --> 00:01:24.525
 Hier ein Beispiel.
 
-00:01:43.508 --> 00:01:44.754
+00:01:24.525 --> 00:01:25.595
 Vorher heißt es:
 
-00:01:44.754 --> 00:01:49.582
+00:01:25.595 --> 00:01:29.739
 Die Studierenden kennen die Grundlagen der Regressionsanalyse.
 
-00:01:49.582 --> 00:01:53.009
+00:01:29.739 --> 00:01:32.681
 Das ist unklar, denn was genau heißt kennen?
 
-00:01:53.009 --> 00:01:54.878
+00:01:32.681 --> 00:01:34.285
 Nachher wird es konkret:
 
-00:01:54.878 --> 00:02:06.014
+00:01:34.285 --> 00:01:43.844
 Die Studierenden führen eine Regression an einem gegebenen Datensatz durch, interpretieren die Ergebnisse und beurteilen die Annahmen kritisch.
 
-00:02:06.014 --> 00:02:09.674
+00:01:43.844 --> 00:01:46.986
 Jetzt sehen Sie sofort, welche Aufgaben passen.
 
-00:02:09.674 --> 00:02:11.154
+00:01:46.986 --> 00:01:48.256
 Und Sie sehen auch:
 
-00:02:11.154 --> 00:02:18.708
+00:01:48.256 --> 00:01:54.740
 Das Rechnen kann eine KI übernehmen, das begründete Urteil müssen die Studierenden selbst zeigen.
 
-00:02:19.808 --> 00:02:21.044
+00:01:55.840 --> 00:01:56.784
 Zum Mitnehmen:
 
-00:02:21.044 --> 00:02:25.810
+00:01:56.784 --> 00:02:00.427
 Denken Sie immer vom Lernziel her, nicht vom Werkzeug.
 
-00:02:25.810 --> 00:02:32.783
+00:02:00.427 --> 00:02:05.757
 Formulieren Sie es aus Sicht der Studierenden und mit einem beobachtbaren Verb.
 
-00:02:32.783 --> 00:02:38.785
+00:02:05.757 --> 00:02:10.344
 Dann wird es prüfbar, und Sie können entscheiden, ob KI dabei hilft.
 
-00:02:38.785 --> 00:02:46.288
+00:02:10.344 --> 00:02:16.078
 Im nächsten Nugget sehen Sie, wie Lernziel, Lernaktivität und Prüfung zusammenpassen:
 
-00:02:46.288 --> 00:02:48.318
+00:02:16.078 --> 00:02:17.630
 Constructive Alignment.

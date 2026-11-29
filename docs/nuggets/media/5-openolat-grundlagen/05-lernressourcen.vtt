@@ -1,85 +1,85 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:03.412
+00:00:00.500 --> 00:00:03.090
 In diesem Nugget geht es um Lernressourcen.
 
-00:00:03.412 --> 00:00:14.652
+00:00:03.090 --> 00:00:13.089
 Sie erfahren, was eine Lernressource in OpenOLAT ist, welche Arten es gibt und wie Sie zum Beispiel einen Test einmal erstellen und dann in mehreren Kursen einsetzen.
 
-00:00:14.652 --> 00:00:20.340
+00:00:13.089 --> 00:00:18.148
 Das spart Arbeit und sorgt dafür, dass Korrekturen an einer Stelle überall ankommen.
 
-00:00:21.440 --> 00:00:26.798
+00:00:19.248 --> 00:00:23.897
 Wichtig ist die Unterscheidung zwischen Kursbaustein und Lernressource.
 
-00:00:26.798 --> 00:00:30.496
+00:00:23.897 --> 00:00:27.106
 Der Kursbaustein ist der Platzhalter im Kursmenü.
 
-00:00:30.496 --> 00:00:34.345
+00:00:27.106 --> 00:00:30.446
 Er legt fest, wo, wann und für wen etwas erscheint.
 
-00:00:34.345 --> 00:00:44.155
+00:00:30.446 --> 00:00:38.958
 Die Lernressource ist der eigentliche Inhalt, zum Beispiel ein Test, ein Formular, ein Wiki oder ein Ressourcenordner mit Dateien.
 
-00:00:44.155 --> 00:00:49.740
+00:00:38.958 --> 00:00:43.804
 Sie liegt eigenständig im Autorenbereich und wird im Kurs nur eingebunden.
 
-00:00:50.840 --> 00:00:57.586
+00:00:44.904 --> 00:00:50.060
 Besonders praktisch ist der Fragenpool, ein eigener Bereich neben dem Autorenbereich.
 
-00:00:57.586 --> 00:01:08.222
+00:00:50.060 --> 00:00:58.188
 Dort sammeln Sie einzelne Testfragen, ordnen sie nach Fachbereich und Schlagworten und können sie mit Kolleginnen und Kollegen teilen.
 
-00:01:08.222 --> 00:01:12.190
+00:00:58.188 --> 00:01:01.221
 Aus diesen Fragen stellen Sie dann Tests zusammen.
 
-00:01:12.190 --> 00:01:19.413
+00:01:01.221 --> 00:01:06.741
 So pflegen Sie jede Frage nur einmal und können für jedes Semester neue Tests daraus bauen.
 
-00:01:19.413 --> 00:01:25.524
+00:01:06.741 --> 00:01:11.412
 Auch KI-generierte Entwürfe gehören erst nach fachlicher Prüfung in den Pool.
 
-00:01:26.424 --> 00:01:29.080
+00:01:12.312 --> 00:01:14.856
 So binden Sie einen vorhandenen Test ein.
 
-00:01:29.980 --> 00:01:30.624
+00:01:15.756 --> 00:01:16.233
 Erstens:
 
-00:01:30.624 --> 00:01:35.452
-Fügen Sie im Kurseditor einen Kursbaustein vom Typ Test ein.
+00:01:16.233 --> 00:01:23.324
+Klicken Sie im Kurseditor auf Kursbausteine einfügen, wählen Sie im Dialog den Typ Test und fügen Sie den Baustein ein.
 
-00:01:42.680 --> 00:01:43.446
+00:01:28.156 --> 00:01:28.836
 Zweitens:
 
-00:01:43.446 --> 00:01:46.936
+00:01:28.836 --> 00:01:31.932
 Öffnen Sie den Reiter Test-Konfiguration.
 
-00:01:47.836 --> 00:01:48.572
+00:01:32.996 --> 00:01:33.500
 Drittens:
 
-00:01:48.572 --> 00:01:52.908
+00:01:33.500 --> 00:01:36.468
 Klicken Sie bei der Test-Lernressource auf Auswählen.
 
-00:01:53.808 --> 00:01:54.741
+00:01:37.368 --> 00:01:37.940
 Viertens:
 
-00:01:54.741 --> 00:01:59.611
-Wählen Sie unter Meine Einträge Ihren Test aus.
+00:01:37.940 --> 00:01:41.179
+Unter Meine Einträge finden Sie Ihren eigenen Test.
 
-00:01:59.611 --> 00:02:05.310
-Prüfen Sie danach die Kursvorschau und publizieren Sie.
+00:01:41.179 --> 00:01:46.070
+Die Auswahl, die Kursvorschau und das Publizieren zeigt das Video nicht mehr.
 
-00:02:07.238 --> 00:02:08.316
+00:01:50.798 --> 00:01:51.695
 Zum Mitnehmen:
 
-00:02:08.316 --> 00:02:14.786
+00:01:51.695 --> 00:01:57.074
 Legen Sie Inhalte wie Tests als Lernressource an und binden Sie sie im Kurs nur ein.
 
-00:02:14.786 --> 00:02:19.408
+00:01:57.074 --> 00:02:00.917
 So können Sie dieselbe Ressource in vielen Kursen verwenden.
 
-00:02:19.408 --> 00:02:22.874
+00:02:00.917 --> 00:02:03.799
 Damit kennen Sie die Grundlagen von OpenOLAT.
 
-00:02:22.874 --> 00:02:32.964
+00:02:03.799 --> 00:02:12.188
 Im nächsten Bereich, Aufbau von OpenOLAT-Kursen, geht es darum, wie Sie Ihren Kurs didaktisch sinnvoll und übersichtlich gestalten.

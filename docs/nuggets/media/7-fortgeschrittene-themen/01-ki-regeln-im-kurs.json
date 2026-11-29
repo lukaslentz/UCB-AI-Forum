@@ -1,15 +1,15 @@
 {
  "video": "01-ki-regeln-im-kurs.mp4",
  "vtt": "01-ki-regeln-im-kurs.vtt",
- "dauer": 237.97322,
- "hash": "88adac0fd660",
+ "dauer": 213.793203,
+ "hash": "027549ae0db2",
  "titel": "KI-Regeln im Kurs transparent machen",
  "beschreibung": "Klare KI-Regeln je Phase festlegen, im OpenOLAT-Kurs sichtbar machen und die Erklärung anpassen.",
  "folien": 5,
  "skript": [
   "Willkommen zu diesem Nugget. Viele Studierende sind unsicher, ob und wie sie KI in Ihrer Veranstaltung nutzen dürfen. Diese Unsicherheit können Sie mit wenig Aufwand beseitigen. Sie erfahren, wie Sie KI-Regeln nach Phasen gliedern, wie Sie diese Regeln als Seite in Ihrem OpenOLAT-Kurs anlegen und wie Sie die Eigenständigkeitserklärung passend dazu formulieren.",
   "Ein pauschales Verbot ist kaum durchsetzbar. Bewährt hat sich eine Tabelle nach Phasen. In der Vor- und Nachbereitung ist KI als Erklärhilfe erlaubt. Bei Übungen versuchen Studierende es zuerst selbst und vergleichen danach. In Hausarbeiten ist KI für genannte Zwecke erlaubt, muss aber gekennzeichnet werden, etwa mit den Prompts im Anhang. In der Klausur ist KI nicht erlaubt. Begründen Sie jede Regel kurz mit dem Lernziel, dann wird sie eher akzeptiert.",
-  "So bringen Sie die Regeln in den Kurs. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Seite ein. Zweitens: Vergeben Sie einen eindeutigen Titel, etwa KI-Regeln dieser Veranstaltung. Drittens: Fügen Sie den Text ein. Im Reiter Lernpfad stellen Sie die Durchführung auf obligatorisch und wählen als Erledigungskriterium Bestätigung durch Benutzerin oder Benutzer. Viertens: Klicken Sie auf Publizieren, wählen Sie beim Katalogeintrag Nein, wenn der Kurs dort nicht erscheinen soll, und schließen Sie mit Fertigstellen ab.",
+  "So bringen Sie die Regeln in den Kurs. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Seite ein. Zweitens: Vergeben Sie einen eindeutigen Titel, etwa KI-Regeln dieser Veranstaltung. Drittens: Öffnen Sie im Reiter Seiteninhalt die Seite zum Editieren und fügen Sie über Inhalt hinzufügen einen Textblock ein. Anschließend schreiben Sie die Regeln hinein, hier kurz gefasst: KI zum Üben und für Feedback ist erlaubt, KI-Anteile in Abgaben werden gekennzeichnet, in der Klausur ist KI nicht erlaubt. Die Seite speichert automatisch. Anschließend stellen Sie im Reiter Lernpfad die Durchführung auf obligatorisch und wählen als Erledigungskriterium Bestätigung durch Benutzerin oder Benutzer. Speichern Sie die Einstellungen. Viertens: Klicken Sie auf Publizieren und gehen Sie mit Weiter durch die ersten Schritte des Assistenten. Anschließend wählen Sie beim Katalogeintrag Nein, wenn der Kurs dort nicht erscheinen soll, und schließen mit Fertigstellen ab.",
   "Die Regeln gehören auch in die Eigenständigkeitserklärung. Ergänzen Sie, welche Werkzeuge zu welchem Zweck erlaubt sind, und dass Studierende ihre Nutzung dokumentieren, etwa mit Werkzeug, Datum und Prompts. Stellen Sie klar, dass Studierende für alle Inhalte verantwortlich bleiben. Beachten Sie aber: Die Prüfungsordnung Ihrer Hochschule hat Vorrang. KI-Detektoren taugen nicht als Beweis. Und niemand darf verpflichtet werden, ein privates Konto bei einem kommerziellen Anbieter anzulegen.",
   "Zum Mitnehmen: Gute KI-Regeln unterscheiden nach Phasen, sind mit dem Lernziel begründet und stehen gut sichtbar im Kurs, idealerweise als Pflichtseite gleich am Anfang. Passen Sie dazu die Eigenständigkeitserklärung an. Im nächsten Nugget nutzen Sie KI selbst als Lehrende: Sie erstellen Quizfragen mit KI und bringen sie nach OpenOLAT."
  ],

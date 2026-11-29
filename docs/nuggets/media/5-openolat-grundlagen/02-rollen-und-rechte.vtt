@@ -1,94 +1,97 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.048
+00:00:00.500 --> 00:00:04.003
 In diesem Nugget geht es um Rollen und Rechte in OpenOLAT.
 
-00:00:04.048 --> 00:00:14.692
+00:00:04.003 --> 00:00:14.513
 Sie erfahren, welche Rollen es in einem Kurs gibt, was die jeweilige Rolle sehen und bearbeiten darf und wie Sie Kolleginnen, Tutoren und Studierende in Ihren Kurs eintragen.
 
-00:00:14.692 --> 00:00:19.524
+00:00:14.513 --> 00:00:19.284
 Das ist wichtig, damit niemand versehentlich zu viel oder zu wenig Zugriff hat.
 
-00:00:20.624 --> 00:00:23.791
+00:00:20.384 --> 00:00:23.522
 In einem Kurs gibt es drei grundlegende Rollen.
 
-00:00:23.791 --> 00:00:26.554
+00:00:23.522 --> 00:00:26.260
 Besitzer sind in der Regel die Lehrenden.
 
-00:00:26.554 --> 00:00:32.753
+00:00:26.260 --> 00:00:32.403
 Sie dürfen alles, also den Kurseditor nutzen, Einstellungen ändern und Mitglieder verwalten.
 
-00:00:32.753 --> 00:00:37.941
+00:00:32.403 --> 00:00:37.545
 Betreuer, oft auch Coach genannt, sind typischerweise Tutorinnen und Tutoren.
 
-00:00:37.941 --> 00:00:44.343
+00:00:37.545 --> 00:00:43.888
 Sie betreuen Teilnehmende, bewerten Abgaben und moderieren Foren, ändern aber nicht den Aufbau.
 
-00:00:44.343 --> 00:00:46.566
+00:00:43.888 --> 00:00:46.092
 Teilnehmer sind die Studierenden.
 
-00:00:46.566 --> 00:00:50.744
+00:00:46.092 --> 00:00:50.232
 Sie nutzen die Inhalte, geben Aufgaben ab und diskutieren mit.
 
-00:00:51.844 --> 00:00:55.695
+00:00:51.332 --> 00:00:55.095
 Neben den Rollen im Kurs gibt es Rollen im gesamten System.
 
-00:00:55.695 --> 00:00:58.046
+00:00:55.095 --> 00:00:57.391
 Wichtig für Sie ist die Rolle Autor.
 
-00:00:58.046 --> 00:01:03.921
+00:00:57.391 --> 00:01:03.130
 Nur damit sehen Sie den Autorenbereich und können neue Kurse und Lernressourcen erstellen.
 
-00:01:03.921 --> 00:01:06.271
+00:01:03.130 --> 00:01:05.426
 Diese Rolle vergibt Ihre Hochschule.
 
-00:01:06.271 --> 00:01:11.689
+00:01:05.426 --> 00:01:10.720
 Wenn Sie den Autorenbereich nicht sehen, wenden Sie sich an den E-Learning-Support.
 
-00:01:11.689 --> 00:01:16.846
+00:01:10.720 --> 00:01:15.758
 Alternativ kann Sie jemand als Mitbesitzer in einen bestehenden Kurs eintragen.
 
-00:01:17.746 --> 00:01:19.682
+00:01:16.658 --> 00:01:18.546
 So tragen Sie Personen ein.
 
-00:01:20.582 --> 00:01:21.062
+00:01:19.446 --> 00:01:19.931
 Erstens:
 
-00:01:21.062 --> 00:01:25.686
+00:01:19.931 --> 00:01:24.598
 Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung.
 
-00:01:28.922 --> 00:01:29.485
+00:01:27.486 --> 00:01:28.065
 Zweitens:
 
-00:01:29.485 --> 00:01:31.738
+00:01:28.065 --> 00:01:30.382
 Klicken Sie auf Mitglied hinzufügen.
 
-00:01:33.392 --> 00:01:33.933
+00:01:31.656 --> 00:01:32.207
 Drittens:
 
-00:01:33.933 --> 00:01:39.648
+00:01:32.207 --> 00:01:38.024
 Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus.
 
-00:01:57.912 --> 00:01:58.484
+00:01:55.876 --> 00:01:56.430
 Viertens:
 
-00:01:58.484 --> 00:02:08.333
-Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer, und bestätigen Sie mit Fertigstellen.
+00:01:56.430 --> 00:02:03.638
+Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer.
 
-00:02:08.333 --> 00:02:13.670
+00:02:03.638 --> 00:02:08.505
+Mit Weiter und Fertigstellen schließen Sie ab; im Demokurs brechen wir hier ab.
+
+00:02:08.505 --> 00:02:13.680
 Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
 
-00:02:14.770 --> 00:02:15.690
+00:02:14.780 --> 00:02:15.674
 Zum Mitnehmen:
 
-00:02:15.690 --> 00:02:20.095
+00:02:15.674 --> 00:02:19.950
 Vergeben Sie so viele Rechte wie nötig, aber so wenige wie möglich.
 
-00:02:20.095 --> 00:02:24.763
+00:02:19.950 --> 00:02:24.482
 Tutorinnen und Tutoren tragen Sie als Betreuer ein, nicht als Besitzer.
 
-00:02:24.763 --> 00:02:29.957
+00:02:24.482 --> 00:02:29.524
 So können sie gut unterstützen, ohne versehentlich den Kursaufbau zu verändern.
 
-00:02:29.957 --> 00:02:33.968
+00:02:29.524 --> 00:02:33.418
 Im nächsten Nugget legen wir gemeinsam einen eigenen Kurs an.

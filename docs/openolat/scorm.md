@@ -132,7 +132,7 @@ Kurze Clips (unter 20 MB) gehören ins Paket, Vorlesungsaufzeichnungen in die Me
 ## 5. In OpenOLAT einbinden: Punkte übertragen, Schwelle setzen
 
 <figure class="klick-video">
-  <video controls preload="none" muted playsinline poster="../../media/klick/8-scorm-und-video__01-scorm-importieren.png" src="../../media/klick/8-scorm-und-video__01-scorm-importieren.mp4"></video>
+  <video controls preload="none" playsinline poster="../../media/klick/8-scorm-und-video__01-scorm-importieren.png" src="../../media/klick/vertont/8-scorm-und-video__01-scorm-importieren.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../../media/klick/vertont/8-scorm-und-video__01-scorm-importieren.vtt"></video>
   <figcaption>SCORM-Baustein einfügen, Paket importieren, „Score übertragen“, bestanden ab 4 von 5 Punkten, publizieren – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ Kurze Clips (unter 20 MB) gehören ins Paket, Vorlesungsaufzeichnungen in die Me
    Teilnehmende den Baustein auch ohne Bestehen „als erledigt markieren“.
 
 <figure class="klick-video">
-  <video controls preload="none" muted playsinline poster="../../media/klick/8-scorm-und-video__02-scorm-test-punkte.png" src="../../media/klick/8-scorm-und-video__02-scorm-test-punkte.mp4"></video>
+  <video controls preload="none" playsinline poster="../../media/klick/8-scorm-und-video__02-scorm-test-punkte.png" src="../../media/klick/vertont/8-scorm-und-video__02-scorm-test-punkte.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../../media/klick/vertont/8-scorm-und-video__02-scorm-test-punkte.vtt"></video>
   <figcaption>Als Teilnehmer*in: Lernmodul starten, Test mit ausgelosten Werten bearbeiten, abgeben – OpenOLAT zeigt danach Punkte und „Bestanden“ – Originalaufnahme, Stand November 2026</figcaption>
 </figure>
 

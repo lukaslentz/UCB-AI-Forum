@@ -1,10 +1,10 @@
 {
  "video": "03-gute-prompts.mp4",
- "hash": "92935836588d",
+ "hash": "4ff96b56a6f9",
  "titel": "Gute Prompts in fünf Minuten",
  "beschreibung": "Fünf Bausteine für bessere Eingaben: Rolle, Kontext, Aufgabe, Format und Beispiel.",
  "folien": 5,
- "dauer": 155.273203,
+ "dauer": 134.273203,
  "skript": [
   "In diesem Nugget geht es um gute Prompts, also um gute Eingaben an einen Chatbot. Sie brauchen dafür keine Geheimtricks. Fünf einfache Bausteine reichen, damit die Antworten deutlich besser zu Ihrer Veranstaltung passen. Am Ende sehen Sie ein Beispiel aus der Lehre, einmal ohne und einmal mit diesen Bausteinen.",
   "Ein guter Prompt beantwortet fünf Fragen. Die Rolle legt fest, aus welcher Perspektive geantwortet wird, etwa als erfahrene Tutorin. Der Kontext beschreibt Ihre Situation: Fach, Semester, Vorwissen der Studierenden. Die Aufgabe sagt klar, was entstehen soll. Das Format regelt Länge, Struktur und Sprache. Und ein kurzes Beispiel zeigt, wie das Ergebnis ungefähr aussehen soll. Nicht jeder Prompt braucht alle fünf, aber jeder Baustein hilft.",

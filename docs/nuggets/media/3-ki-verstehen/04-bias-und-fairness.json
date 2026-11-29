@@ -1,10 +1,10 @@
 {
  "video": "04-bias-und-fairness.mp4",
- "hash": "b0280c36a815",
+ "hash": "8fe939ccd526",
  "titel": "Bias und Fairness",
  "beschreibung": "Woher Verzerrungen in KI kommen, wen sie treffen und wie Sie das in der Lehre aufgreifen.",
  "folien": 5,
- "dauer": 184.23322,
+ "dauer": 145.233203,
  "skript": [
   "Willkommen zu diesem Nugget. Künstliche Intelligenz wirkt neutral, schließlich ist sie eine Maschine. Doch Sprachmodelle übernehmen die Muster aus ihren Daten, und damit auch deren Schieflagen. In diesem Nugget erfahren Sie, woher solche Verzerrungen stammen, wie sie sich zeigen, welche Folgen sie in Prüfungen haben können und wie Sie das Thema produktiv in Ihre Lehre einbauen.",
   "Bias bedeutet systematische Verzerrung. Die wichtigste Quelle sind die Trainingsdaten. Sie stammen aus menschlichen Texten und spiegeln damit auch Stereotype und Ungleichgewichte unserer Gesellschaft. Außerdem sind bestimmte Sprachen und Perspektiven überrepräsentiert, vor allem englischsprachige und westliche. Im Nachtraining fließen zudem die Vorlieben der bewertenden Menschen ein. Und schließlich entsteht Schaden oft erst dadurch, dass Ausgaben ungeprüft übernommen werden.",

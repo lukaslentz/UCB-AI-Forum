@@ -8,7 +8,7 @@ Oberfläche, Rollen, Kurseditor und Lernressourcen.
 
 ## Was ist OpenOLAT? Oberfläche und Navigation
 
-*Das Lernmanagementsystem OpenOLAT kennenlernen und sich in der Oberfläche sicher zurechtfinden.* · 5 Folien · 2:32 min
+*Das Lernmanagementsystem OpenOLAT kennenlernen und sich in der Oberfläche sicher zurechtfinden.* · 5 Folien · 2:08 min
 
 <video controls preload="none" width="100%" src="../media/5-openolat-grundlagen/01-was-ist-openolat-oberflaeche.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/5-openolat-grundlagen/01-was-ist-openolat-oberflaeche.vtt" default></video>
 
@@ -41,14 +41,14 @@ Oberfläche, Rollen, Kurseditor und Lernressourcen.
 
     **Folie 3:** Neben den Rollen im Kurs gibt es Rollen im gesamten System. Wichtig für Sie ist die Rolle Autor. Nur damit sehen Sie den Autorenbereich und können neue Kurse und Lernressourcen erstellen. Diese Rolle vergibt Ihre Hochschule. Wenn Sie den Autorenbereich nicht sehen, wenden Sie sich an den E-Learning-Support. Alternativ kann Sie jemand als Mitbesitzer in einen bestehenden Kurs eintragen.
 
-    **Folie 4:** So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer, und bestätigen Sie mit Fertigstellen. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
+    **Folie 4:** So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer. Mit Weiter und Fertigstellen schließen Sie ab; im Demokurs brechen wir hier ab. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
 
     **Folie 5:** Zum Mitnehmen: Vergeben Sie so viele Rechte wie nötig, aber so wenige wie möglich. Tutorinnen und Tutoren tragen Sie als Betreuer ein, nicht als Besitzer. So können sie gut unterstützen, ohne versehentlich den Kursaufbau zu verändern. Im nächsten Nugget legen wir gemeinsam einen eigenen Kurs an.
 
 
 ## Einen Kurs anlegen
 
-*Im Autorenbereich in wenigen Schritten einen neuen Kurs erstellen und den passenden Kurstyp wählen.* · 5 Folien · 2:52 min
+*Im Autorenbereich in wenigen Schritten einen neuen Kurs erstellen und den passenden Kurstyp wählen.* · 5 Folien · 2:17 min
 
 <video controls preload="none" width="100%" src="../media/5-openolat-grundlagen/03-kurs-anlegen.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/5-openolat-grundlagen/03-kurs-anlegen.vtt" default></video>
 
@@ -68,7 +68,7 @@ Oberfläche, Rollen, Kurseditor und Lernressourcen.
 
 ## Kurseditor und Publizieren
 
-*Kursbausteine einfügen, konfigurieren, in der Vorschau prüfen und publizieren.* · 5 Folien · 2:42 min
+*Kursbausteine einfügen, konfigurieren, in der Vorschau prüfen und publizieren.* · 5 Folien · 2:13 min
 
 <video controls preload="none" width="100%" src="../media/5-openolat-grundlagen/04-kurseditor-und-publizieren.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/5-openolat-grundlagen/04-kurseditor-und-publizieren.vtt" default></video>
 
@@ -79,7 +79,7 @@ Oberfläche, Rollen, Kurseditor und Lernressourcen.
 
     **Folie 2:** Der Ablauf ist immer gleich. Sie öffnen den Kurseditor und fügen einen Kursbaustein ein, etwa eine Seite, einen Ordner, einen Test oder ein Forum. Dann vergeben Sie einen Titel und konfigurieren den Baustein. Danach prüfen Sie das Ergebnis in der Kursvorschau. Zum Schluss publizieren Sie. Diese fünf Schritte wiederholen sich bei jedem neuen Inhalt.
 
-    **Folie 3:** Erstens: Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll, und klicken Sie auf Kursbausteine einfügen. Zweitens: Wählen Sie den Typ, hier eine Seite. Drittens: Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein und speichern Sie. Viertens: Im Reiter Seiteninhalt klicken Sie auf Seite editieren und gestalten dort den eigentlichen Inhalt.
+    **Folie 3:** Erstens: Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll. Zweitens: Klicken Sie auf Kursbausteine einfügen und wählen Sie den Typ, hier eine Seite. Drittens: Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein und speichern Sie. Viertens: Im Reiter Seiteninhalt klicken Sie auf Seite editieren und gestalten dort den eigentlichen Inhalt.
 
     **Folie 4:** Die Kursvorschau zeigt den Kurs aus Sicht der Teilnehmenden. Prüfen Sie dort Reihenfolge, Titel und Termine. Ganz wichtig: Alles, was Sie im Editor ändern, ist für Studierende erst sichtbar, wenn Sie publizieren. Und Publizieren ist nicht dasselbe wie die Freigabe des Kurses. Die Freigabe regeln Sie über den Kursstatus Veröffentlicht und in den Einstellungen im Reiter Freigabe. Erst dann können Studierende den Kurs überhaupt betreten.
 
@@ -88,7 +88,7 @@ Oberfläche, Rollen, Kurseditor und Lernressourcen.
 
 ## Lernressourcen
 
-*Tests, Formulare und Dateien als Lernressourcen anlegen und mit dem Fragenpool wiederverwenden.* · 5 Folien · 2:33 min
+*Tests, Formulare und Dateien als Lernressourcen anlegen und mit dem Fragenpool wiederverwenden.* · 5 Folien · 2:12 min
 
 <video controls preload="none" width="100%" src="../media/5-openolat-grundlagen/05-lernressourcen.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/5-openolat-grundlagen/05-lernressourcen.vtt" default></video>
 
@@ -101,7 +101,7 @@ Oberfläche, Rollen, Kurseditor und Lernressourcen.
 
     **Folie 3:** Besonders praktisch ist der Fragenpool, ein eigener Bereich neben dem Autorenbereich. Dort sammeln Sie einzelne Testfragen, ordnen sie nach Fachbereich und Schlagworten und können sie mit Kolleginnen und Kollegen teilen. Aus diesen Fragen stellen Sie dann Tests zusammen. So pflegen Sie jede Frage nur einmal und können für jedes Semester neue Tests daraus bauen. Auch KI-generierte Entwürfe gehören erst nach fachlicher Prüfung in den Pool.
 
-    **Folie 4:** So binden Sie einen vorhandenen Test ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Test ein. Zweitens: Öffnen Sie den Reiter Test-Konfiguration. Drittens: Klicken Sie bei der Test-Lernressource auf Auswählen. Viertens: Wählen Sie unter Meine Einträge Ihren Test aus. Prüfen Sie danach die Kursvorschau und publizieren Sie.
+    **Folie 4:** So binden Sie einen vorhandenen Test ein. Erstens: Klicken Sie im Kurseditor auf Kursbausteine einfügen, wählen Sie im Dialog den Typ Test und fügen Sie den Baustein ein. Zweitens: Öffnen Sie den Reiter Test-Konfiguration. Drittens: Klicken Sie bei der Test-Lernressource auf Auswählen. Viertens: Unter Meine Einträge finden Sie Ihren eigenen Test. Die Auswahl, die Kursvorschau und das Publizieren zeigt das Video nicht mehr.
 
     **Folie 5:** Zum Mitnehmen: Legen Sie Inhalte wie Tests als Lernressource an und binden Sie sie im Kurs nur ein. So können Sie dieselbe Ressource in vielen Kursen verwenden. Damit kennen Sie die Grundlagen von OpenOLAT. Im nächsten Bereich, Aufbau von OpenOLAT-Kursen, geht es darum, wie Sie Ihren Kurs didaktisch sinnvoll und übersichtlich gestalten.
 

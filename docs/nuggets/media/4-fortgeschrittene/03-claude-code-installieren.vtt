@@ -1,106 +1,106 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.612
+00:00:00.500 --> 00:00:02.285
 Willkommen zu diesem Nugget.
 
-00:00:02.612 --> 00:00:05.856
+00:00:02.285 --> 00:00:05.027
 Claude Code ist ein KI-Agent von Anthropic.
 
-00:00:05.856 --> 00:00:12.872
+00:00:05.027 --> 00:00:10.957
 Er beantwortet nicht nur Fragen, sondern erledigt Aufgaben in einem Ordner auf Ihrem Rechner.
 
-00:00:12.872 --> 00:00:17.096
+00:00:10.957 --> 00:00:14.528
 In diesem Nugget installieren wir Claude Code gemeinsam.
 
-00:00:17.096 --> 00:00:24.036
+00:00:14.528 --> 00:00:20.395
 Sie brauchen dafür keine Programmierkenntnisse, nur ein Terminal und etwa zehn Minuten Zeit.
 
-00:00:24.036 --> 00:00:28.110
+00:00:20.395 --> 00:00:23.838
 Am Ende läuft der Agent in einem eigenen Übungsordner.
 
-00:00:29.210 --> 00:00:30.651
+00:00:24.938 --> 00:00:26.080
 Zwei Dinge vorab.
 
-00:00:30.651 --> 00:00:41.755
+00:00:26.080 --> 00:00:34.878
 Sie brauchen einen Zugang, entweder ein kostenpflichtiges Claude-Abo, Pro oder höher, oder ein Konto mit Abrechnung nach Verbrauch.
 
-00:00:41.755 --> 00:00:44.214
+00:00:34.878 --> 00:00:36.825
 Dann öffnen Sie das Terminal.
 
-00:00:44.214 --> 00:00:48.791
+00:00:36.825 --> 00:00:40.452
 Unter Windows suchen Sie im Startmenü nach PowerShell.
 
-00:00:48.791 --> 00:00:54.386
+00:00:40.452 --> 00:00:44.884
 Auf dem Mac drücken Sie Command und Leertaste und tippen Terminal.
 
-00:00:54.386 --> 00:00:58.200
+00:00:44.884 --> 00:00:47.906
 Unter Linux hilft meist Steuerung, Alt und T.
 
-00:00:58.200 --> 00:00:59.217
+00:00:47.906 --> 00:00:48.712
 Und wichtig:
 
-00:00:59.217 --> 00:01:05.490
+00:00:48.712 --> 00:00:53.682
 Arbeiten Sie nur mit eigenen Übungsmaterialien, nie mit Studierendendaten.
 
-00:01:06.590 --> 00:01:08.701
+00:00:54.782 --> 00:00:56.324
 Jetzt die Installation.
 
-00:01:08.701 --> 00:01:09.435
+00:00:56.324 --> 00:00:56.860
 Erstens:
 
-00:01:09.435 --> 00:01:22.651
+00:00:56.860 --> 00:01:06.515
 Kopieren Sie den Installationsbefehl für Ihr Betriebssystem aus der offiziellen Anleitung, fügen Sie ihn ins Terminal ein und drücken Sie Enter.
 
-00:01:22.651 --> 00:01:29.809
+00:01:06.515 --> 00:01:11.745
 Für Windows gibt es einen eigenen Befehl, für Mac und Linux einen gemeinsamen.
 
-00:01:29.809 --> 00:01:30.635
+00:01:11.745 --> 00:01:12.349
 Zweitens:
 
-00:01:30.635 --> 00:01:35.132
+00:01:12.349 --> 00:01:15.634
 Schließen Sie das Terminal und öffnen Sie es neu.
 
-00:01:35.132 --> 00:01:40.363
+00:01:15.634 --> 00:01:19.456
 Tippen Sie dann den Befehl claude mit dem Zusatz version.
 
-00:01:40.363 --> 00:01:44.952
+00:01:19.456 --> 00:01:22.808
 Erscheint eine Versionsnummer, hat alles geklappt.
 
-00:01:46.052 --> 00:01:50.747
+00:01:23.908 --> 00:01:28.126
 Nun tippen Sie drei kurze Befehle, wie auf der Folie gezeigt.
 
-00:01:50.747 --> 00:01:58.982
+00:01:28.126 --> 00:01:35.523
 Der erste legt einen Übungsordner an, der zweite wechselt in diesen Ordner, der dritte startet Claude Code.
 
-00:01:58.982 --> 00:02:08.834
+00:01:35.523 --> 00:01:44.373
 Beim ersten Start fragt Claude Code im Terminal nach der Darstellung und der Anmeldeart, also Claude-Abo oder Anthropic Console.
 
-00:02:08.834 --> 00:02:13.144
+00:01:44.373 --> 00:01:48.245
 Danach öffnet sich der Browser, dort melden Sie sich an.
 
-00:02:13.144 --> 00:02:17.531
+00:01:48.245 --> 00:01:52.186
 Danach fragt Claude Code, ob Sie diesem Ordner vertrauen.
 
-00:02:17.531 --> 00:02:21.688
+00:01:52.186 --> 00:01:55.920
 Bestätigen Sie das, es ist ja Ihr leerer Übungsordner.
 
-00:02:21.688 --> 00:02:25.228
+00:01:55.920 --> 00:01:59.100
 Sehen Sie ein Eingabefeld, sind Sie startklar.
 
-00:02:26.328 --> 00:02:27.610
+00:02:00.200 --> 00:02:01.089
 Zum Mitnehmen:
 
-00:02:27.610 --> 00:02:35.486
+00:02:01.089 --> 00:02:06.550
 Installieren, Terminal neu öffnen, Version prüfen und im eigenen Übungsordner starten.
 
-00:02:35.486 --> 00:02:37.500
+00:02:06.550 --> 00:02:07.947
 Mehr braucht es nicht.
 
-00:02:37.500 --> 00:02:49.405
+00:02:07.947 --> 00:02:16.203
 Falls der Befehl claude nicht gefunden wird, öffnen Sie das Terminal noch einmal neu oder schauen Sie in die offizielle Anleitung.
 
-00:02:49.405 --> 00:02:55.541
+00:02:16.203 --> 00:02:20.458
 Im nächsten Nugget geben wir dem Agenten seine erste echte Aufgabe:
 
-00:02:55.541 --> 00:03:02.134
+00:02:20.458 --> 00:02:25.030
 Agentisch arbeiten, also Ziel beschreiben, Plan prüfen, Ergebnis prüfen.

@@ -1,103 +1,103 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.034
+00:00:00.500 --> 00:00:03.390
 Willkommen zum letzten Nugget dieses Bereichs.
 
-00:00:04.034 --> 00:00:14.868
+00:00:03.390 --> 00:00:12.249
 Manche Daten gehören nicht in einen externen KI-Dienst, etwa Studierendentexte mit Personenbezug oder unveröffentlichte Forschungsergebnisse.
 
-00:00:14.868 --> 00:00:17.711
+00:00:12.249 --> 00:00:14.574
 Eine Alternative sind lokale Modelle.
 
-00:00:17.711 --> 00:00:30.082
+00:00:14.574 --> 00:00:24.690
 Sie erfahren, wie das Prinzip funktioniert, welche Vor- und Nachteile es gibt, welche Hardware Sie ungefähr brauchen und wie der Einstieg grundsätzlich aussieht.
 
-00:00:31.182 --> 00:00:36.556
+00:00:25.790 --> 00:00:30.198
 Bei einem Cloud-Dienst gehen Ihre Eingaben an die Server des Anbieters.
 
-00:00:36.556 --> 00:00:40.491
+00:00:30.198 --> 00:00:33.426
 Dort wird die Antwort berechnet und zurückgeschickt.
 
-00:00:40.491 --> 00:00:45.411
+00:00:33.426 --> 00:00:37.462
 Ob das datenschutzrechtlich in Ordnung ist, hängt vom Vertrag ab.
 
-00:00:45.411 --> 00:00:50.557
+00:00:37.462 --> 00:00:41.683
 Bei einem lokalen Modell laden Sie das Sprachmodell einmal herunter.
 
-00:00:50.557 --> 00:00:56.688
+00:00:41.683 --> 00:00:46.712
 Danach läuft es auf Ihrem eigenen Rechner oder auf einem Server Ihrer Hochschule.
 
-00:00:56.688 --> 00:01:00.472
+00:00:46.712 --> 00:00:49.816
 Ihre Eingaben verlassen diesen Rechner dann nicht.
 
-00:01:01.572 --> 00:01:05.799
+00:00:50.916 --> 00:00:54.192
 Der größte Vorteil ist die Kontrolle über Ihre Daten.
 
-00:01:05.799 --> 00:01:13.057
+00:00:54.192 --> 00:00:59.817
 Lokale Modelle funktionieren auch ohne Internet, und es fallen keine Kosten pro Anfrage an.
 
-00:01:13.057 --> 00:01:24.781
+00:00:59.817 --> 00:01:08.903
 Dafür sind sie meist weniger leistungsfähig als große Cloud-Modelle, Sie müssen sie selbst einrichten, und auf schwacher Hardware sind sie langsam.
 
-00:01:24.781 --> 00:01:25.579
+00:01:08.903 --> 00:01:09.521
 Grob gilt:
 
-00:01:25.579 --> 00:01:31.959
+00:01:09.521 --> 00:01:14.466
 Je größer das Modell, desto mehr Arbeitsspeicher oder Grafikspeicher braucht es.
 
-00:01:31.959 --> 00:01:39.616
+00:01:14.466 --> 00:01:20.400
 Kleine Modelle laufen auf aktuellen Laptops, große brauchen leistungsstarke Rechner oder Server.
 
-00:01:40.716 --> 00:01:45.220
+00:01:21.500 --> 00:01:25.143
 Ein verbreitetes Werkzeug für den Einstieg ist Ollama.
 
-00:01:45.220 --> 00:01:45.888
+00:01:25.143 --> 00:01:25.683
 Erstens:
 
-00:01:45.888 --> 00:01:49.308
+00:01:25.683 --> 00:01:28.449
 Sie installieren das kostenlose Programm.
 
-00:01:49.308 --> 00:01:50.059
+00:01:28.449 --> 00:01:29.057
 Zweitens:
 
-00:01:50.059 --> 00:01:55.064
+00:01:29.057 --> 00:01:33.105
 Sie wählen ein Modell aus einer Liste und laden es herunter.
 
-00:01:55.064 --> 00:01:57.566
+00:01:33.105 --> 00:01:35.129
 Das sind oft mehrere Gigabyte.
 
-00:01:57.566 --> 00:02:01.570
+00:01:35.129 --> 00:01:38.367
 Achten Sie darauf, ein lokales Modell zu wählen.
 
-00:02:01.570 --> 00:02:09.828
+00:01:38.367 --> 00:01:45.047
 Ollama bietet inzwischen auch Cloud-Modelle an, und bei diesen verlassen Ihre Eingaben den Rechner.
 
-00:02:09.828 --> 00:02:10.579
+00:01:45.047 --> 00:01:45.654
 Drittens:
 
-00:02:10.579 --> 00:02:16.168
+00:01:45.654 --> 00:01:50.175
 Sie chatten lokal, im Terminal oder über eine grafische Oberfläche.
 
-00:02:16.168 --> 00:02:23.175
+00:01:50.175 --> 00:01:55.842
 Klären Sie vorher die Lizenz des Modells und ob Ihre Hochschule den Einsatz erlaubt.
 
-00:02:23.175 --> 00:02:30.432
+00:01:55.842 --> 00:02:01.712
 Fragen Sie auch Ihr Rechenzentrum, manche Hochschulen betreiben bereits eigene Modelle.
 
-00:02:31.532 --> 00:02:32.751
+00:02:02.812 --> 00:02:03.686
 Zum Mitnehmen:
 
-00:02:32.751 --> 00:02:43.895
+00:02:03.686 --> 00:02:11.675
 Sensible Daten gehören nur in Dienste, die Ihre Hochschule freigegeben hat, oder auf eigene Hardware, deren Einsatz geklärt ist.
 
-00:02:43.895 --> 00:02:51.382
+00:02:11.675 --> 00:02:17.043
 Lokale Modelle machen das möglich, allerdings meist um den Preis von weniger Leistung.
 
-00:02:51.382 --> 00:03:02.962
+00:02:17.043 --> 00:02:25.344
 Prüfen Sie also für jede Aufgabe, ob ein von Ihrer Hochschule freigegebener Cloud-Dienst genügt oder ob ein lokales Modell nötig ist.
 
-00:03:02.962 --> 00:03:06.880
+00:02:25.344 --> 00:02:28.153
 Damit endet der Bereich für Fortgeschrittene.
 
-00:03:06.880 --> 00:03:11.320
+00:02:28.153 --> 00:02:31.336
 Weiter geht es mit dem Bereich OpenOLAT-Grundlagen.

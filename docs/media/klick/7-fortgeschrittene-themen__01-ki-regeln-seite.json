@@ -20,9 +20,27 @@
    "t": 24.03
   },
   {
+   "n": 3,
+   "text": "Regeln eintippen",
+   "t": 41.0,
+   "teil": true
+  },
+  {
+   "n": 3,
+   "text": "Reiter Lernpfad: obligatorisch, Bestätigung",
+   "t": 60.0,
+   "teil": true
+  },
+  {
    "n": 4,
    "text": "Publizieren",
    "t": 72.06
+  },
+  {
+   "n": 4,
+   "text": "Katalogeintrag: Nein, Fertigstellen",
+   "t": 86.0,
+   "teil": true
   }
  ],
  "aufgenommen": "2026-11-27"

@@ -1,14 +1,14 @@
 {
  "video": "03-bewertung-und-learning-analytics.mp4",
  "vtt": "03-bewertung-und-learning-analytics.vtt",
- "dauer": 168.743203,
- "hash": "d84f5bde1570",
+ "dauer": 154.433203,
+ "hash": "b3beb6c5554c",
  "titel": "Bewertungswerkzeug und Lernfortschritt nutzen",
  "beschreibung": "Sehen, wo Studierende stehen, datenschutzbewusst auswerten und rechtzeitig nachsteuern.",
  "folien": 5,
  "skript": [
   "Willkommen zu diesem Nugget. OpenOLAT sammelt während des Semesters viele Informationen: wer welche Bausteine abgeschlossen hat, wie Tests ausgefallen sind, welche Abgaben fehlen. Sie erfahren, was Sie im Bewertungswerkzeug sehen, wie Sie diese Daten datenschutzbewusst auswerten und warum die Bewertung auch mit KI eine menschliche Aufgabe bleibt.",
-  "So finden Sie die Daten. Erstens: Öffnen Sie im Kurs das Menü Administration und dort das Bewertungswerkzeug. Zweitens: Wählen Sie die Ansicht nach Teilnehmenden oder nach Kursbausteinen. Dort sehen Sie Fortschritt, Bestanden, Punkte und Status. Unser Demokurs hat noch keine Teilnehmenden. Drittens: Filtern Sie zum Beispiel nach dem Status, um zu sehen, wer noch nicht begonnen hat.",
+  "So finden Sie die Daten. Erstens: Öffnen Sie im Kurs das Menü Administration und dort das Bewertungswerkzeug. Zweitens: Die Übersicht zeigt, wie viele Teilnehmende bestanden haben, nicht bestanden haben oder noch keine Angabe haben. Links wählen Sie den ganzen Kurs oder einzelne Kursbausteine. Drittens: Daneben liegt der Reiter Teilnehmerinnen mit der Liste aus Fortschritt, Punkten und Status. Diese Liste können Sie filtern, zum Beispiel nach dem Status. Weil unser Demokurs noch keine Teilnehmenden hat, öffnen wir sie hier nicht.",
   "Mit diesen Daten gehen Sie sorgsam um. Sinnvoll ist der Blick auf Muster: An welchem Baustein brechen viele ab? Welche Testfrage wird auffällig oft falsch beantwortet? Nutzen Sie die Daten zweckgebunden, um Ihre Lehre zu verbessern. Tabu ist, Namen, Noten oder Studierendentexte in externe KI-Dienste ohne Freigabe der Hochschule zu kopieren. Ebenso die Überwachung einzelner Personen. Emotionserkennung mit KI ist in Bildungseinrichtungen sogar ausdrücklich verboten.",
   "Aus den Mustern folgt das Nachsteuern. Hängen viele an einem Baustein, ergänzen Sie eine Erklärung oder verschieben einen Termin. Fällt eine Testfrage aus dem Rahmen, prüfen Sie, ob sie fehlerhaft ist. Zum rechtlichen Rahmen: Nach der KI-Verordnung der Europäischen Union sind Systeme, die Lernergebnisse bewerten, Hochrisiko-Systeme. Verboten sind sie nicht, aber ab Dezember 2027 gelten Pflichten wie menschliche Aufsicht. Nutzen Sie nur freigegebene Systeme. Die Bewertungsentscheidung verantworten Prüfende.",
   "Zum Mitnehmen: Nutzen Sie Lernfortschritt und Bewertungswerkzeug als Frühwarnsystem für Ihre Lehre, nicht als Instrument zur Überwachung. Schauen Sie nach zwei bis drei Wochen gezielt hinein und steuern Sie nach. Die Bewertung selbst bleibt Ihre Entscheidung. Im nächsten Nugget geht es darum, Kurse für alle zugänglich zu machen: Barrierefreie Kurse."

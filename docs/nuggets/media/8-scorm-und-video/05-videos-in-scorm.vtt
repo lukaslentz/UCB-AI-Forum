@@ -1,82 +1,82 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:03.434
+00:00:00.500 --> 00:00:03.060
 Videos machen Lerneinheiten anschaulich.
 
-00:00:03.434 --> 00:00:06.588
+00:00:03.060 --> 00:00:05.811
 In diesem Nugget vergleichen Sie zwei Wege:
 
-00:00:06.588 --> 00:00:12.823
+00:00:05.811 --> 00:00:11.250
 kurze Clips direkt als Datei ins SCORM-Paket legen oder Videos aus Panopto einbetten.
 
-00:00:12.823 --> 00:00:15.537
+00:00:11.250 --> 00:00:13.618
 Sie erfahren, wann welcher Weg passt.
 
-00:00:15.537 --> 00:00:23.019
+00:00:13.618 --> 00:00:20.145
 Beide Wege lassen sich in derselben Vorlage verwenden, das Layout der Lerneinheit bleibt dabei gleich.
 
-00:00:23.019 --> 00:00:28.960
+00:00:20.145 --> 00:00:25.328
 Am Ende wissen Sie, worauf Sie bei Größe, Freigabe und Untertiteln achten müssen.
 
-00:00:30.060 --> 00:00:31.219
+00:00:26.428 --> 00:00:27.412
 Der erste Weg:
 
-00:00:31.219 --> 00:00:34.449
+00:00:27.412 --> 00:00:30.153
 Das Video liegt als MP4-Datei im Paket.
 
-00:00:34.449 --> 00:00:38.673
+00:00:30.153 --> 00:00:33.737
 Es läuft ohne Internet, aber das Paket wird größer.
 
-00:00:38.673 --> 00:00:39.915
+00:00:33.737 --> 00:00:34.791
 Der zweite Weg:
 
-00:00:39.915 --> 00:00:42.979
+00:00:34.791 --> 00:00:37.392
 Sie betten das Video aus Panopto ein.
 
-00:00:42.979 --> 00:00:51.758
+00:00:37.392 --> 00:00:44.841
 Das Paket bleibt klein, Untertitel und Statistik liefert Panopto, aber es braucht eine Internetverbindung.
 
-00:00:51.758 --> 00:00:57.224
+00:00:44.841 --> 00:00:49.480
 Kurze Clips gehören ins Paket, Vorlesungsvideos auf die Plattform.
 
-00:00:58.324 --> 00:01:02.022
+00:00:50.580 --> 00:00:53.543
 In der Vorlage ist ein Video nur eine Zeile.
 
-00:01:02.022 --> 00:01:07.821
+00:00:53.543 --> 00:00:58.190
 Für einen kurzen Clip nennen Sie die Datei und eine Bildunterschrift.
 
-00:01:07.821 --> 00:01:11.099
+00:00:58.190 --> 00:01:00.817
 Das Skript kopiert die Datei ins Paket.
 
-00:01:11.099 --> 00:01:17.990
+00:01:00.817 --> 00:01:06.339
 Für ein Video aus Panopto setzen Sie den Einbettungscode als HTML in einen Absatz.
 
-00:01:17.990 --> 00:01:21.520
+00:01:06.339 --> 00:01:09.168
 Das Layout bleibt in beiden Fällen gleich.
 
-00:01:22.620 --> 00:01:24.431
+00:01:10.268 --> 00:01:11.888
 Achten Sie auf die Größe.
 
-00:01:24.431 --> 00:01:31.822
+00:01:11.888 --> 00:01:18.500
 Clips sollten unter etwa zwanzig Megabyte bleiben und im Format H zweihundertvierundsechzig vorliegen.
 
-00:01:31.822 --> 00:01:39.936
+00:01:18.500 --> 00:01:25.759
 Bei Panopto muss die Freigabe für alle Kursteilnehmenden passen, sonst sehen Studierende nur eine Fehlermeldung.
 
-00:01:39.936 --> 00:01:46.602
+00:01:25.759 --> 00:01:31.722
 Denken Sie an Untertitel oder ein Transkript und verzichten Sie auf automatisches Abspielen.
 
-00:01:47.702 --> 00:01:48.862
+00:01:32.822 --> 00:01:33.724
 Zum Mitnehmen:
 
-00:01:48.862 --> 00:01:56.896
+00:01:33.724 --> 00:01:39.972
 Kurze Clips legen Sie direkt ins Paket, lange Videos gehören nach Panopto und werden eingebettet.
 
-00:01:56.896 --> 00:02:05.097
+00:01:39.972 --> 00:01:46.349
 In beiden Fällen sorgen Untertitel oder ein Transkript dafür, dass alle Studierenden folgen können.
 
-00:02:05.097 --> 00:02:12.634
+00:01:46.349 --> 00:01:52.210
 Prüfen Sie die Videos einmal in der Ansicht als Teilnehmerin, bevor Sie den Kurs freigeben.
 
-00:02:12.634 --> 00:02:16.196
+00:01:52.210 --> 00:01:54.980
 Weiter geht es im Bereich Folien erstellen.

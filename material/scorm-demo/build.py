@@ -12,7 +12,7 @@ Ergebnis:
 Prinzip „Vorlage“: Inhalte sind reine Daten (inhalt.py). Layout (styles.css), Bedienung (app.js) und
 SCORM-Anbindung (scorm.js) liegen einmal in vorlage/ – jedes Paket sieht dadurch gleich aus.
 """
-import ast, html, json, random, re, shutil, subprocess, sys, zipfile
+import ast, html, json, os, random, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
@@ -88,16 +88,36 @@ def bilder():
         subprocess.run(["pdftocairo", "-svg", tex.with_suffix(".pdf").name, tex.with_suffix(".svg").name], cwd=g, check=True)
         for ext in (".aux", ".log", ".pdf"):
             tex.with_suffix(ext).unlink(missing_ok=True)
-    # kurze Animation als Video-Beispiel (ffmpeg, ohne Fremdmaterial)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=white:s=960x400:d=6:r=25", "-vf",
+    # kurze vertonte Animation als Video-Beispiel (ffmpeg + Piper-Stimme aus nuggets/tools/voices, ohne Fremdmaterial)
+    m = HIER / "medien"
+    stimme = HIER.parent.parent / "nuggets" / "tools" / "voices" / "de-kerstin-low.onnx"
+    text = ("Der Stab wird mit einer wachsenden Zugkraft F belastet. Die Normalspannung Sigma gleich N durch A "
+            "steigt dabei linear mit, hier von zwanzig auf zweihundert Megapascal.")
+    subprocess.run([sys.executable, "-m", "piper", "-m", str(stimme), "-f", str(m / "ton.wav")],
+                   input=text.encode("utf-8"), check=True, capture_output=True,
+                   env={**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONUTF8": "1"})
+    ton = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(m / "ton.wav")], capture_output=True, text=True, check=True).stdout)
+    d = round(ton + 1.0, 1)                # Bild läuft bis kurz nach dem Ende des Sprechtexts
+    k = 180 / d                            # Spannung von 20 auf 200 MPa über die ganze Dauer
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=c=white:s=960x400:d={d}:r=25",
+        "-i", str(m / "ton.wav"), "-vf",
         "drawbox=x=180:y=170:w=520:h=60:color=0x9fa6ad:t=fill,"
         "drawbox=x=150:y=120:w=30:h=160:color=0x5f5f64:t=fill,"
-        "drawtext=fontfile='C\:/Windows/Fonts/segoeuib.ttf':text='→ F':x=705+t*20:y=178:fontsize=40+t*6:fontcolor=0xc0392b,"
-        "drawtext=fontfile='C\:/Windows/Fonts/segoeui.ttf':text='σ = N/A = %{eif\:20+t*30\:d} MPa':x=330:y=290:fontsize=40:fontcolor=0x22742e",
-        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(HIER / "medien" / "zugstab.mp4")], check=True)
+        # Segoe UI Symbol enthält den Pfeil (Segoe UI Bold zeigt dafür ein Ersatzkästchen)
+        f"drawtext=fontfile='C\:/Windows/Fonts/seguisym.ttf':text='→ F':x=705+t*{90 / d:.2f}:y=178:"
+        f"fontsize=40+t*{30 / d:.2f}:fontcolor=0xc0392b,"
+        f"drawtext=fontfile='C\:/Windows/Fonts/segoeui.ttf':text='σ = N/A = %{{eif\:20+t*{k:.4f}\:d}} MPa':"
+        "x=330:y=290:fontsize=40:fontcolor=0x22742e",
+        "-af", "adelay=400|400,apad", "-t", str(d),
+        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "64k", "-ac", "1",
+        "-movflags", "+faststart", str(m / "zugstab.mp4")], check=True)
+    (m / "ton.wav").unlink()
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     if "--bilder" in sys.argv:
         (HIER / "medien").mkdir(exist_ok=True)
         bilder()

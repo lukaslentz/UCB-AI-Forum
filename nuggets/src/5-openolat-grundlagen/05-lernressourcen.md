@@ -67,7 +67,7 @@ Besonders praktisch ist der Fragenpool, ein eigener Bereich neben dem Autorenber
 <!-- klick: 5-openolat-grundlagen/05-test-einbinden -->
 
 <!--
-So binden Sie einen vorhandenen Test ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ Test ein. Zweitens: Öffnen Sie den Reiter Test-Konfiguration. Drittens: Klicken Sie bei der Test-Lernressource auf Auswählen. Viertens: Wählen Sie unter Meine Einträge Ihren Test aus. Prüfen Sie danach die Kursvorschau und publizieren Sie.
+So binden Sie einen vorhandenen Test ein. Erstens: Klicken Sie im Kurseditor auf Kursbausteine einfügen, wählen Sie im Dialog den Typ Test und fügen Sie den Baustein ein. Zweitens: Öffnen Sie den Reiter Test-Konfiguration. Drittens: Klicken Sie bei der Test-Lernressource auf Auswählen. Viertens: Unter Meine Einträge finden Sie Ihren eigenen Test. Die Auswahl, die Kursvorschau und das Publizieren zeigt das Video nicht mehr.
 -->
 
 ---

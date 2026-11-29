@@ -1,10 +1,10 @@
 {
  "video": "05-chatbot-vs-agent.mp4",
- "hash": "e9e2c44073b0",
+ "hash": "126807be2a6b",
  "titel": "Vom Chatbot zum Agenten",
  "beschreibung": "Was KI-Agenten von Chatbots unterscheidet: Werkzeuge, eigene Arbeitsschritte, Berechtigungen.",
  "folien": 5,
- "dauer": 162.72322,
+ "dauer": 137.28322,
  "skript": [
   "Willkommen zu diesem Nugget. Bisher haben wir vor allem über Chatbots gesprochen: Sie stellen eine Frage, die KI antwortet. Inzwischen gibt es aber auch KI-Agenten. Sie können selbstständig mehrere Arbeitsschritte ausführen, zum Beispiel Dateien bearbeiten oder Programme starten. In diesem Nugget erfahren Sie, wie Agenten arbeiten und worauf Sie dabei achten sollten.",
   "Ein Chatbot beantwortet Ihre Frage mit Text. Was Sie damit machen, liegt bei Ihnen. Ein Agent dagegen kann Werkzeuge benutzen. Er liest und schreibt Dateien, sucht im Web oder startet Programme. So erledigt er eine Aufgabe über mehrere Schritte. Wichtig: Im Kern steckt dasselbe Sprachmodell. Das Modell schlägt einen Werkzeugaufruf vor, die Software führt ihn aus und gibt das Ergebnis an das Modell zurück.",

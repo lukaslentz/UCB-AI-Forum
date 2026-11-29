@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:02.156
+So binden Sie das Paket ein.
+
+00:00:03.056 --> 00:00:03.559
+Erstens:
+
+00:00:03.559 --> 00:00:08.400
+Fügen Sie im Kurseditor einen Kursbaustein vom Typ SCORM eins Punkt zwei ein.
+
+00:00:14.166 --> 00:00:14.751
+Zweitens:
+
+00:00:14.751 --> 00:00:22.358
+Wählen Sie im Reiter Lerninhalt Auswählen oder importieren, dann Datei importieren, und laden Sie die ZIP-Datei hoch.
+
+00:00:40.456 --> 00:00:41.021
+Drittens:
+
+00:00:41.021 --> 00:00:47.112
+Stellen Sie unter Bewertung Score übertragen ein, hier fünf Punkte maximal und bestanden ab vier.
+
+00:00:51.486 --> 00:00:52.008
+Viertens:
+
+00:00:52.008 --> 00:00:57.342
+Publizieren Sie den Kurs und gehen Sie mit Weiter durch die ersten Schritte des Assistenten.
+
+00:01:02.236 --> 00:01:05.116
+Anschließend wählen Sie beim Katalogeintrag Nein.
+
+00:01:10.936 --> 00:01:17.128
+Zum Schluss klicken Sie auf Fertigstellen, und OpenOLAT bestätigt, dass die Änderungen publiziert sind.

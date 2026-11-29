@@ -1,100 +1,100 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.878
+00:00:00.500 --> 00:00:02.339
 Willkommen zu diesem Nugget.
 
-00:00:02.878 --> 00:00:08.314
+00:00:02.339 --> 00:00:06.541
 In den nächsten Minuten klären wir eine ganz grundlegende Frage:
 
-00:00:08.314 --> 00:00:11.117
+00:00:06.541 --> 00:00:08.708
 Was ist eigentlich generative KI?
 
-00:00:11.117 --> 00:00:20.120
+00:00:08.708 --> 00:00:15.669
 Sie erfahren, was diese Systeme können, wie sie im Kern funktionieren und was das für Ihre Lehre bedeutet.
 
-00:00:20.120 --> 00:00:24.027
+00:00:15.669 --> 00:00:18.690
 Sie brauchen dafür kein technisches Vorwissen.
 
-00:00:24.027 --> 00:00:32.096
+00:00:18.690 --> 00:00:24.928
 Am Ende sehen Sie ein kurzes Beispiel und nehmen einen Merksatz mit, der Ihnen im Alltag hilft.
 
-00:00:33.196 --> 00:00:41.177
+00:00:26.028 --> 00:00:32.624
 Bisherige KI-Systeme haben vor allem erkannt und sortiert, etwa ein Spamfilter, der entscheidet:
 
-00:00:41.177 --> 00:00:42.840
+00:00:32.624 --> 00:00:33.998
 Spam oder kein Spam.
 
-00:00:42.840 --> 00:00:50.738
+00:00:33.998 --> 00:00:40.525
 Generative KI dagegen erzeugt neue Inhalte, also Texte, Bilder, Programmcode oder sogar Videos.
 
-00:00:50.738 --> 00:00:53.315
+00:00:40.525 --> 00:00:42.655
 Für Sie als Lehrende heißt das:
 
-00:00:53.315 --> 00:01:02.128
+00:00:42.655 --> 00:00:49.938
 Studierende können solche Werkzeuge jederzeit nutzen, und Sie selbst können damit Materialien vorbereiten.
 
-00:01:02.128 --> 00:01:09.610
+00:00:49.938 --> 00:00:56.122
 Genau diese Fähigkeit macht sie für die Lehre so interessant, aber auch so herausfordernd.
 
-00:01:10.710 --> 00:01:16.410
+00:00:57.222 --> 00:01:01.220
 Im Kern ist ein Sprachmodell eine sehr gute Vorhersagemaschine.
 
-00:01:16.410 --> 00:01:22.291
+00:01:01.220 --> 00:01:05.345
 Es sagt immer wieder das wahrscheinlich nächste Wortstück voraus.
 
-00:01:22.291 --> 00:01:26.725
+00:01:05.345 --> 00:01:08.454
 Dafür wurde es mit riesigen Textmengen trainiert.
 
-00:01:26.725 --> 00:01:27.811
+00:01:08.454 --> 00:01:09.216
 Wichtig ist:
 
-00:01:27.811 --> 00:01:34.325
+00:01:09.216 --> 00:01:13.785
 Es schlägt nicht in einer Datenbank nach, sondern nutzt gelernte Muster.
 
-00:01:34.325 --> 00:01:43.554
+00:01:13.785 --> 00:01:20.258
 Deshalb klingen die Antworten fast immer flüssig und überzeugend, sind aber nicht automatisch richtig.
 
-00:01:44.654 --> 00:01:47.269
+00:01:21.358 --> 00:01:23.473
 Schauen wir uns ein Beispiel an.
 
-00:01:47.269 --> 00:01:47.923
+00:01:23.473 --> 00:01:24.002
 Erstens:
 
-00:01:47.923 --> 00:01:53.563
+00:01:24.002 --> 00:01:28.563
 Sie geben eine Anweisung ein, einen sogenannten Prompt, zum Beispiel:
 
-00:01:53.563 --> 00:01:58.385
+00:01:28.563 --> 00:01:32.462
 Erkläre das Ohmsche Gesetz für Erstsemester in drei Sätzen.
 
-00:01:58.385 --> 00:01:59.120
+00:01:32.462 --> 00:01:33.057
 Zweitens:
 
-00:01:59.120 --> 00:02:01.981
+00:01:33.057 --> 00:01:35.371
 Das System formuliert eine Antwort.
 
-00:02:01.981 --> 00:02:05.659
+00:01:35.371 --> 00:01:38.345
 Drittens, und das ist der wichtigste Schritt:
 
-00:02:05.659 --> 00:02:07.620
+00:01:38.345 --> 00:01:39.931
 Sie prüfen das Ergebnis.
 
-00:02:07.620 --> 00:02:13.178
+00:01:39.931 --> 00:01:44.426
 Ist es fachlich korrekt, und passt es zum Niveau Ihrer Studierenden?
 
-00:02:14.278 --> 00:02:15.364
+00:01:45.526 --> 00:01:46.443
 Zum Mitnehmen:
 
-00:02:15.364 --> 00:02:20.794
+00:01:46.443 --> 00:01:51.030
 Generative KI ist ein Formulierungs-Profi, aber kein Wahrheits-Garant.
 
-00:02:20.794 --> 00:02:27.077
+00:01:51.030 --> 00:01:56.338
 Sie liefert hervorragende Entwürfe, die fachliche Verantwortung bleibt bei Ihnen.
 
-00:02:27.077 --> 00:02:36.385
+00:01:56.338 --> 00:02:04.201
 Prüfen Sie deshalb jede Antwort, bevor Sie sie in Ihrer Lehre verwenden, besonders bei Zahlen, Namen und Quellenangaben.
 
-00:02:36.385 --> 00:02:40.884
+00:02:04.201 --> 00:02:08.002
 Im nächsten Nugget probieren wir das gleich praktisch aus:
 
-00:02:40.884 --> 00:02:43.444
+00:02:08.002 --> 00:02:10.164
 Erste Schritte mit einem Chatbot.

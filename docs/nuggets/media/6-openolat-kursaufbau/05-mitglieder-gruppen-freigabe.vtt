@@ -1,91 +1,97 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:05.707
+00:00:00.500 --> 00:00:04.733
 Willkommen zum fünften und letzten Nugget im Bereich OpenOLAT-Kursaufbau.
 
-00:00:05.707 --> 00:00:09.344
+00:00:04.733 --> 00:00:07.690
 Ihr Kurs steht, nun sollen die Studierenden hinein.
 
-00:00:09.344 --> 00:00:23.252
+00:00:07.690 --> 00:00:18.996
 Sie erfahren, welche Rollen es gibt, wann sich Gruppen lohnen, wie Sie den Zugang über ein Angebot einrichten und warum Sie den Kurs vor der Freigabe unbedingt mit einem Testkonto prüfen sollten.
 
-00:00:24.352 --> 00:00:27.960
+00:00:20.096 --> 00:00:23.362
 In der Mitgliederverwaltung sehen Sie drei Rollen.
 
-00:00:27.960 --> 00:00:34.237
+00:00:23.362 --> 00:00:29.045
 Besitzerinnen und Besitzer bearbeiten den Kurs, das sind in der Regel Sie als Lehrende.
 
-00:00:34.237 --> 00:00:41.164
+00:00:29.045 --> 00:00:35.316
 Betreuerinnen und Betreuer, auch Coaches genannt, sind zum Beispiel Ihre Tutorinnen und Tutoren.
 
-00:00:41.164 --> 00:00:44.988
+00:00:35.316 --> 00:00:38.779
 Sie bewerten Abgaben, ändern aber nicht die Struktur.
 
-00:00:44.988 --> 00:00:47.513
+00:00:38.779 --> 00:00:41.065
 Teilnehmende sind die Studierenden.
 
-00:00:47.513 --> 00:00:51.337
+00:00:41.065 --> 00:00:44.527
 Gruppen lohnen sich für Tutorien und Gruppenaufgaben.
 
-00:00:51.337 --> 00:00:54.440
+00:00:44.527 --> 00:00:47.336
 Tragen Sie dort die jeweiligen Coaches ein.
 
-00:00:55.540 --> 00:01:02.250
+00:00:48.436 --> 00:00:53.997
 Damit Studierende in den Kurs kommen, richten Sie in den Einstellungen ein Angebot ein.
 
-00:01:02.250 --> 00:01:08.960
+00:00:53.997 --> 00:00:59.557
 Häufig nutzen Sie dafür einen Zugangscode, den Sie in der ersten Sitzung bekannt geben.
 
-00:01:08.960 --> 00:01:12.971
+00:00:59.557 --> 00:01:02.881
 Für offene Kurse gibt es das Angebot Frei verfügbar.
 
-00:01:12.971 --> 00:01:21.069
+00:01:02.881 --> 00:01:09.592
 Feste Listen tragen Sie dagegen ohne Angebot direkt in der Mitgliederverwaltung ein oder importieren sie.
 
-00:01:21.069 --> 00:01:21.686
+00:01:09.592 --> 00:01:10.103
 Wichtig:
 
-00:01:21.686 --> 00:01:27.856
+00:01:10.103 --> 00:01:15.216
 Erst publizieren, dann freigeben, sonst sehen Studierende Ihre Änderungen nicht.
 
-00:01:28.756 --> 00:01:30.004
+00:01:16.116 --> 00:01:17.348
 So gehen Sie vor.
 
-00:01:30.904 --> 00:01:31.449
+00:01:18.248 --> 00:01:18.724
 Erstens:
 
-00:01:31.449 --> 00:01:36.904
+00:01:18.724 --> 00:01:23.480
 Öffnen Sie in der Administration die Einstellungen und dort den Reiter Freigabe.
 
-00:01:43.964 --> 00:01:44.627
+00:01:31.008 --> 00:01:31.555
 Zweitens:
 
-00:01:44.627 --> 00:01:57.148
+00:01:31.555 --> 00:01:41.896
 Stellen Sie den Zugang für Teilnehmerinnen und Teilnehmer auf buchbare und offene Angebote, speichern Sie und fügen Sie ein Angebot hinzu, zum Beispiel einen Zugangscode.
 
-00:01:58.048 --> 00:01:58.621
+00:01:41.896 --> 00:01:47.310
+Unser Demokurs bleibt privat, deshalb zeigt das Video nur, wo diese Einstellungen liegen.
+
+00:01:48.210 --> 00:01:48.725
 Drittens:
 
-00:01:58.621 --> 00:02:02.628
-Setzen Sie oben den Status von Vorbereitung auf Veröffentlicht.
+00:01:48.725 --> 00:01:53.073
+Oben im Menü Status setzen Sie den Kurs von Vorbereitung auf Veröffentlicht.
 
-00:02:02.628 --> 00:02:08.926
+00:01:53.073 --> 00:01:57.021
+Auch das deuten wir hier nur an, der Demokurs bleibt in Vorbereitung.
+
+00:01:57.021 --> 00:02:02.686
 Melden Sie sich danach mit einem Testkonto an und klicken Sie den Kurs aus Studierendensicht durch.
 
-00:02:10.026 --> 00:02:11.061
+00:02:03.786 --> 00:02:04.704
 Zum Mitnehmen:
 
-00:02:11.061 --> 00:02:13.353
+00:02:04.704 --> 00:02:06.736
 Publizieren, freigeben, prüfen.
 
-00:02:13.353 --> 00:02:20.526
+00:02:06.736 --> 00:02:13.095
 Klicken Sie Ihren Kurs einmal mit den Augen Ihrer Studierenden durch, bevor das Semester startet.
 
-00:02:20.526 --> 00:02:25.627
+00:02:13.095 --> 00:02:17.619
 So finden Sie fehlende Freischaltungen und unklare Titel rechtzeitig.
 
-00:02:25.627 --> 00:02:28.511
+00:02:17.619 --> 00:02:20.176
 Damit ist der Kursaufbau abgeschlossen.
 
-00:02:28.511 --> 00:02:34.870
+00:02:20.176 --> 00:02:25.814
 Wenn Sie tiefer einsteigen möchten, geht es im Bereich Fortgeschrittene Themen weiter.

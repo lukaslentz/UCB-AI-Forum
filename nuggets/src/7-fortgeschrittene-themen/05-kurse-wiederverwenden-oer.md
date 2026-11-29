@@ -54,7 +54,7 @@ Es gibt zwei Wege. Kopieren nutzen Sie für das nächste Semester. Inhalte und S
 <!-- klick: 7-fortgeschrittene-themen/05-kurs-kopieren -->
 
 <!--
-So gehen Sie vor. Erstens: Öffnen Sie im Kurs das Menü Administration. Zweitens: Mit Inhalt exportieren laden Sie eine Archivdatei herunter. Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken. Drittens: Mit Kopieren legen Sie eine Kopie für das nächste Semester an. Viertens: Vergeben Sie einen neuen Titel mit dem passenden Semester und bestätigen Sie mit Kopieren.
+So gehen Sie vor. Erstens: Öffnen Sie im Kurs das Menü Administration. Zweitens: Mit Inhalt exportieren laden Sie eine Archivdatei herunter. Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken. Drittens: Mit Kopieren legen Sie eine Kopie für das nächste Semester an. Viertens: Vergeben Sie einen neuen Titel mit dem passenden Semester und bestätigen Sie mit Kopieren; im Demokurs brechen wir hier ab.
 -->
 
 ---

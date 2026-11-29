@@ -1,106 +1,106 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.396
+00:00:00.500 --> 00:00:02.270
 Willkommen zu diesem Nugget.
 
-00:00:02.396 --> 00:00:04.901
+00:00:02.270 --> 00:00:04.610
 Vielleicht haben Sie es schon erlebt:
 
-00:00:04.901 --> 00:00:11.266
+00:00:04.610 --> 00:00:10.553
 In einem langen Chat ignoriert die KI plötzlich eine Vorgabe, die Sie am Anfang gemacht haben.
 
-00:00:11.266 --> 00:00:13.433
+00:00:10.553 --> 00:00:12.577
 Das hat einen technischen Grund.
 
-00:00:13.433 --> 00:00:21.762
+00:00:12.577 --> 00:00:20.354
 In diesem Nugget erfahren Sie, was ein Token ist, was das Kontextfenster bedeutet und wie Sie im Alltag klug damit umgehen.
 
-00:00:22.862 --> 00:00:28.201
+00:00:21.454 --> 00:00:25.563
 Ein Sprachmodell zerlegt jeden Text zunächst in sogenannte Token.
 
-00:00:28.201 --> 00:00:29.843
+00:00:25.563 --> 00:00:26.827
 Das sind Wortstücke.
 
-00:00:29.843 --> 00:00:33.950
+00:00:26.827 --> 00:00:29.987
 Häufige, kurze Wörter sind oft ein einziges Token.
 
-00:00:33.950 --> 00:00:41.835
+00:00:29.987 --> 00:00:36.055
 Lange oder seltene Wörter werden in mehrere Teile zerlegt, wie hier das Wort Hochschullehrenden.
 
-00:00:41.835 --> 00:00:51.938
+00:00:36.055 --> 00:00:43.830
 Weil die meisten Modelle überwiegend mit englischen Texten trainiert wurden, braucht deutscher Text meist etwas mehr Token.
 
-00:00:51.938 --> 00:00:58.344
+00:00:43.830 --> 00:00:48.760
 Wichtig ist das, weil sowohl Kosten als auch Grenzen in Token gemessen werden.
 
-00:00:59.444 --> 00:01:04.938
+00:00:49.860 --> 00:00:54.189
 Das Kontextfenster ist so etwas wie der Arbeitsspeicher des Modells.
 
-00:01:04.938 --> 00:01:08.413
+00:00:54.189 --> 00:00:56.927
 Hinein gehört alles, was im Gespräch steht:
 
-00:01:08.413 --> 00:01:15.927
+00:00:56.927 --> 00:01:02.847
 Ihre Fragen, die Antworten, hochgeladene Dokumente und Vorgaben des Anbieters im Hintergrund.
 
-00:01:15.927 --> 00:01:17.947
+00:01:02.847 --> 00:01:04.439
 Das Fenster ist begrenzt.
 
-00:01:17.947 --> 00:01:25.057
+00:01:04.439 --> 00:01:10.041
 Wird es voll, fallen ältere Teile heraus oder werden zusammengefasst, je nach Anwendung.
 
-00:01:25.057 --> 00:01:29.986
+00:01:10.041 --> 00:01:13.925
 Auch in sehr langen Texten werden Details leichter übersehen.
 
-00:01:29.986 --> 00:01:39.278
+00:01:13.925 --> 00:01:21.246
 Einen neuen Chat beginnt das Modell grundsätzlich ohne Erinnerung, außer eine Gedächtnisfunktion ist eingeschaltet.
 
-00:01:40.378 --> 00:01:42.091
+00:01:22.346 --> 00:01:23.794
 Ein typisches Beispiel.
 
-00:01:42.091 --> 00:01:42.687
+00:01:23.794 --> 00:01:24.297
 Erstens:
 
-00:01:42.687 --> 00:01:50.507
+00:01:24.297 --> 00:01:30.905
 Zu Beginn legen Sie fest, dass alle Aufgaben auf Bachelorniveau und ohne Lösungen erstellt werden sollen.
 
-00:01:50.507 --> 00:01:51.177
+00:01:30.905 --> 00:01:31.472
 Zweitens:
 
-00:01:51.177 --> 00:01:58.103
+00:01:31.472 --> 00:01:37.325
 Nach vielen Runden und einem langen hochgeladenen Skript tauchen plötzlich doch Lösungen auf.
 
-00:01:58.103 --> 00:02:00.784
+00:01:37.325 --> 00:01:39.591
 Die frühe Vorgabe ist untergegangen.
 
-00:02:00.784 --> 00:02:02.423
+00:01:39.591 --> 00:01:40.975
 Drittens, die Abhilfe:
 
-00:02:02.423 --> 00:02:04.955
+00:01:40.975 --> 00:01:43.115
 Wiederholen Sie wichtige Vorgaben.
 
-00:02:04.955 --> 00:02:11.285
+00:01:43.115 --> 00:01:48.465
 Oder lassen Sie sich den Stand zusammenfassen und starten Sie damit einen neuen Chat.
 
-00:02:11.285 --> 00:02:14.562
+00:01:48.465 --> 00:01:51.234
 Ein Thema pro Chat ist eine gute Faustregel.
 
-00:02:15.662 --> 00:02:16.696
+00:01:52.334 --> 00:01:53.195
 Zum Mitnehmen:
 
-00:02:16.696 --> 00:02:22.823
+00:01:53.195 --> 00:01:58.302
 Von Ihrem Gespräch sieht das Modell nur, was gerade in seinem Kontextfenster steht.
 
-00:02:22.823 --> 00:02:25.924
+00:01:58.302 --> 00:02:00.886
 Was dort nicht mehr steht, kennt es nicht.
 
-00:02:25.924 --> 00:02:26.884
+00:02:00.886 --> 00:02:01.686
 Deshalb gilt:
 
-00:02:26.884 --> 00:02:36.555
+00:02:01.686 --> 00:02:09.746
 ein Thema pro Chat, wichtige Vorgaben bei Bedarf wiederholen und bei langen Arbeiten lieber mit einer Zusammenfassung neu beginnen.
 
-00:02:36.555 --> 00:02:42.240
+00:02:09.746 --> 00:02:14.484
 Im nächsten Nugget geht es um ein Phänomen, das Sie unbedingt kennen sollten:
 
-00:02:42.240 --> 00:02:47.260
+00:02:14.484 --> 00:02:18.668
 Halluzinationen, also überzeugend klingende, aber falsche Antworten.

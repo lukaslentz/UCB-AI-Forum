@@ -1,115 +1,115 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.676
+00:00:00.500 --> 00:00:02.315
 Willkommen zu diesem Nugget.
 
-00:00:02.676 --> 00:00:07.027
+00:00:02.315 --> 00:00:05.946
 Claude Code ist installiert, jetzt geht es ans Arbeiten.
 
-00:00:07.027 --> 00:00:10.679
+00:00:05.946 --> 00:00:08.993
 Ein Agent unterscheidet sich von einem Chatbot:
 
-00:00:10.679 --> 00:00:17.206
+00:00:08.993 --> 00:00:14.439
 Er liest Dateien, legt neue an und prüft sein eigenes Ergebnis, Schritt für Schritt.
 
-00:00:17.206 --> 00:00:28.706
+00:00:14.439 --> 00:00:24.034
 Sie erfahren, wie Sie ihm eine Aufgabe übertragen, wie Sie seinen Plan kontrollieren und wie Sie ihm dauerhafte Spielregeln für Ihre Lehre mitgeben.
 
-00:00:29.806 --> 00:00:33.312
+00:00:25.134 --> 00:00:28.034
 Agentisches Arbeiten folgt drei Schritten.
 
-00:00:33.312 --> 00:00:33.980
+00:00:28.034 --> 00:00:28.586
 Erstens:
 
-00:00:33.980 --> 00:00:39.407
+00:00:28.586 --> 00:00:33.074
 Beschreiben Sie das Ziel, also was am Ende im Ordner liegen soll.
 
-00:00:39.407 --> 00:00:40.158
+00:00:33.074 --> 00:00:33.695
 Zweitens:
 
-00:00:40.158 --> 00:00:41.828
+00:00:33.695 --> 00:00:35.076
 Prüfen Sie den Plan.
 
-00:00:41.828 --> 00:00:49.676
+00:00:35.076 --> 00:00:41.566
 Drücken Sie vor dem Absenden Shift und Tab so oft, bis unten der Planungsmodus angezeigt wird.
 
-00:00:49.676 --> 00:00:52.849
+00:00:41.566 --> 00:00:44.189
 Dann zeigt der Agent erst seinen Plan.
 
-00:00:52.849 --> 00:01:02.032
+00:00:44.189 --> 00:00:51.784
 Wählen Sie bei der Freigabe die Option, Änderungen einzeln zu bestätigen, auf Englisch manually approve edits.
 
-00:01:02.032 --> 00:01:05.455
+00:00:51.784 --> 00:00:54.614
 Sonst arbeitet er ohne weitere Nachfrage.
 
-00:01:05.455 --> 00:01:06.206
+00:00:54.614 --> 00:00:55.236
 Drittens:
 
-00:01:06.206 --> 00:01:08.962
+00:00:55.236 --> 00:00:57.514
 Prüfen Sie das Ergebnis fachlich.
 
-00:01:08.962 --> 00:01:12.802
+00:00:57.514 --> 00:01:00.690
 Mit der Escape-Taste brechen Sie jederzeit ab.
 
-00:01:13.902 --> 00:01:15.831
+00:01:01.790 --> 00:01:03.480
 Ein Beispiel aus der Lehre.
 
-00:01:15.831 --> 00:01:27.119
+00:01:03.480 --> 00:01:13.367
 Legen Sie zuerst Ihre Vorlesungsnotizen als Datei notizen Punkt M D in den Übungsordner, oder lassen Sie den Agenten eine solche Datei zu einem Thema anlegen.
 
-00:01:27.119 --> 00:01:36.908
+00:01:13.367 --> 00:01:21.941
 Sie bitten den Agenten, daraus ein Übungsblatt mit fünf Aufgaben steigender Schwierigkeit zu erstellen, dazu eine getrennte Musterlösung.
 
-00:01:36.908 --> 00:01:40.837
+00:01:21.941 --> 00:01:25.383
 Außerdem soll er jede Lösung nachrechnen und berichten.
 
-00:01:40.837 --> 00:01:47.267
+00:01:25.383 --> 00:01:31.015
 Der Agent liest die Notizen, plant, schreibt beide Dateien und fragt jeweils um Erlaubnis.
 
-00:01:47.267 --> 00:01:49.482
+00:01:31.015 --> 00:01:32.955
 Auch wenn er nachgerechnet hat:
 
-00:01:49.482 --> 00:01:52.840
+00:01:32.955 --> 00:01:35.896
 Lesen Sie Aufgaben und Lösungen fachlich gegen.
 
-00:01:53.940 --> 00:02:01.029
+00:01:36.996 --> 00:01:42.536
 Damit Sie nicht jedes Mal alles neu erklären müssen, gibt es die Datei Claude Punkt M D.
 
-00:02:01.029 --> 00:02:06.427
+00:01:42.536 --> 00:01:46.754
 Tippen Sie Schrägstrich init, dann legt Claude Code diese Datei an.
 
-00:02:06.427 --> 00:02:09.327
+00:01:46.754 --> 00:01:49.020
 Ergänzen Sie darin Ihre Spielregeln.
 
-00:02:09.327 --> 00:02:14.966
+00:01:49.020 --> 00:01:53.427
 Am einfachsten bitten Sie Claude Code direkt darum, etwa mit dem Satz:
 
-00:02:14.966 --> 00:02:18.511
+00:01:53.427 --> 00:01:56.197
 Füge in Claude Punkt M D diese Regeln hinzu.
 
-00:02:18.511 --> 00:02:27.694
+00:01:56.197 --> 00:02:03.373
 Typische Regeln sind Sprache und Anrede, Zielgruppe, Formelschreibweise oder dass jede Aufgabe ein Lernziel nennt.
 
-00:02:27.694 --> 00:02:33.656
+00:02:03.373 --> 00:02:08.032
 Der Agent berücksichtigt diese Hinweise in jeder Sitzung in diesem Ordner.
 
-00:02:33.656 --> 00:02:38.892
+00:02:08.032 --> 00:02:12.124
 So wird aus einem allgemeinen Agenten Ihr persönlicher Assistent.
 
-00:02:39.992 --> 00:02:41.067
+00:02:13.224 --> 00:02:14.105
 Zum Mitnehmen:
 
-00:02:41.067 --> 00:02:44.293
+00:02:14.105 --> 00:02:16.747
 Beim Chatbot fragen Sie, und er antwortet.
 
-00:02:44.293 --> 00:02:51.282
+00:02:16.747 --> 00:02:22.472
 Beim Agenten beschreiben Sie das Ziel, er erledigt die Arbeit, und Sie prüfen das Ergebnis.
 
-00:02:51.282 --> 00:02:55.199
+00:02:22.472 --> 00:02:25.681
 Die fachliche Verantwortung bleibt immer bei Ihnen.
 
-00:02:55.199 --> 00:03:01.267
+00:02:25.681 --> 00:02:30.651
 Im nächsten Nugget geht es um eine Frage, die bei sensiblen Daten wichtig wird:
 
-00:03:01.267 --> 00:03:03.878
+00:02:30.651 --> 00:02:32.790
 Lokale Modelle für sensible Daten.

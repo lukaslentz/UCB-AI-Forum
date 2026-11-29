@@ -67,7 +67,7 @@ Der wichtigste Trick ist die Trennung von Inhalt und Layout. Für jedes Modul sc
 <!-- klick: 8-scorm-und-video/01-scorm-importieren -->
 
 <!--
-So binden Sie das Paket ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ SCORM eins Punkt zwei ein. Zweitens: Wählen Sie im Reiter Lerninhalt Auswählen oder importieren, dann Datei importieren, und laden Sie die ZIP-Datei hoch. Drittens: Stellen Sie unter Bewertung Score übertragen ein, hier fünf Punkte maximal und bestanden ab vier. Viertens: Publizieren Sie den Kurs, hier ohne Katalogeintrag.
+So binden Sie das Paket ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ SCORM eins Punkt zwei ein. Zweitens: Wählen Sie im Reiter Lerninhalt Auswählen oder importieren, dann Datei importieren, und laden Sie die ZIP-Datei hoch. Drittens: Stellen Sie unter Bewertung Score übertragen ein, hier fünf Punkte maximal und bestanden ab vier. Viertens: Publizieren Sie den Kurs und gehen Sie mit Weiter durch die ersten Schritte des Assistenten. Anschließend wählen Sie beim Katalogeintrag Nein. Zum Schluss klicken Sie auf Fertigstellen, und OpenOLAT bestätigt, dass die Änderungen publiziert sind.
 -->
 
 ---

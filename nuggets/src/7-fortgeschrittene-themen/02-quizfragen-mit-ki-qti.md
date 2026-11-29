@@ -58,7 +58,7 @@ Jetzt kommt der wichtigste Schritt. Prüfen Sie jede einzelne Frage. Ist die ric
 <!-- klick: 7-fortgeschrittene-themen/02-fragenpool -->
 
 <!--
-So kommen die Fragen nach OpenOLAT. Erstens: Öffnen Sie den Fragenpool und dort Meine Fragen. Zweitens: Unter Import laden Sie eine gepackte Archivdatei im Austauschformat QTI hoch oder nutzen den Excelimport per Kopieren und Einfügen. Lassen Sie die KI die Fragen gleich als Tabelle nach dieser Vorlage ausgeben. Drittens: Bei wenigen Fragen klicken Sie auf Frage erstellen, vergeben einen Titel und wählen den Fragetyp. Viertens: OpenOLAT bietet zudem KI Frage in einer Testphase. Sie erzeugt Vorschläge aus Ihrem eigenen Text, die Sie immer fachlich prüfen.
+So kommen die Fragen nach OpenOLAT. Erstens: Öffnen Sie den Fragenpool und dort Meine Fragen. Zweitens: Unter Import laden Sie eine gepackte Archivdatei im Austauschformat QTI hoch oder nutzen den Excelimport per Kopieren und Einfügen. Lassen Sie die KI die Fragen gleich im passenden Tabellenformat ausgeben. Drittens: Bei wenigen Fragen klicken Sie auf Frage erstellen, vergeben einen Titel und wählen den Fragetyp. Viertens: OpenOLAT bietet zudem KI Frage in einer Testphase. Sie erzeugt Vorschläge aus Ihrem eigenen Text, die Sie immer fachlich prüfen.
 -->
 
 ---

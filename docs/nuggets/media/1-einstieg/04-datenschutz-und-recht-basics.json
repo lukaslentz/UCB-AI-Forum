@@ -1,10 +1,10 @@
 {
  "video": "04-datenschutz-und-recht-basics.mp4",
- "hash": "b36c43c7f2d3",
+ "hash": "6e4f6aefb339",
  "titel": "Was darf ich? Datenschutz und Recht in Kürze",
  "beschreibung": "Die wichtigsten Regeln zu Datenschutz, Urheberrecht und KI-Kompetenz für den Lehralltag.",
  "folien": 5,
- "dauer": 188.183203,
+ "dauer": 161.55322,
  "skript": [
   "Viele Lehrende fragen sich: Was darf ich mit KI eigentlich tun? In diesem Nugget erhalten Sie vier Grundregeln zu Datenschutz, Hochschulzugängen, Urheberrecht und KI-Kompetenz. Damit sind Sie für die ersten Schritte gut gerüstet. Bitte beachten Sie: Das ist keine Rechtsberatung. Maßgeblich sind immer die Leitlinien, Prüfungsordnungen und Datenschutzvorgaben Ihrer eigenen Hochschule.",
   "Die erste Regel lautet: Keine personenbezogenen Daten in KI-Dienste, die Ihre Hochschule nicht freigegeben hat. Dazu gehören Namen, Matrikelnummern, Noten und Texte von Studierenden, die Rückschlüsse auf Personen zulassen. Die zweite Regel: Nutzen Sie bevorzugt den Zugang Ihrer Hochschule. Dort ist der Datenschutz in der Regel vertraglich geregelt. Und verpflichten Sie Studierende nicht, private Konten bei kommerziellen Anbietern anzulegen.",

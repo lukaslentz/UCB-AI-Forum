@@ -41,7 +41,7 @@ Der Ablauf ist immer gleich. Sie öffnen den Kurseditor und fügen einen Kursbau
 <!-- klick: 5-openolat-grundlagen/04-baustein-einfuegen -->
 
 <!--
-Erstens: Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll, und klicken Sie auf Kursbausteine einfügen. Zweitens: Wählen Sie den Typ, hier eine Seite. Drittens: Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein und speichern Sie. Viertens: Im Reiter Seiteninhalt klicken Sie auf Seite editieren und gestalten dort den eigentlichen Inhalt.
+Erstens: Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll. Zweitens: Klicken Sie auf Kursbausteine einfügen und wählen Sie den Typ, hier eine Seite. Drittens: Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein und speichern Sie. Viertens: Im Reiter Seiteninhalt klicken Sie auf Seite editieren und gestalten dort den eigentlichen Inhalt.
 -->
 
 ---

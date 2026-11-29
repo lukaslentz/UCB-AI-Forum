@@ -13,7 +13,7 @@ auf Veranstaltungen, in denen KI eine Rolle spielt.
 | [Videos über Panopto](video-panopto.md) | Video hochladen, freigeben und per HTML-Seite in den Kurs einbetten |
 
 <figure class="klick-video">
-  <video controls preload="none" muted playsinline poster="../media/klick/5-openolat-grundlagen__01-hauptnavigation.png" src="../media/klick/5-openolat-grundlagen__01-hauptnavigation.mp4"></video>
+  <video controls preload="none" playsinline poster="../media/klick/5-openolat-grundlagen__01-hauptnavigation.png" src="../media/klick/vertont/5-openolat-grundlagen__01-hauptnavigation.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/klick/vertont/5-openolat-grundlagen__01-hauptnavigation.vtt"></video>
   <figcaption>Die Hauptnavigation: Kurse, Gruppen, Autorenbereich, persönliche Werkzeuge – Originalaufnahme in OpenOLAT 20.3 (olat.vcrp.de), Stand November 2026</figcaption>
 </figure>
 

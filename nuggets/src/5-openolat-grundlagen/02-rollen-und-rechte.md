@@ -67,7 +67,7 @@ Neben den Rollen im Kurs gibt es Rollen im gesamten System. Wichtig für Sie ist
 <!-- klick: 5-openolat-grundlagen/02-mitglied-hinzufuegen -->
 
 <!--
-So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer, und bestätigen Sie mit Fertigstellen. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
+So tragen Sie Personen ein. Erstens: Öffnen Sie im Kurs das Menü Administration und dort die Mitgliederverwaltung. Zweitens: Klicken Sie auf Mitglied hinzufügen. Drittens: Suchen Sie die Person über Vorname und Nachname oder die E-Mail-Adresse und wählen Sie sie aus. Viertens: Wählen Sie die passende Rolle, also Besitzerin oder Besitzer, Betreuerin oder Betreuer, Teilnehmerin oder Teilnehmer. Mit Weiter und Fertigstellen schließen Sie ab; im Demokurs brechen wir hier ab. Studierende kommen meist über ein Angebot in den Kurs, zum Beispiel mit Zugangscode.
 -->
 
 ---

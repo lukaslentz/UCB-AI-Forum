@@ -1,15 +1,15 @@
 {
  "video": "04-kurseditor-und-publizieren.mp4",
  "vtt": "04-kurseditor-und-publizieren.vtt",
- "dauer": 162.47322,
- "hash": "bfeb4dd98ba6",
+ "dauer": 133.66322,
+ "hash": "352ca8654f9f",
  "titel": "Kurseditor und Publizieren",
  "beschreibung": "Kursbausteine einfügen, konfigurieren, in der Vorschau prüfen und publizieren.",
  "folien": 5,
  "skript": [
   "In diesem Nugget lernen Sie den Kurseditor kennen. Dort bauen Sie Ihren Kurs aus einzelnen Kursbausteinen zusammen. Sie sehen, wie Sie einen Baustein einfügen und konfigurieren, wie Sie das Ergebnis in der Vorschau prüfen und warum der letzte Schritt, das Publizieren, so wichtig ist. Das ist das Handwerkszeug für jeden Kurs.",
   "Der Ablauf ist immer gleich. Sie öffnen den Kurseditor und fügen einen Kursbaustein ein, etwa eine Seite, einen Ordner, einen Test oder ein Forum. Dann vergeben Sie einen Titel und konfigurieren den Baustein. Danach prüfen Sie das Ergebnis in der Kursvorschau. Zum Schluss publizieren Sie. Diese fünf Schritte wiederholen sich bei jedem neuen Inhalt.",
-  "Erstens: Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll, und klicken Sie auf Kursbausteine einfügen. Zweitens: Wählen Sie den Typ, hier eine Seite. Drittens: Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein und speichern Sie. Viertens: Im Reiter Seiteninhalt klicken Sie auf Seite editieren und gestalten dort den eigentlichen Inhalt.",
+  "Erstens: Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll. Zweitens: Klicken Sie auf Kursbausteine einfügen und wählen Sie den Typ, hier eine Seite. Drittens: Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein und speichern Sie. Viertens: Im Reiter Seiteninhalt klicken Sie auf Seite editieren und gestalten dort den eigentlichen Inhalt.",
   "Die Kursvorschau zeigt den Kurs aus Sicht der Teilnehmenden. Prüfen Sie dort Reihenfolge, Titel und Termine. Ganz wichtig: Alles, was Sie im Editor ändern, ist für Studierende erst sichtbar, wenn Sie publizieren. Und Publizieren ist nicht dasselbe wie die Freigabe des Kurses. Die Freigabe regeln Sie über den Kursstatus Veröffentlicht und in den Einstellungen im Reiter Freigabe. Erst dann können Studierende den Kurs überhaupt betreten.",
   "Zum Mitnehmen: Was nicht publiziert ist und nicht im Kursstatus Veröffentlicht steht, sehen Ihre Studierenden nicht. Machen Sie es sich zur Gewohnheit, nach jeder Änderung kurz die Kursvorschau zu prüfen und dann zu publizieren. Im nächsten Nugget geht es um Lernressourcen, also um Tests und Dateien, die Sie in mehreren Kursen verwenden können, und um den Fragenpool."
  ],

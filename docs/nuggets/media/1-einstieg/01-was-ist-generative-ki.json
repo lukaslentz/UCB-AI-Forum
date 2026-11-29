@@ -1,10 +1,10 @@
 {
  "video": "01-was-ist-generative-ki.mp4",
- "hash": "9bb2767c8615",
+ "hash": "e97f987a8e91",
  "titel": "Was ist generative KI?",
  "beschreibung": "In fünf Minuten verstehen, was hinter ChatGPT, Claude & Co. steckt.",
  "folien": 5,
- "dauer": 164.143203,
+ "dauer": 130.843203,
  "skript": [
   "Willkommen zu diesem Nugget. In den nächsten Minuten klären wir eine ganz grundlegende Frage: Was ist eigentlich generative KI? Sie erfahren, was diese Systeme können, wie sie im Kern funktionieren und was das für Ihre Lehre bedeutet. Sie brauchen dafür kein technisches Vorwissen. Am Ende sehen Sie ein kurzes Beispiel und nehmen einen Merksatz mit, der Ihnen im Alltag hilft.",
   "Bisherige KI-Systeme haben vor allem erkannt und sortiert, etwa ein Spamfilter, der entscheidet: Spam oder kein Spam. Generative KI dagegen erzeugt neue Inhalte, also Texte, Bilder, Programmcode oder sogar Videos. Für Sie als Lehrende heißt das: Studierende können solche Werkzeuge jederzeit nutzen, und Sie selbst können damit Materialien vorbereiten. Genau diese Fähigkeit macht sie für die Lehre so interessant, aber auch so herausfordernd.",

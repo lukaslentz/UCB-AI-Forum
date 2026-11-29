@@ -1,82 +1,88 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:06.369
+00:00:00.500 --> 00:00:05.418
 In diesem Nugget lernen Sie SCORM kennen, ein Austauschformat für Lerneinheiten.
 
-00:00:06.369 --> 00:00:15.981
+00:00:05.418 --> 00:00:13.471
 Sie sehen, wie Sie mit einer Vorlage viele Pakete im gleichen Layout bauen, und wie Sie ein Paket in Ihren OpenOLAT-Kurs einbinden.
 
-00:00:15.981 --> 00:00:22.804
+00:00:13.471 --> 00:00:19.188
 Am Ende überträgt das Paket Punkte und den Status bestanden direkt in das Bewertungswerkzeug.
 
-00:00:23.904 --> 00:00:29.502
+00:00:20.288 --> 00:00:25.635
 SCORM ist im Kern eine gepackte Datei mit Webseiten, Skripten, Bildern und Videos.
 
-00:00:29.502 --> 00:00:34.418
+00:00:25.635 --> 00:00:30.330
 Eine Beschreibungsdatei sagt dem Lernmanagementsystem, was darin steckt.
 
-00:00:34.418 --> 00:00:38.992
+00:00:30.330 --> 00:00:34.699
 OpenOLAT spielt das Paket im Kursbaustein SCORM eins Punkt zwei ab.
 
-00:00:38.992 --> 00:00:45.751
+00:00:34.699 --> 00:00:41.154
 Das Paket meldet zurück, wie viele Punkte jemand erreicht hat und ob die Lerneinheit bestanden ist.
 
-00:00:45.751 --> 00:00:49.916
+00:00:41.154 --> 00:00:45.132
 Weil alles im Paket liegt, braucht es keine externen Quellen.
 
-00:00:51.016 --> 00:00:55.789
+00:00:46.232 --> 00:00:50.032
 Der wichtigste Trick ist die Trennung von Inhalt und Layout.
 
-00:00:55.789 --> 00:01:01.596
+00:00:50.032 --> 00:00:54.655
 Für jedes Modul schreiben Sie nur die Inhalte als Daten und die Grafiken.
 
-00:01:01.596 --> 00:01:07.403
+00:00:54.655 --> 00:00:59.278
 Stylesheet, Bedienung und SCORM-Anbindung liegen einmal in einer Vorlage.
 
-00:01:07.403 --> 00:01:11.778
+00:00:59.278 --> 00:01:02.761
 Ein Skript prüft die Inhalte und baut daraus das Paket.
 
-00:01:11.778 --> 00:01:19.972
+00:01:02.761 --> 00:01:09.284
 So sieht jedes Paket gleich aus, und eine Änderung am Layout wirkt beim nächsten Bauen auf alle Module.
 
-00:01:20.872 --> 00:01:22.424
+00:01:10.184 --> 00:01:12.136
 So binden Sie das Paket ein.
 
-00:01:23.324 --> 00:01:23.928
+00:01:13.036 --> 00:01:13.553
 Erstens:
 
-00:01:23.928 --> 00:01:29.740
+00:01:13.553 --> 00:01:18.524
 Fügen Sie im Kurseditor einen Kursbaustein vom Typ SCORM eins Punkt zwei ein.
 
-00:01:34.734 --> 00:01:35.541
+00:01:24.146 --> 00:01:24.713
 Zweitens:
 
-00:01:35.541 --> 00:01:46.030
+00:01:24.713 --> 00:01:32.082
 Wählen Sie im Reiter Lerninhalt Auswählen oder importieren, dann Datei importieren, und laden Sie die ZIP-Datei hoch.
 
-00:02:01.324 --> 00:02:02.101
+00:01:50.436 --> 00:01:50.988
 Drittens:
 
-00:02:02.101 --> 00:02:10.476
+00:01:50.988 --> 00:01:56.932
 Stellen Sie unter Bewertung Score übertragen ein, hier fünf Punkte maximal und bestanden ab vier.
 
-00:02:12.654 --> 00:02:13.326
+00:02:01.466 --> 00:02:01.999
 Viertens:
 
-00:02:13.326 --> 00:02:17.134
-Publizieren Sie den Kurs, hier ohne Katalogeintrag.
+00:02:01.999 --> 00:02:07.450
+Publizieren Sie den Kurs und gehen Sie mit Weiter durch die ersten Schritte des Assistenten.
 
-00:02:38.104 --> 00:02:39.055
+00:02:12.216 --> 00:02:14.984
+Anschließend wählen Sie beim Katalogeintrag Nein.
+
+00:02:20.916 --> 00:02:27.172
+Zum Schluss klicken Sie auf Fertigstellen, und OpenOLAT bestätigt, dass die Änderungen publiziert sind.
+
+00:02:28.272 --> 00:02:29.184
 Zum Mitnehmen:
 
-00:02:39.055 --> 00:02:44.899
+00:02:29.184 --> 00:02:34.785
 Schreiben Sie Inhalte als Daten und legen Sie das Layout einmal in einer Vorlage fest.
 
-00:02:44.899 --> 00:02:52.101
+00:02:34.785 --> 00:02:41.689
 Dann ist jedes Paket reproduzierbar, und Punkte sowie der Status bestanden landen automatisch in OpenOLAT.
 
-00:02:52.101 --> 00:02:57.605
+00:02:41.689 --> 00:02:46.965
 Ein Beispielpaket mit allen Quellen finden Sie auf der Seite SCORM-Lerneinheiten.
 
-00:02:57.605 --> 00:03:02.022
+00:02:46.965 --> 00:02:51.198
 Im nächsten Nugget geht es um Tests mit ausgelosten Zahlenwerten.

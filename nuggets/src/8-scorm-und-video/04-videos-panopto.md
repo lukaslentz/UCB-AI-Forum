@@ -47,7 +47,7 @@ Nun die Freigabe. Erstens: Klicken Sie beim Video auf das Symbol Teilen. Zweiten
 <!-- klick: 8-scorm-und-video/05-panopto-in-olat -->
 
 <!--
-Jetzt in OpenOLAT. Erstens: Fügen Sie im Kurseditor einen Kursbaustein HTML-Seite ein und benennen Sie ihn. Zweitens: Erstellen Sie im Reiter Seiteninhalt eine neue Seite mit einem Dateinamen. Drittens: Öffnen Sie den Quelltext, fügen Sie den Einbettungscode ein und speichern Sie. Viertens: Publizieren Sie, dann erscheint das Video im Kurs.
+Jetzt in OpenOLAT. Erstens: Fügen Sie im Kurseditor einen Kursbaustein HTML-Seite ein und benennen Sie ihn. Zweitens: Erstellen Sie im Reiter Seiteninhalt eine neue Seite mit einem Dateinamen. Drittens: Öffnen Sie den Quelltext, fügen Sie den Einbettungscode ein und speichern Sie. Viertens: Klicken Sie auf Publizieren und gehen Sie mit Weiter durch die ersten Schritte des Assistenten. Anschließend wählen Sie beim Katalogeintrag Nein und schließen mit Fertigstellen ab. OpenOLAT meldet dann, dass die Änderungen publiziert sind. Zum Schluss wechseln Sie zurück in den Kurs: Die Seite zeigt nun den Panopto-Player mit dem Video.
 -->
 
 ---

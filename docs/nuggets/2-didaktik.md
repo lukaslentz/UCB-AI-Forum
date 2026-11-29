@@ -8,7 +8,7 @@ Lernziele, Constructive Alignment, Feedback und Prüfen – die Basis für jeden
 
 ## Lernziele kompetenzorientiert formulieren
 
-*Wie Sie Lernziele mit Taxonomiestufen und prüfbaren Verben formulieren – die Basis jedes KI-Einsatzes.* · 5 Folien · 2:48 min
+*Wie Sie Lernziele mit Taxonomiestufen und prüfbaren Verben formulieren – die Basis jedes KI-Einsatzes.* · 5 Folien · 2:18 min
 
 <video controls preload="none" width="100%" src="../media/2-didaktik/01-lernziele-formulieren.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/2-didaktik/01-lernziele-formulieren.vtt" default></video>
 
@@ -28,7 +28,7 @@ Lernziele, Constructive Alignment, Feedback und Prüfen – die Basis für jeden
 
 ## Constructive Alignment
 
-*Lernziel, Lernaktivität und Prüfung aufeinander abstimmen – und was KI daran verändert.* · 5 Folien · 2:54 min
+*Lernziel, Lernaktivität und Prüfung aufeinander abstimmen – und was KI daran verändert.* · 5 Folien · 2:16 min
 
 <video controls preload="none" width="100%" src="../media/2-didaktik/02-constructive-alignment.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/2-didaktik/02-constructive-alignment.vtt" default></video>
 
@@ -48,7 +48,7 @@ Lernziele, Constructive Alignment, Feedback und Prüfen – die Basis für jeden
 
 ## Aktivierende Methoden mit und ohne KI
 
-*Think-Pair-Share, Peer Instruction und KI-Antworten kritisieren – Studierende ins Denken bringen.* · 5 Folien · 2:37 min
+*Think-Pair-Share, Peer Instruction und KI-Antworten kritisieren – Studierende ins Denken bringen.* · 5 Folien · 2:10 min
 
 <video controls preload="none" width="100%" src="../media/2-didaktik/03-aktivierende-methoden.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/2-didaktik/03-aktivierende-methoden.vtt" default></video>
 
@@ -68,7 +68,7 @@ Lernziele, Constructive Alignment, Feedback und Prüfen – die Basis für jeden
 
 ## Formatives Feedback, auch KI-gestützt
 
-*Was gutes Feedback ausmacht und wie KI mit einer Rubrik lernförderliche Rückmeldungen gibt.* · 5 Folien · 2:59 min
+*Was gutes Feedback ausmacht und wie KI mit einer Rubrik lernförderliche Rückmeldungen gibt.* · 5 Folien · 2:08 min
 
 <video controls preload="none" width="100%" src="../media/2-didaktik/04-feedback-formativ.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/2-didaktik/04-feedback-formativ.vtt" default></video>
 
@@ -88,7 +88,7 @@ Lernziele, Constructive Alignment, Feedback und Prüfen – die Basis für jeden
 
 ## Prüfen im KI-Zeitalter
 
-*Validität sichern, KI-Nutzung klar regeln und passende Prüfungsformate wählen – ohne KI-Detektoren.* · 5 Folien · 3:01 min
+*Validität sichern, KI-Nutzung klar regeln und passende Prüfungsformate wählen – ohne KI-Detektoren.* · 5 Folien · 2:25 min
 
 <video controls preload="none" width="100%" src="../media/2-didaktik/05-pruefen-im-ki-zeitalter.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/2-didaktik/05-pruefen-im-ki-zeitalter.vtt" default></video>
 

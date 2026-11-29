@@ -8,7 +8,7 @@ Lerneinheiten mit Tests und ausgelosten Werten, Videos über Panopto – Klick f
 
 ## SCORM-Lerneinheiten erstellen
 
-*Was SCORM ist, warum Inhalt und Layout getrennt gehören und wie ein Paket in OpenOLAT Punkte überträgt.* · 5 Folien · 3:02 min
+*Was SCORM ist, warum Inhalt und Layout getrennt gehören und wie ein Paket in OpenOLAT Punkte überträgt.* · 5 Folien · 2:51 min
 
 <video controls preload="none" width="100%" src="../media/8-scorm-und-video/01-scorm-erstellen.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/8-scorm-und-video/01-scorm-erstellen.vtt" default></video>
 
@@ -21,14 +21,14 @@ Lerneinheiten mit Tests und ausgelosten Werten, Videos über Panopto – Klick f
 
     **Folie 3:** Der wichtigste Trick ist die Trennung von Inhalt und Layout. Für jedes Modul schreiben Sie nur die Inhalte als Daten und die Grafiken. Stylesheet, Bedienung und SCORM-Anbindung liegen einmal in einer Vorlage. Ein Skript prüft die Inhalte und baut daraus das Paket. So sieht jedes Paket gleich aus, und eine Änderung am Layout wirkt beim nächsten Bauen auf alle Module.
 
-    **Folie 4:** So binden Sie das Paket ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ SCORM eins Punkt zwei ein. Zweitens: Wählen Sie im Reiter Lerninhalt Auswählen oder importieren, dann Datei importieren, und laden Sie die ZIP-Datei hoch. Drittens: Stellen Sie unter Bewertung Score übertragen ein, hier fünf Punkte maximal und bestanden ab vier. Viertens: Publizieren Sie den Kurs, hier ohne Katalogeintrag.
+    **Folie 4:** So binden Sie das Paket ein. Erstens: Fügen Sie im Kurseditor einen Kursbaustein vom Typ SCORM eins Punkt zwei ein. Zweitens: Wählen Sie im Reiter Lerninhalt Auswählen oder importieren, dann Datei importieren, und laden Sie die ZIP-Datei hoch. Drittens: Stellen Sie unter Bewertung Score übertragen ein, hier fünf Punkte maximal und bestanden ab vier. Viertens: Publizieren Sie den Kurs und gehen Sie mit Weiter durch die ersten Schritte des Assistenten. Anschließend wählen Sie beim Katalogeintrag Nein. Zum Schluss klicken Sie auf Fertigstellen, und OpenOLAT bestätigt, dass die Änderungen publiziert sind.
 
     **Folie 5:** Zum Mitnehmen: Schreiben Sie Inhalte als Daten und legen Sie das Layout einmal in einer Vorlage fest. Dann ist jedes Paket reproduzierbar, und Punkte sowie der Status bestanden landen automatisch in OpenOLAT. Ein Beispielpaket mit allen Quellen finden Sie auf der Seite SCORM-Lerneinheiten. Im nächsten Nugget geht es um Tests mit ausgelosten Zahlenwerten.
 
 
 ## Tests mit ausgelosten Werten
 
-*Rechenaufgaben, bei denen jede Person andere Zahlen bekommt – mit Toleranz, Rechenweg und Punkteschwelle in OpenOLAT.* · 5 Folien · 2:59 min
+*Rechenaufgaben, bei denen jede Person andere Zahlen bekommt – mit Toleranz, Rechenweg und Punkteschwelle in OpenOLAT.* · 5 Folien · 2:32 min
 
 <video controls preload="none" width="100%" src="../media/8-scorm-und-video/02-tests-mit-variablen.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/8-scorm-und-video/02-tests-mit-variablen.vtt" default></video>
 
@@ -48,7 +48,7 @@ Lerneinheiten mit Tests und ausgelosten Werten, Videos über Panopto – Klick f
 
 ## Multiple Choice aus Folien
 
-*Aus Kontrollfragen und typischen Fehlern auf den eigenen Folien mit KI-Unterstützung gute Auswahlfragen machen.* · 5 Folien · 2:17 min
+*Aus Kontrollfragen und typischen Fehlern auf den eigenen Folien mit KI-Unterstützung gute Auswahlfragen machen.* · 5 Folien · 1:54 min
 
 <video controls preload="none" width="100%" src="../media/8-scorm-und-video/03-mc-aus-folien.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/8-scorm-und-video/03-mc-aus-folien.vtt" default></video>
 
@@ -68,7 +68,7 @@ Lerneinheiten mit Tests und ausgelosten Werten, Videos über Panopto – Klick f
 
 ## Videos über Panopto einbinden
 
-*Video nach Panopto hochladen, Freigabe einstellen, Einbettungscode kopieren und per HTML-Seite in OpenOLAT einbetten.* · 5 Folien · 3:27 min
+*Video nach Panopto hochladen, Freigabe einstellen, Einbettungscode kopieren und per HTML-Seite in OpenOLAT einbetten.* · 5 Folien · 3:13 min
 
 <video controls preload="none" width="100%" src="../media/8-scorm-und-video/04-videos-panopto.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/8-scorm-und-video/04-videos-panopto.vtt" default></video>
 
@@ -81,14 +81,14 @@ Lerneinheiten mit Tests und ausgelosten Werten, Videos über Panopto – Klick f
 
     **Folie 3:** Nun die Freigabe. Erstens: Klicken Sie beim Video auf das Symbol Teilen. Zweitens: Stellen Sie den Zugriff ein, für Lehrvideos meist Ihre Organisation, nicht aufgeführt, also alle Angemeldeten mit dem Link. Drittens: Wechseln Sie zu Einbetten und kopieren Sie den Einbettungscode. Der Code ist eine einzige Zeile, die Sie gleich in OpenOLAT einfügen.
 
-    **Folie 4:** Jetzt in OpenOLAT. Erstens: Fügen Sie im Kurseditor einen Kursbaustein HTML-Seite ein und benennen Sie ihn. Zweitens: Erstellen Sie im Reiter Seiteninhalt eine neue Seite mit einem Dateinamen. Drittens: Öffnen Sie den Quelltext, fügen Sie den Einbettungscode ein und speichern Sie. Viertens: Publizieren Sie, dann erscheint das Video im Kurs.
+    **Folie 4:** Jetzt in OpenOLAT. Erstens: Fügen Sie im Kurseditor einen Kursbaustein HTML-Seite ein und benennen Sie ihn. Zweitens: Erstellen Sie im Reiter Seiteninhalt eine neue Seite mit einem Dateinamen. Drittens: Öffnen Sie den Quelltext, fügen Sie den Einbettungscode ein und speichern Sie. Viertens: Klicken Sie auf Publizieren und gehen Sie mit Weiter durch die ersten Schritte des Assistenten. Anschließend wählen Sie beim Katalogeintrag Nein und schließen mit Fertigstellen ab. OpenOLAT meldet dann, dass die Änderungen publiziert sind. Zum Schluss wechseln Sie zurück in den Kurs: Die Seite zeigt nun den Panopto-Player mit dem Video.
 
     **Folie 5:** Zum Mitnehmen: Das Video liegt in Panopto, die Freigabe gilt für die Organisation, und der Einbettungscode kommt in einen Baustein HTML-Seite. Der neue Baustein Seite entfernt eingebettete Rahmen in der aktuellen Version beim Speichern, deshalb der Weg über die HTML-Seite. Im nächsten Nugget geht es um Videos in SCORM-Lerneinheiten.
 
 
 ## Videos in SCORM
 
-*Kurze Clips als MP4 ins Paket oder Vorlesungsvideos aus Panopto einbetten – Vor- und Nachteile.* · 5 Folien · 2:16 min
+*Kurze Clips als MP4 ins Paket oder Vorlesungsvideos aus Panopto einbetten – Vor- und Nachteile.* · 5 Folien · 1:55 min
 
 <video controls preload="none" width="100%" src="../media/8-scorm-und-video/05-videos-in-scorm.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/8-scorm-und-video/05-videos-in-scorm.vtt" default></video>
 

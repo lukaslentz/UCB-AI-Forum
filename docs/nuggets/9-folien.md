@@ -8,7 +8,7 @@ LaTeX Beamer oder PowerPoint, Grafiken mit TikZ und ein Beispiel aus der Vorlesu
 
 ## LaTeX Beamer oder PowerPoint?
 
-*Stärken beider Werkzeuge im Vergleich – mit derselben Folie in Beamer und PowerPoint.* · 5 Folien · 2:19 min
+*Stärken beider Werkzeuge im Vergleich – mit derselben Folie in Beamer und PowerPoint.* · 5 Folien · 1:54 min
 
 <video controls preload="none" width="100%" src="../media/9-folien/01-beamer-oder-powerpoint.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/9-folien/01-beamer-oder-powerpoint.vtt" default></video>
 
@@ -28,7 +28,7 @@ LaTeX Beamer oder PowerPoint, Grafiken mit TikZ und ein Beispiel aus der Vorlesu
 
 ## Grafiken mit TikZ als standalone
 
-*Eine Datei je Grafik: einmal zeichnen, als PDF, SVG und PNG in Folien, Skript, PowerPoint und SCORM verwenden.* · 5 Folien · 2:09 min
+*Eine Datei je Grafik: einmal zeichnen, als PDF, SVG und PNG in Folien, Skript, PowerPoint und SCORM verwenden.* · 5 Folien · 1:48 min
 
 <video controls preload="none" width="100%" src="../media/9-folien/02-tikz-standalone.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/9-folien/02-tikz-standalone.vtt" default></video>
 
@@ -48,7 +48,7 @@ LaTeX Beamer oder PowerPoint, Grafiken mit TikZ und ein Beispiel aus der Vorlesu
 
 ## Beispiel: Vorlesungsfolien in Beamer
 
-*Folien der Technischen Mechanik II: eine Quelle, feste Farblogik der Kästen, Handout zum Mitschreiben und SCORM zum Nacharbeiten.* · 5 Folien · 2:21 min
+*Folien der Technischen Mechanik II: eine Quelle, feste Farblogik der Kästen, Handout zum Mitschreiben und SCORM zum Nacharbeiten.* · 5 Folien · 1:52 min
 
 <video controls preload="none" width="100%" src="../media/9-folien/03-beispiel-tm2.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/9-folien/03-beispiel-tm2.vtt" default></video>
 

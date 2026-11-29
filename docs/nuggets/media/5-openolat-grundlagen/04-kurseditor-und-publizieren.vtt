@@ -1,88 +1,88 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.277
+00:00:00.500 --> 00:00:03.700
 In diesem Nugget lernen Sie den Kurseditor kennen.
 
-00:00:04.277 --> 00:00:09.111
+00:00:03.700 --> 00:00:07.795
 Dort bauen Sie Ihren Kurs aus einzelnen Kursbausteinen zusammen.
 
-00:00:09.111 --> 00:00:21.801
+00:00:07.795 --> 00:00:18.546
 Sie sehen, wie Sie einen Baustein einfügen und konfigurieren, wie Sie das Ergebnis in der Vorschau prüfen und warum der letzte Schritt, das Publizieren, so wichtig ist.
 
-00:00:21.801 --> 00:00:24.898
+00:00:18.546 --> 00:00:21.170
 Das ist das Handwerkszeug für jeden Kurs.
 
-00:00:25.998 --> 00:00:28.258
+00:00:22.270 --> 00:00:24.126
 Der Ablauf ist immer gleich.
 
-00:00:28.258 --> 00:00:37.703
+00:00:24.126 --> 00:00:31.884
 Sie öffnen den Kurseditor und fügen einen Kursbaustein ein, etwa eine Seite, einen Ordner, einen Test oder ein Forum.
 
-00:00:37.703 --> 00:00:42.627
+00:00:31.884 --> 00:00:35.928
 Dann vergeben Sie einen Titel und konfigurieren den Baustein.
 
-00:00:42.627 --> 00:00:46.744
+00:00:35.928 --> 00:00:39.309
 Danach prüfen Sie das Ergebnis in der Kursvorschau.
 
-00:00:46.744 --> 00:00:49.005
+00:00:39.309 --> 00:00:41.166
 Zum Schluss publizieren Sie.
 
-00:00:49.005 --> 00:00:53.848
+00:00:41.166 --> 00:00:45.144
 Diese fünf Schritte wiederholen sich bei jedem neuen Inhalt.
 
-00:00:54.748 --> 00:00:55.317
+00:00:46.044 --> 00:00:46.528
 Erstens:
 
-00:00:55.317 --> 00:01:04.492
-Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll, und klicken Sie auf Kursbausteine einfügen.
+00:00:46.528 --> 00:00:51.676
+Markieren Sie im Kursmenü links die Stelle, an der der neue Baustein erscheinen soll.
 
-00:01:05.392 --> 00:01:06.307
+00:00:52.576 --> 00:00:53.124
 Zweitens:
 
-00:01:06.307 --> 00:01:09.968
-Wählen Sie den Typ, hier eine Seite.
+00:00:53.124 --> 00:00:57.936
+Klicken Sie auf Kursbausteine einfügen und wählen Sie den Typ, hier eine Seite.
 
-00:01:14.042 --> 00:01:14.547
+00:01:00.926 --> 00:01:01.431
 Drittens:
 
-00:01:14.547 --> 00:01:19.594
+00:01:01.431 --> 00:01:06.478
 Tragen Sie im Reiter Titel und Beschreibung einen sprechenden Titel ein und speichern Sie.
 
-00:01:23.302 --> 00:01:23.885
+00:01:09.886 --> 00:01:10.450
 Viertens:
 
-00:01:23.885 --> 00:01:30.230
+00:01:10.450 --> 00:01:16.590
 Im Reiter Seiteninhalt klicken Sie auf Seite editieren und gestalten dort den eigentlichen Inhalt.
 
-00:01:35.032 --> 00:01:40.125
+00:01:21.616 --> 00:01:25.404
 Die Kursvorschau zeigt den Kurs aus Sicht der Teilnehmenden.
 
-00:01:40.125 --> 00:01:44.114
+00:01:25.404 --> 00:01:28.371
 Prüfen Sie dort Reihenfolge, Titel und Termine.
 
-00:01:44.114 --> 00:01:45.217
+00:01:28.371 --> 00:01:29.192
 Ganz wichtig:
 
-00:01:45.217 --> 00:01:52.771
+00:01:29.192 --> 00:01:34.811
 Alles, was Sie im Editor ändern, ist für Studierende erst sichtbar, wenn Sie publizieren.
 
-00:01:52.771 --> 00:01:58.118
+00:01:34.811 --> 00:01:38.789
 Und Publizieren ist nicht dasselbe wie die Freigabe des Kurses.
 
-00:01:58.118 --> 00:02:06.860
+00:01:38.789 --> 00:01:45.291
 Die Freigabe regeln Sie über den Kursstatus Veröffentlicht und in den Einstellungen im Reiter Freigabe.
 
-00:02:06.860 --> 00:02:11.698
+00:01:45.291 --> 00:01:48.890
 Erst dann können Studierende den Kurs überhaupt betreten.
 
-00:02:12.798 --> 00:02:13.905
+00:01:49.990 --> 00:01:50.871
 Zum Mitnehmen:
 
-00:02:13.905 --> 00:02:21.892
+00:01:50.871 --> 00:01:57.224
 Was nicht publiziert ist und nicht im Kursstatus Veröffentlicht steht, sehen Ihre Studierenden nicht.
 
-00:02:21.892 --> 00:02:30.671
+00:01:57.224 --> 00:02:04.207
 Machen Sie es sich zur Gewohnheit, nach jeder Änderung kurz die Kursvorschau zu prüfen und dann zu publizieren.
 
-00:02:30.671 --> 00:02:41.742
+00:02:04.207 --> 00:02:13.014
 Im nächsten Nugget geht es um Lernressourcen, also um Tests und Dateien, die Sie in mehreren Kursen verwenden können, und um den Fragenpool.

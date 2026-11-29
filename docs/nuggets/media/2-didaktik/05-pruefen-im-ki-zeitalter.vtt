@@ -1,85 +1,85 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.118
+00:00:00.500 --> 00:00:03.407
 Willkommen zum letzten Nugget dieses Bereichs.
 
-00:00:04.118 --> 00:00:07.972
+00:00:03.407 --> 00:00:06.503
 Es geht um Prüfungen im Zeitalter generativer KI.
 
-00:00:07.972 --> 00:00:25.826
+00:00:06.503 --> 00:00:20.846
 Sie erfahren, warum die Frage der Validität im Mittelpunkt steht, wie Sie erlaubte KI-Nutzung mit einer Stufenskala klar kommunizieren, warum KI-Detektoren keine Lösung sind und welche Prüfungsformate sich stattdessen anbieten.
 
-00:00:25.826 --> 00:00:26.770
+00:00:20.846 --> 00:00:21.604
 Los geht es.
 
-00:00:27.870 --> 00:00:30.970
+00:00:22.704 --> 00:00:25.077
 Die zentrale Frage ist die Validität.
 
-00:00:30.970 --> 00:00:38.007
+00:00:25.077 --> 00:00:30.465
 Eine Prüfung ist valide, wenn sie das misst, was sie messen soll, also das Lernziel.
 
-00:00:38.007 --> 00:00:46.970
+00:00:30.465 --> 00:00:37.327
 Wenn ein Chatbot eine Hausarbeit oder einen unbeaufsichtigten Online-Test gut lösen kann, ist das fraglich.
 
-00:00:46.970 --> 00:00:48.646
+00:00:37.327 --> 00:00:38.610
 Sie haben zwei Wege:
 
-00:00:48.646 --> 00:00:56.772
+00:00:38.610 --> 00:00:44.831
 KI gezielt ausschließen, etwa durch Aufsicht oder mündliche Anteile, oder KI bewusst einbeziehen.
 
-00:00:56.772 --> 00:01:04.730
+00:00:44.831 --> 00:00:50.924
 Klären Sie in jedem Fall, was Ihre Prüfungsordnung und die Leitlinie Ihrer Hochschule vorsehen.
 
-00:01:05.830 --> 00:01:11.670
+00:00:52.024 --> 00:00:56.730
 Bewährt hat sich, die erlaubte KI-Nutzung je Aufgabe als Stufe anzugeben.
 
-00:01:11.670 --> 00:01:21.109
+00:00:56.730 --> 00:01:04.338
 Die AI Assessment Scale nach Perkins und Kollegen reicht von Stufe 1, keine KI, bis Stufe 5, uneingeschränkte Nutzung.
 
-00:01:21.109 --> 00:01:32.629
+00:01:04.338 --> 00:01:13.622
 Dazwischen liegen etwa KI für Ideen und Planung, für die Überarbeitung oder für Teilaufgaben, deren Ergebnis die Studierenden kritisch bewerten.
 
-00:01:32.629 --> 00:01:33.269
+00:01:13.622 --> 00:01:14.137
 Wichtig:
 
-00:01:33.269 --> 00:01:43.588
+00:01:14.137 --> 00:01:22.454
 Nennen Sie die Stufe schriftlich in der Aufgabe und lassen Sie die Nutzung dokumentieren, zum Beispiel mit den Prompts im Anhang.
 
-00:01:44.688 --> 00:01:49.976
+00:01:23.554 --> 00:01:27.795
 Liegt es nahe, KI-Texte einfach mit einem Detektor aufzuspüren?
 
-00:01:49.976 --> 00:01:50.395
+00:01:27.795 --> 00:01:28.132
 Nein.
 
-00:01:50.395 --> 00:01:57.026
+00:01:28.132 --> 00:01:33.450
 Untersuchungen zeigen, dass solche Werkzeuge weder genau noch zuverlässig sind.
 
-00:01:57.026 --> 00:02:07.517
+00:01:33.450 --> 00:01:41.864
 Texte von Menschen, die nicht in ihrer Muttersprache schreiben, werden sogar häufiger fälschlich als KI-generiert eingestuft.
 
-00:02:07.517 --> 00:02:11.126
+00:01:41.864 --> 00:01:44.759
 Als Beweis taugen Detektoren deshalb nicht.
 
-00:02:11.126 --> 00:02:13.560
+00:01:44.759 --> 00:01:46.711
 Besser sind passende Formate:
 
-00:02:13.560 --> 00:02:26.234
+00:01:46.711 --> 00:01:56.876
 mündliche Prüfungen oder Verteidigungen, Portfolios mit Dokumentation des Arbeitsprozesses oder Aufgaben, in denen die KI-Nutzung selbst bewertet wird.
 
-00:02:27.334 --> 00:02:28.502
+00:01:57.976 --> 00:01:58.925
 Zum Mitnehmen:
 
-00:02:28.502 --> 00:02:31.507
+00:01:58.925 --> 00:02:01.367
 Versuchen Sie nicht, KI aufzuspüren.
 
-00:02:31.507 --> 00:02:34.761
+00:02:01.367 --> 00:02:04.011
 Denken Sie stattdessen die Prüfung neu.
 
-00:02:34.761 --> 00:02:47.029
+00:02:04.011 --> 00:02:13.979
 Klären Sie das Lernziel, legen Sie die erlaubte KI-Nutzung transparent fest und wählen Sie ein Format, das das Lernziel tatsächlich sichtbar macht.
 
-00:02:47.029 --> 00:02:50.951
+00:02:13.979 --> 00:02:17.166
 Damit endet der Bereich Didaktische Grundlagen.
 
-00:02:50.951 --> 00:03:00.882
+00:02:17.166 --> 00:02:25.236
 Weiter geht es im Bereich KI verstehen, wo wir uns ansehen, wie Sprachmodelle funktionieren und wo ihre Grenzen liegen.

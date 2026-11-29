@@ -56,6 +56,9 @@ der Hochschule gelten die dort sichtbaren Bezeichnungen; Abweichungen zur Fakten
   Vorbereitung). Werkzeuge, Regeln (Anonymisierung über die lokale `nuggets/tools/anonym.json`, nur Demo-Kurse) und
   bekannte OpenOLAT-Eigenheiten: Abschnitt „Klick-für-Klick-Clips“ in `nuggets/README.md`. Name und Profilbild des
   Projektverantwortlichen dürfen sichtbar sein (seine Entscheidung), Daten Dritter nie.
+- Die Seiten betten **vertonte** Fassungen der Klick-Clips ein (`docs/media/klick/vertont/`, erzeugt mit
+  `tools/vertonen.py` aus dem Sprechertext der zugehörigen Nugget-Folie). Nach Neuaufnahme oder Textänderung neu
+  erzeugen; die stummen Originale in `docs/media/klick/` braucht `build.py`.
 - Noch offen: Klick-Videos aus der Claude-Desktop-App und dem Terminal (brauchen manuelle Aufnahme bzw. eine
   installierte Claude-Code-Kommandozeile, siehe `tools/desktop_clip.py`, `tools/vhs_clip.py`); Chatbot-Folien
   bleiben schematisch (claude.ai blockiert automatisierte Browser).

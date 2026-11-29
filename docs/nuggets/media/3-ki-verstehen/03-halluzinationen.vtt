@@ -1,106 +1,106 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.528
+00:00:00.500 --> 00:00:02.262
 Willkommen zu diesem Nugget.
 
-00:00:02.528 --> 00:00:10.569
+00:00:02.262 --> 00:00:09.246
 Sprachmodelle formulieren fast immer flüssig und selbstbewusst, auch dann, wenn der Inhalt schlicht falsch ist.
 
-00:00:10.569 --> 00:00:13.249
+00:00:09.246 --> 00:00:11.574
 Man spricht dann von Halluzinationen.
 
-00:00:13.249 --> 00:00:25.346
+00:00:11.574 --> 00:00:22.082
 In diesem Nugget sehen Sie, woher sie kommen, an welchem typischen Beispiel man sie erkennt und mit welchen einfachen Strategien Sie sich im Lehralltag davor schützen.
 
-00:00:26.446 --> 00:00:27.955
+00:00:23.182 --> 00:00:24.422
 Warum passiert das?
 
-00:00:27.955 --> 00:00:33.593
+00:00:24.422 --> 00:00:29.058
 Ein Sprachmodell erzeugt Text, der wahrscheinlich und plausibel klingt.
 
-00:00:33.593 --> 00:00:37.326
+00:00:29.058 --> 00:00:32.126
 Ob er stimmt, prüft es dabei nicht automatisch.
 
-00:00:37.326 --> 00:00:45.823
+00:00:32.126 --> 00:00:39.111
 Es hat auch keinen eingebauten Schalter, der sicheres Wissen von bloß gut klingenden Formulierungen trennt.
 
-00:00:45.823 --> 00:00:46.776
+00:00:39.111 --> 00:00:39.895
 Hinzu kommt:
 
-00:00:46.776 --> 00:00:50.905
+00:00:39.895 --> 00:00:43.289
 Das Wissen aus dem Training endet an einem Stichtag.
 
-00:00:50.905 --> 00:00:59.720
+00:00:43.289 --> 00:00:50.536
 Besonders anfällig sind genaue Zahlen, wörtliche Zitate, Personennamen und Themen, über die es wenig Text gibt.
 
-00:01:00.820 --> 00:01:03.945
+00:00:51.636 --> 00:00:54.767
 Das bekannteste Beispiel sind erfundene Quellen.
 
-00:01:03.945 --> 00:01:04.465
+00:00:54.767 --> 00:00:55.289
 Erstens:
 
-00:01:04.465 --> 00:01:07.135
+00:00:55.289 --> 00:00:57.964
 Sie bitten um Studien zu einem Fachthema.
 
-00:01:07.135 --> 00:01:07.720
+00:00:57.964 --> 00:00:58.551
 Zweitens:
 
-00:01:07.720 --> 00:01:12.928
+00:00:58.551 --> 00:01:03.770
 Sie erhalten Angaben mit Autorennamen, Jahr, Zeitschrift, Heft und Seitenzahlen.
 
-00:01:12.928 --> 00:01:14.491
+00:01:03.770 --> 00:01:05.336
 Alles sieht korrekt aus.
 
-00:01:14.491 --> 00:01:15.076
+00:01:05.336 --> 00:01:05.923
 Drittens:
 
-00:01:15.076 --> 00:01:20.870
+00:01:05.923 --> 00:01:11.729
 Bei der Suche im Bibliothekskatalog stellt sich heraus, dass der Artikel nicht existiert.
 
-00:01:20.870 --> 00:01:26.664
+00:01:11.729 --> 00:01:17.535
 Manchmal gibt es die Autoren oder die Zeitschrift wirklich, nur der Artikel ist erfunden.
 
-00:01:26.664 --> 00:01:30.700
+00:01:17.535 --> 00:01:21.580
 Gerade diese Mischung macht solche Fehler so schwer erkennbar.
 
-00:01:31.800 --> 00:01:32.557
+00:01:22.680 --> 00:01:23.353
 Was hilft?
 
-00:01:32.557 --> 00:01:38.693
+00:01:23.353 --> 00:01:28.805
 Prüfen Sie Quellen immer am Original, also im Katalog oder über die Verlagsseite.
 
-00:01:38.693 --> 00:01:44.222
+00:01:28.805 --> 00:01:33.718
 Gleichen Sie Zahlen und Zitate ab, und nutzen Sie Ihr eigenes Fachwissen.
 
-00:01:44.222 --> 00:01:51.948
+00:01:33.718 --> 00:01:40.583
 Vorbeugend hilft es, wenn das Modell im Web suchen oder in Ihren eigenen Dokumenten nachschlagen kann.
 
-00:01:51.948 --> 00:01:56.114
+00:01:40.583 --> 00:01:44.285
 Bitten Sie es außerdem, Unsicherheit offen zu benennen.
 
-00:01:56.114 --> 00:01:57.174
+00:01:44.285 --> 00:01:45.227
 Aber Vorsicht:
 
-00:01:57.174 --> 00:02:01.795
+00:01:45.227 --> 00:01:49.333
 Auch mit Websuche können Inhalte falsch wiedergegeben werden.
 
-00:02:01.795 --> 00:02:04.976
+00:01:49.333 --> 00:01:52.160
 Das Risiko sinkt, verschwindet aber nicht.
 
-00:02:06.076 --> 00:02:07.414
+00:01:53.260 --> 00:01:54.168
 Zum Mitnehmen:
 
-00:02:07.414 --> 00:02:12.764
+00:01:54.168 --> 00:01:57.801
 Flüssige Formulierungen sind kein Beleg für Richtigkeit.
 
-00:02:12.764 --> 00:02:24.610
+00:01:57.801 --> 00:02:05.845
 Je überzeugender eine Angabe klingt und je wichtiger sie für Sie ist, desto sorgfältiger sollten Sie sie am Original prüfen.
 
-00:02:24.610 --> 00:02:31.202
+00:02:05.845 --> 00:02:10.322
 Das ist übrigens auch eine wertvolle Kompetenz für Ihre Studierenden.
 
-00:02:31.202 --> 00:02:41.043
+00:02:10.322 --> 00:02:17.004
 Im nächsten Nugget geht es um eine weitere Schwäche von Sprachmodellen, die weniger offensichtlich ist:
 
-00:02:41.043 --> 00:02:46.106
+00:02:17.004 --> 00:02:20.442
 Verzerrungen, also Bias, und die Frage nach Fairness.

@@ -1,94 +1,94 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:02.878
+00:00:00.500 --> 00:00:02.290
 Willkommen zu diesem Nugget.
 
-00:00:02.878 --> 00:00:08.142
+00:00:02.290 --> 00:00:06.255
 Ihre Hochschule nutzt OpenOLAT, und Sie möchten damit starten?
 
-00:00:08.142 --> 00:00:15.699
+00:00:06.255 --> 00:00:11.945
 Dann klären wir zuerst, was OpenOLAT eigentlich ist und wie die Oberfläche aufgebaut ist.
 
-00:00:15.699 --> 00:00:25.634
+00:00:11.945 --> 00:00:19.426
 Danach wissen Sie, wo Ihre Kurse liegen, wo Sie neue Kurse anlegen und wo Sie Ihre persönlichen Einstellungen finden.
 
-00:00:26.734 --> 00:00:31.685
+00:00:20.526 --> 00:00:25.013
 OpenOLAT ist ein Lernmanagementsystem, dessen Quellcode offen ist.
 
-00:00:31.685 --> 00:00:35.736
+00:00:25.013 --> 00:00:28.684
 Ihre Hochschule betreibt es meist auf eigenen Servern.
 
-00:00:35.736 --> 00:00:37.986
+00:00:28.684 --> 00:00:30.724
 Im Mittelpunkt steht der Kurs.
 
-00:00:37.986 --> 00:00:46.162
+00:00:30.724 --> 00:00:38.135
 Er bündelt Material, Aktivitäten wie Übungen und Tests, die Kommunikation mit Studierenden und die Bewertung.
 
-00:00:46.162 --> 00:00:54.864
+00:00:38.135 --> 00:00:46.021
 Viele Inhalte, etwa Tests, liegen als eigenständige Lernressourcen vor und lassen sich in mehreren Kursen verwenden.
 
-00:00:54.864 --> 00:01:01.240
+00:00:46.021 --> 00:00:51.800
 Stellen Sie sich einen Kurs am besten als digitalen Raum Ihrer Lehrveranstaltung vor.
 
-00:01:02.140 --> 00:01:04.924
+00:00:52.700 --> 00:00:55.452
 Schauen wir auf die Hauptnavigation am oberen Rand.
 
-00:01:05.824 --> 00:01:06.333
+00:00:56.352 --> 00:00:56.851
 Erstens:
 
-00:01:06.333 --> 00:01:11.616
+00:00:56.851 --> 00:01:02.032
 Unter Kurse finden Sie alle Kurse, in denen Sie Mitglied sind, dazu Ihre Favoriten.
 
-00:01:12.516 --> 00:01:13.115
+00:01:02.932 --> 00:01:03.483
 Zweitens:
 
-00:01:13.115 --> 00:01:16.308
+00:01:03.483 --> 00:01:06.420
 Unter Gruppen liegen Übungs- und Projektgruppen.
 
-00:01:18.336 --> 00:01:18.916
+00:01:08.452 --> 00:01:09.019
 Drittens:
 
-00:01:18.916 --> 00:01:22.592
+00:01:09.019 --> 00:01:12.612
 Im Autorenbereich erstellen Sie Kurse und Lernressourcen.
 
-00:01:24.166 --> 00:01:24.842
+00:01:13.982 --> 00:01:14.499
 Viertens:
 
-00:01:24.842 --> 00:01:34.006
+00:01:14.499 --> 00:01:21.502
 Über die persönlichen Werkzeuge oben rechts erreichen Sie Ihr Profil und Ihre Einstellungen und können sich dort abmelden.
 
-00:01:35.106 --> 00:01:39.691
+00:01:22.602 --> 00:01:26.219
 Wenn Sie einen Kurs öffnen, sehen Sie links das Kursmenü.
 
-00:01:39.691 --> 00:01:47.493
+00:01:26.219 --> 00:01:32.375
 Es besteht aus Kursbausteinen, zum Beispiel einer Struktur je Woche, einem Test oder einem Forum.
 
-00:01:47.493 --> 00:01:55.457
+00:01:32.375 --> 00:01:38.658
 Als Besitzerin oder Besitzer eines Kurses erreichen Sie über die Leiste oben zusätzliche Werkzeuge.
 
-00:01:55.457 --> 00:02:03.500
+00:01:38.658 --> 00:01:45.004
 Dazu gehören die Einstellungen, die Mitgliederverwaltung, der Kurseditor und das Bewertungswerkzeug.
 
-00:02:03.500 --> 00:02:06.718
+00:01:45.004 --> 00:01:47.542
 Studierende sehen diese Werkzeuge nicht.
 
-00:02:07.818 --> 00:02:09.015
+00:01:48.642 --> 00:01:49.582
 Zum Mitnehmen:
 
-00:02:09.015 --> 00:02:14.059
+00:01:49.582 --> 00:01:53.545
 Unter Kurse finden Sie alles, worin Sie lehren oder lernen.
 
-00:02:14.059 --> 00:02:17.307
+00:01:53.545 --> 00:01:56.097
 Im Autorenbereich erstellen Sie Neues.
 
-00:02:17.307 --> 00:02:21.496
+00:01:56.097 --> 00:01:59.388
 Mehr Navigation brauchen Sie für den Start nicht.
 
-00:02:21.496 --> 00:02:27.053
+00:01:59.388 --> 00:02:03.754
 Wer in einem Kurs was sehen und tun darf, hängt von der Rolle ab.
 
-00:02:27.053 --> 00:02:30.387
+00:02:03.754 --> 00:02:06.373
 Genau darum geht es im nächsten Nugget:
 
-00:02:30.387 --> 00:02:31.926
+00:02:06.373 --> 00:02:07.582
 Rollen und Rechte.

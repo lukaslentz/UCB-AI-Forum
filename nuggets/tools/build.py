@@ -47,7 +47,17 @@ AUSSPRACHE = [
     (r"\bOpenOLAT\b", "Open Olat"), (r"\bOLAT\b", "Olat"), (r"\bClaude Code\b", "Klohd Kohd"), (r"\bClaude\b", "Klohd"),
     (r"\bCLAUDE\.md\b", "Klohd Punkt M D"), (r"\bSCORM\b", "Skorm"), (r"\bTikZ\b", "Tickz"),
     (r"\bLaTeX\b", "Latech"), (r"\bBeamer\b", "Biemer"), (r"\biframe\b", "Ei-Frehm"), (r"\bChatGPT\b", "Tschätt G P T"), (r"\bLLMs?\b", "L L M"),
-    (r"\bRAG\b", "Rack"), (r"\bQTI\b", "Q T I"), (r"\bLMS\b", "L M S"), (r"\bDSGVO\b", "D S G V O"),
+    (r"\bRAG\b", "Rack"), (r"\bQTI\b", "Q T I"), (r"\bHTML\b", "H T M L"), (r"\bScore\b", "Skohr"), (r"\bZIP\b", "Zipp"),
+    (r"\bCode\b", "Koud"), (r"\bSeiteninhalt\b", "Seiten-Inhalt"),
+    (r"\bKurseditor\b", "Kurs-Editor"), (r"\bKI-", "K I "), (r"\bKI\b", "K I"),
+    (r"\bChatbots\b", "Tschätt-Bots"), (r"\bChatbot\b", "Tschätt-Bot"), (r"\bchatten\b", "tschätten"),
+    (r"\bUrheber", "Uhrheber"), (r"\bFeed-up\b", "Fied app"), (r"\bFeed-forward\b", "Fied forwört"),
+    (r"\bExcelimport\b", "Exel-Import"), (r"\bVerb(en|s)?\b", r"Wärb\1"), (r"\bStück", "Stühck"),
+    (r"(?<=[a-zäöüß])stück", "stühck"), (r"\bMac\b", "Mäck"), (r"\bdrücken\b", "drüken"),
+    (r"\bAlternativtext", "Alternativ-Text"), (r"\bFragenpool", "Fragen-Puhl"), (r"\bRückmeldung", "Rühckmeldung"),
+    (r"\bLernressource", "Lern-Ressource"), (r"\bE-Mail-Adresse", "E-Mail Adresse"), (r"\bLerninhalt", "Lern-Inhalt"),
+    (r"\bQuelltext", "Quell-Text"), (r"\b([Ee])inbettungscode\b", r"\1in-Bettungs-Koud"),
+    (r"\b([Ee])inbett", r"\1in-Bett"), (r"\bgebettet", "ge-bettet"), (r"\bLMS\b", "L M S"), (r"\bDSGVO\b", "D S G V O"),
     (r"\bPrompts\b", "Prommpts"), (r"\bPrompt\b", "Prommpt"), (r"\bOER\b", "O E R"), (r"\bAI Act\b", "A I Äckt"),
     (r"\bLearning Analytics\b", "Lörning Änalitiks"), (r"\bFeedback\b", "Fiedbäck"), (r"\bTerminal\b", "Törminal"),
     (r"\bTutor\b", "Tutor"), (r"\bOllama\b", "Ollama"), (r"\bToken\b", "Tohken"), (r"\bMoodle\b", "Muhdl"),
@@ -132,8 +142,10 @@ def marp_quelle(text, out: Path):
     return re.sub(r"<!--\s*klick:\s*(\S+?)\s*-->", rep, text)
 
 def tts(text, wav):
+    # Text als UTF-8-Bytes übergeben und Piper UTF-8 lesen lassen (sonst unter Windows cp1252 → Umlaute als Zeichensalat)
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONUTF8": "1"}
     subprocess.run([sys.executable, "-m", "piper", "-m", str(VOICE), "-f", str(wav), "--sentence-silence", "0.35"],
-                   input=sprechtext(text), text=True, capture_output=True, check=True)
+                   input=sprechtext(text).encode("utf-8"), capture_output=True, check=True, env=env)
     return wav_len(wav)
 
 AUDIO = ["-c:a", "aac", "-b:a", "64k", "-ar", "44100", "-ac", "1"]
@@ -147,8 +159,11 @@ def seg_folie(png, wav, d, seg):
 def seg_klick(cid, note, td: Path, i, t0):
     """Clip + Sprechertext synchron: Text wird an „Erstens, Zweitens …“ geteilt, jeder Teil beginnt mit seinem Schritt."""
     info, clip = klick_info(cid), KLICK / f"{klick_name(cid)}.mp4"
-    teile = [x.strip() for x in re.split(rf"(?={ORDINAL})", note) if x.strip()]
-    marken = [m["t"] for m in info["schritte"] if isinstance(m.get("n"), int)]
+    # Teilschritte: Eintrag {"n": <Schritt>, "t": <s>, "teil": true} in der Clip-JSON, im Text eingeleitet mit
+    # „Anschließend“ oder „Zum Schluss“ (nur bei Clips mit Teilschritten als Trenner gewertet)
+    trenner = ORDINAL + (r"|\bAnschließend\b|\bZum Schluss\b" if any(m.get("teil") for m in info["schritte"]) else "")
+    teile = [x.strip() for x in re.split(rf"(?={trenner})", note) if x.strip()]
+    marken = sorted(m["t"] for m in info["schritte"] if isinstance(m.get("n"), int))
     starts = [0.0] + marken
     if len(teile) == len(marken) and marken and re.match(ORDINAL, teile[0]):
         starts = [0.0] + marken[1:]   # Text beginnt direkt mit „Erstens“: erster Teil ab Clipbeginn
@@ -159,7 +174,8 @@ def seg_klick(cid, note, td: Path, i, t0):
     segs, vtt, t = [], [], t0
     for j, (txt, a, b) in enumerate(zip(teile, starts, ends)):
         wav, seg = td / f"k{i:02}_{j:02}.wav", td / f"k{i:02}_{j:02}.mp4"
-        ad, vd = tts(txt, wav), b - a
+        # vor der nächsten Schrittmarke einfrieren: sonst zeigt das Standbild schon die Einblendung des Folgeschritts
+        ad, vd = tts(txt, wav), b - a - (0.3 if j < len(teile) - 1 and b - a > 1.0 else 0)
         d = max(ad + 0.9, vd + (0.6 if j == len(teile) - 1 else 0))
         sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.3f}", "-t", f"{vd:.3f}", "-i", str(clip), "-i", str(wav),
             "-filter_complex", f"[0:v]fps=25,scale=1280:720,tpad=stop_mode=clone:stop_duration={d:.2f},format=yuv420p[v];"
