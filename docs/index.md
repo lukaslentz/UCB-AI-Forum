@@ -45,5 +45,5 @@ Künstliche Intelligenz (KI) sinnvoll, reflektiert und rechtssicher in der Hochs
 
 !!! info "Status"
     Die Plattform befindet sich im Aufbau (Pilotphase auf GitLab Pages von gitlab.rlp.net).
-    Hintergrund und Architektur: [Konzept](konzept.md). Fehler gefunden oder etwas fehlt? Schreiben Sie der
+    Hintergrund und Architektur: [Konzept](konzept.md). Verspielter einsteigen: [Pfad-Ansicht](../). Fehler gefunden oder etwas fehlt? Schreiben Sie der
     Redaktion: `REDAKTION@HOCHSCHULE.DE`.

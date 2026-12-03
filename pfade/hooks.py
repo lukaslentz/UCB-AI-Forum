@@ -94,7 +94,7 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
             "Wer lieber direkt zu einem Bereich springt, nutzt „Alle Bereiche“ oben in der Kopfleiste. Auf großen "
             "Bildschirmen steht rechts das Inhaltsverzeichnis der aktuellen Seite. Besuchte Stationen merkt sich nur Ihr eigener "
             "Browser. Impressum, Datenschutz und Barrierefreiheit sind unten auf jeder Seite verlinkt; die "
-            "[klassische Ansicht](../../) zeigt alle Bereiche als Menü."))
+            "[klassische Ansicht](../klassisch/) zeigt alle Bereiche als Menü."))
     return markdown
 
 

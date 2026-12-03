@@ -66,8 +66,9 @@ der Hochschule gelten die dort sichtbaren Bezeichnungen; Abweichungen zur Fakten
   bleiben schematisch (claude.ai blockiert automatisierte Browser).
 
 ## Pfad-Variante
-Zweite, verspielte Fassung derselben Inhalte mit pfadbasierter Navigation (Startseite „Möchtest du … mehr verstehen /
-eine Idee umsetzen / dich inspirieren lassen“), veröffentlicht unter `/pfade/`. Konfiguration `mkdocs-pfade.yml`
+Verspielte Fassung derselben Inhalte mit pfadbasierter Navigation (Startseite „Möchtest du … mehr verstehen /
+eine Idee umsetzen / dich inspirieren lassen“), seit Dezember 2026 die **Hauptseite** (Wurzel der Pages-Adresse); die klassische Fassung (`mkdocs.yml`) liegt unter
+`/klassisch/`. Konfiguration `mkdocs-pfade.yml`
 (erbt von `mkdocs.yml`), Startseite `pfade/start.md`, Pfade/Ziele/Stationen in `pfade/pfade.json`, Hook
 `pfade/hooks.py` (prüft beim Bau jede Station samt Anker), Layout und Verhalten in `pfade/theme/assets/pfade/`.
 Neue Seiten bei Bedarf als Station in `pfade.json` eintragen. Vorschau:

@@ -8,7 +8,7 @@ title: Start
 <!-- PFADE -->
 
 <div class="pf-fuss" markdown>
-Lieber alles auf einen Blick? [Klassische Ansicht](../) ·
+Lieber alles auf einen Blick? [Klassische Ansicht](klassisch/) ·
 [Hilfe](hilfe.md) · [Konzept](konzept.md)
 
 [Impressum](impressum.md) · [Datenschutz](datenschutz.md) · [Barrierefreiheit](barrierefreiheit.md)

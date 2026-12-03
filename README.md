@@ -12,7 +12,7 @@ mkdocs serve          # http://127.0.0.1:8000
 ## Veröffentlichen
 
 - **GitLab Pages (gitlab.rlp.net):** Die Pipeline `.gitlab-ci.yml` baut bei jedem Push auf `main` beide Fassungen
-  (klassisch und Pfad-Variante unter `/pfade/`) und veröffentlicht sie über GitLab Pages.
+  (Pfad-Ansicht als Hauptseite, klassische Ansicht unter `/klassisch/`) und veröffentlicht sie über GitLab Pages.
   Adresse: siehe *Deploy → Pages* im Projekt (`site_url` wird in der Pipeline aus `CI_PAGES_URL` gesetzt).
 - **Frühere Adresse:** Bis Dezember 2026 lag die Seite auf GitHub Pages (`lukaslentz.github.io/UCB-AI-Forum`);
   dort steht nur noch eine Hinweisseite mit Weiterleitung auf die neue Adresse. Das GitHub-Repository wird

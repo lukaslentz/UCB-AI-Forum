@@ -33,7 +33,7 @@ Angaben zum Browser, und speichert diese ggf. in Server-Logs.
 Die Seite selbst setzt **keine Cookies** und verwendet **kein Tracking** (keine Webanalyse). Schriften
 werden **nicht** von externen Servern (z. B. Google Fonts) geladen. Technisch notwendige Einstellungen
 (z. B. helles/dunkles Design) werden ausschließlich lokal im Speicher Ihres Browsers (localStorage bzw.
-sessionStorage) abgelegt und nicht an uns übertragen. Das gilt auch für die Pfad-Ansicht (`/pfade/`): Der
+sessionStorage) abgelegt und nicht an uns übertragen. Das gilt auch für die Pfad-Ansicht (Startseite und Pfadleiste): Der
 gewählte Pfad und die besuchten Stationen werden im localStorage, kurzlebige Anzeigezustände (Abschlussmeldung,
 ausgeblendeter Hinweis) im sessionStorage Ihres Browsers gespeichert; nichts davon wird übertragen. Der
 sessionStorage wird beim Schließen des Tabs gelöscht, der localStorage lässt sich über die Browsereinstellungen löschen.
