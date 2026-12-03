@@ -63,6 +63,15 @@ der Hochschule gelten die dort sichtbaren Bezeichnungen; Abweichungen zur Fakten
   installierte Claude-Code-Kommandozeile, siehe `tools/desktop_clip.py`, `tools/vhs_clip.py`); Chatbot-Folien
   bleiben schematisch (claude.ai blockiert automatisierte Browser).
 
+## Pfad-Variante
+Zweite, verspielte Fassung derselben Inhalte mit pfadbasierter Navigation (Startseite „Möchtest du … mehr verstehen /
+eine Idee umsetzen / dich inspirieren lassen“), veröffentlicht unter `/pfade/`. Konfiguration `mkdocs-pfade.yml`
+(erbt von `mkdocs.yml`), Startseite `pfade/start.md`, Pfade/Ziele/Stationen in `pfade/pfade.json`, Hook
+`pfade/hooks.py` (prüft beim Bau jede Station samt Anker), Layout und Verhalten in `pfade/theme/assets/pfade/`.
+Neue Seiten bei Bedarf als Station in `pfade.json` eintragen. Vorschau:
+`.venv/Scripts/python -m mkdocs serve -f mkdocs-pfade.yml -a 127.0.0.1:8001` (Änderungen unter `pfade/` erfordern
+einen Neustart). Vor dem Push auch `mkdocs build --strict -f mkdocs-pfade.yml` ausführen.
+
 ## Speicherort
 Liegt das Repository in einem synchronisierten Ordner (z. B. Seafile, OneDrive), dürfen `.git/`, `.venv/`, `site/`,
 `nuggets/tools/node_modules/` und `nuggets/tools/voices/` nicht synchronisiert werden. Bei Seafile:

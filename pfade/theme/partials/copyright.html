@@ -1,0 +1,17 @@
+<!-- Pfad-Variante: Rechtliches auf jeder Seite verlinken (ohne Seitennavigation sonst nicht erreichbar) -->
+<div class="md-copyright">
+  <nav class="pf-recht" aria-label="Rechtliches und Hilfe">
+    <a href="{{ 'impressum/' | url }}">Impressum</a> ·
+    <a href="{{ 'datenschutz/' | url }}">Datenschutz</a> ·
+    <a href="{{ 'barrierefreiheit/' | url }}">Barrierefreiheit</a> ·
+    <a href="{{ 'hilfe/' | url }}">Hilfe</a> ·
+    <a href="https://lukaslentz.github.io/UCB-AI-Forum/">Klassische Ansicht</a>
+  </nav>
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">{{ config.copyright }}</div>
+  {% endif %}
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">Material for MkDocs</a>
+  {% endif %}
+</div>

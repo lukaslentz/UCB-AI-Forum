@@ -101,7 +101,8 @@ Markdown ist herstellerunabhängig, versionierbar und lässt sich in nahezu jede
 ## 7. Roadmap
 
 - [x] Grundstruktur, Wiki, Leitfaden, OpenOLAT-Bereich, erstes Tutorial
-- [ ] Eigenes Repository anlegen, GitHub Pages und Discussions aktivieren
+- [x] Eigenes Repository anlegen, GitHub Pages aktivieren
+- [ ] GitHub Discussions aktivieren
 - [ ] Abstimmung mit Datenschutz und Rechenzentrum
 - [ ] 5–10 weitere Tutorials (Prompting, Prüfungen, Feedback mit KI, lokale Modelle …)
 - [ ] Erste Community-Runde (z. B. Online-Sprechstunde, monatlich)

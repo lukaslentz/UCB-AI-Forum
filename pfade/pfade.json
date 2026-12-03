@@ -1,0 +1,686 @@
+{
+  "pfade": [
+    {
+      "id": "verstehen",
+      "frage": "mehr verstehen?",
+      "titel": "Mehr verstehen",
+      "text": "Erste Schritte mit dem Chatbot, wie KI funktioniert, was erlaubt ist und was gute Lehre damit ausmacht.",
+      "bild": "<svg viewBox='0 0 120 120' aria-hidden='true' focusable='false'><g class='pf-s pf-strahlen'><path d='M60 6v10'/><path d='M22 20l8 8'/><path d='M98 20l-8 8'/><path d='M6 52h12'/><path d='M102 52h12'/></g><circle cx='60' cy='52' r='30' class='pf-f1'/><path d='M48 52q12 14 24 0' class='pf-s pf-hell'/><rect x='45' y='80' width='30' height='14' rx='6' class='pf-f2'/><rect x='50' y='97' width='20' height='9' rx='4.5' class='pf-f2'/></svg>",
+      "ziele": [
+        {
+          "id": "loslegen",
+          "titel": "Einfach loslegen",
+          "text": "Was generative KI ist, die ersten Schritte mit einem Chatbot und gute Prompts: der schnellste Einstieg.",
+          "stationen": [
+            {
+              "titel": "Was ist generative KI?",
+              "art": "Nugget",
+              "url": "nuggets/1-einstieg/",
+              "anker": "was-ist-generative-ki"
+            },
+            {
+              "titel": "Erste Schritte mit einem Chatbot",
+              "art": "Nugget",
+              "url": "nuggets/1-einstieg/",
+              "anker": "erste-schritte-mit-einem-chatbot"
+            },
+            {
+              "titel": "Gute Prompts in fünf Minuten",
+              "art": "Nugget",
+              "url": "nuggets/1-einstieg/",
+              "anker": "gute-prompts-in-funf-minuten"
+            },
+            {
+              "titel": "Begriffe nachschlagen",
+              "art": "Glossar",
+              "url": "wiki/glossar/"
+            }
+          ]
+        },
+        {
+          "id": "ki",
+          "titel": "Wie KI tickt",
+          "text": "Vom Sprachmodell über Halluzinationen bis zum Agenten: die Grundlagen in kurzen Videos.",
+          "stationen": [
+            {
+              "titel": "Wie ein Sprachmodell funktioniert",
+              "art": "Nugget",
+              "url": "nuggets/3-ki-verstehen/",
+              "anker": "wie-ein-sprachmodell-funktioniert"
+            },
+            {
+              "titel": "Token und Kontextfenster",
+              "art": "Nugget",
+              "url": "nuggets/3-ki-verstehen/",
+              "anker": "token-und-kontextfenster"
+            },
+            {
+              "titel": "Halluzinationen erkennen und vermeiden",
+              "art": "Nugget",
+              "url": "nuggets/3-ki-verstehen/",
+              "anker": "halluzinationen-erkennen-und-vermeiden"
+            },
+            {
+              "titel": "Bias und Fairness",
+              "art": "Nugget",
+              "url": "nuggets/3-ki-verstehen/",
+              "anker": "bias-und-fairness"
+            },
+            {
+              "titel": "Vom Chatbot zum Agenten",
+              "art": "Nugget",
+              "url": "nuggets/3-ki-verstehen/",
+              "anker": "vom-chatbot-zum-agenten"
+            }
+          ]
+        },
+        {
+          "id": "recht",
+          "titel": "Was erlaubt ist",
+          "text": "Recht, Datenschutz, Transparenz und Ethik, kurz erklärt und mit Literatur belegt.",
+          "stationen": [
+            {
+              "titel": "Datenschutz und Recht in Kürze",
+              "art": "Nugget",
+              "url": "nuggets/1-einstieg/",
+              "anker": "was-darf-ich-datenschutz-und-recht-in-kurze"
+            },
+            {
+              "titel": "Rechtlicher Rahmen",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "recht"
+            },
+            {
+              "titel": "Datenschutz und Datensouveränität",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "datenschutz"
+            },
+            {
+              "titel": "Lokale Modelle für sensible Daten",
+              "art": "Nugget",
+              "url": "nuggets/4-fortgeschrittene/",
+              "anker": "lokale-modelle-fur-sensible-daten"
+            },
+            {
+              "titel": "Transparenz und Kommunikation",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "transparenz"
+            },
+            {
+              "titel": "Ethik, Fairness, Nachhaltigkeit",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "ethik"
+            },
+            {
+              "titel": "Zum Weiterlesen",
+              "art": "Literatur",
+              "url": "leitfaden/literatur/"
+            }
+          ]
+        },
+        {
+          "id": "didaktik",
+          "titel": "Gute Lehre mit KI",
+          "text": "Lernziele, Constructive Alignment, aktivierende Methoden und Feedback, dazu die Grundsätze aus dem Leitfaden.",
+          "stationen": [
+            {
+              "titel": "Lernziele kompetenzorientiert formulieren",
+              "art": "Nugget",
+              "url": "nuggets/2-didaktik/",
+              "anker": "lernziele-kompetenzorientiert-formulieren"
+            },
+            {
+              "titel": "Constructive Alignment",
+              "art": "Nugget",
+              "url": "nuggets/2-didaktik/",
+              "anker": "constructive-alignment"
+            },
+            {
+              "titel": "Aktivierende Methoden mit und ohne KI",
+              "art": "Nugget",
+              "url": "nuggets/2-didaktik/",
+              "anker": "aktivierende-methoden-mit-und-ohne-ki"
+            },
+            {
+              "titel": "Formatives Feedback, auch KI-gestützt",
+              "art": "Nugget",
+              "url": "nuggets/2-didaktik/",
+              "anker": "formatives-feedback-auch-ki-gestutzt"
+            },
+            {
+              "titel": "Grundhaltung",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "grundhaltung"
+            },
+            {
+              "titel": "Didaktische Gestaltung",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "didaktik"
+            },
+            {
+              "titel": "Eigene Kompetenz aufbauen",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "kompetenz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umsetzen",
+      "frage": "eine Idee umsetzen?",
+      "titel": "Eine Idee umsetzen",
+      "text": "Eine KI-Aufgabe gestalten, einen OpenOLAT-Kurs bauen, Tests, Videos und Folien erstellen, mit KI-Agenten arbeiten.",
+      "bild": "<svg viewBox='0 0 120 120' aria-hidden='true' focusable='false'><path d='M50 86q10 30 20 0z' class='pf-f4 pf-flamme'/><path d='M42 62L24 84l20-3z' class='pf-f2'/><path d='M78 62l18 22-20-3z' class='pf-f2'/><path d='M60 8c22 16 28 44 19 74H41C32 52 38 24 60 8z' class='pf-f1'/><circle cx='60' cy='44' r='11' class='pf-f3'/><circle cx='60' cy='44' r='6' class='pf-f2'/></svg>",
+      "ziele": [
+        {
+          "id": "aufgabe",
+          "titel": "Eine KI-Aufgabe oder Prüfung gestalten",
+          "text": "Prüfen, wenn KI mit im Raum ist: Formate, klare Regeln für die Veranstaltung und eine Aufgabenvorlage zum kritischen Prüfen.",
+          "stationen": [
+            {
+              "titel": "Prüfen im KI-Zeitalter",
+              "art": "Nugget",
+              "url": "nuggets/2-didaktik/",
+              "anker": "prufen-im-ki-zeitalter"
+            },
+            {
+              "titel": "Prüfungen",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "pruefungen"
+            },
+            {
+              "titel": "KI-Regeln im Kurs transparent machen",
+              "art": "Nugget",
+              "url": "nuggets/7-fortgeschrittene-themen/",
+              "anker": "ki-regeln-im-kurs-transparent-machen"
+            },
+            {
+              "titel": "Textbaustein „KI-Regeln dieser Veranstaltung“",
+              "art": "Vorlage",
+              "url": "openolat/vorlage/",
+              "anker": "textbaustein-ki-regeln-dieser-veranstaltung"
+            },
+            {
+              "titel": "Aufgabe „KI-Antwort kritisch prüfen“",
+              "art": "Vorlage",
+              "url": "openolat/vorlage/",
+              "anker": "textbaustein-aufgabe-ki-antwort-kritisch-prufen"
+            }
+          ]
+        },
+        {
+          "id": "kurs",
+          "titel": "Einen OpenOLAT-Kurs anlegen",
+          "text": "Oberfläche, Rollen, Kurs anlegen und publizieren, Kursart wählen: mit Klick-für-Klick-Videos und Kursvorlage.",
+          "stationen": [
+            {
+              "titel": "Drei Grundsätze",
+              "art": "Überblick",
+              "url": "openolat/",
+              "anker": "drei-grundsatze"
+            },
+            {
+              "titel": "Was ist OpenOLAT?",
+              "art": "Nugget",
+              "url": "nuggets/5-openolat-grundlagen/",
+              "anker": "was-ist-openolat-oberflache-und-navigation"
+            },
+            {
+              "titel": "Rollen und Rechte",
+              "art": "Nugget",
+              "url": "nuggets/5-openolat-grundlagen/",
+              "anker": "rollen-und-rechte"
+            },
+            {
+              "titel": "Einen Kurs anlegen",
+              "art": "Nugget",
+              "url": "nuggets/5-openolat-grundlagen/",
+              "anker": "einen-kurs-anlegen"
+            },
+            {
+              "titel": "Kurseditor und Publizieren",
+              "art": "Nugget",
+              "url": "nuggets/5-openolat-grundlagen/",
+              "anker": "kurseditor-und-publizieren"
+            },
+            {
+              "titel": "Lernpfad oder herkömmlicher Kurs?",
+              "art": "Nugget",
+              "url": "nuggets/6-openolat-kursaufbau/",
+              "anker": "lernpfad-oder-herkommlicher-kurs"
+            },
+            {
+              "titel": "Kursvorlage „Lehrveranstaltung mit KI“",
+              "art": "Vorlage",
+              "url": "openolat/vorlage/"
+            }
+          ]
+        },
+        {
+          "id": "ausbauen",
+          "titel": "Den OpenOLAT-Kurs ausbauen",
+          "text": "Wochenstruktur, Kursbausteine, Mitglieder und Bewertung, barrierefrei und startklar fürs Semester.",
+          "stationen": [
+            {
+              "titel": "Kursaufbau Schritt für Schritt",
+              "art": "Anleitung",
+              "url": "openolat/kursaufbau/"
+            },
+            {
+              "titel": "Kursstruktur Woche für Woche anlegen",
+              "art": "Nugget",
+              "url": "nuggets/6-openolat-kursaufbau/",
+              "anker": "kursstruktur-woche-fur-woche-anlegen"
+            },
+            {
+              "titel": "Die wichtigsten Kursbausteine",
+              "art": "Nugget",
+              "url": "nuggets/6-openolat-kursaufbau/",
+              "anker": "die-wichtigsten-kursbausteine"
+            },
+            {
+              "titel": "Lernressourcen",
+              "art": "Nugget",
+              "url": "nuggets/5-openolat-grundlagen/",
+              "anker": "lernressourcen"
+            },
+            {
+              "titel": "Mitglieder, Gruppen und Freigabe",
+              "art": "Nugget",
+              "url": "nuggets/6-openolat-kursaufbau/",
+              "anker": "mitglieder-gruppen-und-freigabe"
+            },
+            {
+              "titel": "Bewertungswerkzeug und Lernfortschritt",
+              "art": "Nugget",
+              "url": "nuggets/7-fortgeschrittene-themen/",
+              "anker": "bewertungswerkzeug-und-lernfortschritt-nutzen"
+            },
+            {
+              "titel": "Barrierefreie Kurse",
+              "art": "Nugget",
+              "url": "nuggets/7-fortgeschrittene-themen/",
+              "anker": "barrierefreie-kurse"
+            },
+            {
+              "titel": "Checkliste vor dem Semesterstart",
+              "art": "Checkliste",
+              "url": "openolat/checkliste/"
+            }
+          ]
+        },
+        {
+          "id": "tests",
+          "titel": "Selbsttests und SCORM",
+          "text": "Quizfragen mit KI erstellen, Tests mit ausgelosten Werten bauen, Punkte nach OpenOLAT übertragen.",
+          "stationen": [
+            {
+              "titel": "Quizfragen mit KI erstellen",
+              "art": "Nugget",
+              "url": "nuggets/7-fortgeschrittene-themen/",
+              "anker": "quizfragen-mit-ki-erstellen-und-nach-openolat-bringen"
+            },
+            {
+              "titel": "Tests und Aufgaben einrichten",
+              "art": "Nugget",
+              "url": "nuggets/6-openolat-kursaufbau/",
+              "anker": "tests-und-aufgaben-einrichten"
+            },
+            {
+              "titel": "SCORM-Lerneinheiten erstellen",
+              "art": "Nugget",
+              "url": "nuggets/8-scorm-und-video/",
+              "anker": "scorm-lerneinheiten-erstellen"
+            },
+            {
+              "titel": "Tests mit ausgelosten Werten",
+              "art": "Nugget",
+              "url": "nuggets/8-scorm-und-video/",
+              "anker": "tests-mit-ausgelosten-werten"
+            },
+            {
+              "titel": "Multiple Choice aus Folien",
+              "art": "Nugget",
+              "url": "nuggets/8-scorm-und-video/",
+              "anker": "multiple-choice-aus-folien"
+            },
+            {
+              "titel": "SCORM erstellen: Inhalt getrennt vom Layout",
+              "art": "Anleitung",
+              "url": "openolat/scorm/",
+              "anker": "1-scorm-erstellen-das-prinzip-inhalt-getrennt-vom-layout"
+            },
+            {
+              "titel": "In OpenOLAT einbinden",
+              "art": "Anleitung",
+              "url": "openolat/scorm/",
+              "anker": "5-in-openolat-einbinden-punkte-ubertragen-schwelle-setzen"
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "titel": "Videos einbinden",
+          "text": "Video nach Panopto hochladen, freigeben und in OpenOLAT oder SCORM einbetten.",
+          "stationen": [
+            {
+              "titel": "Videos über Panopto einbinden",
+              "art": "Nugget",
+              "url": "nuggets/8-scorm-und-video/",
+              "anker": "videos-uber-panopto-einbinden"
+            },
+            {
+              "titel": "Video nach Panopto hochladen",
+              "art": "Anleitung",
+              "url": "openolat/video-panopto/",
+              "anker": "1-video-nach-panopto-hochladen"
+            },
+            {
+              "titel": "Freigabe und Einbettungscode",
+              "art": "Anleitung",
+              "url": "openolat/video-panopto/",
+              "anker": "2-freigabe-einstellen-und-einbettungscode-kopieren"
+            },
+            {
+              "titel": "In OpenOLAT einbetten",
+              "art": "Anleitung",
+              "url": "openolat/video-panopto/",
+              "anker": "3-in-openolat-einbetten-kursbaustein-html-seite"
+            },
+            {
+              "titel": "Videos in SCORM",
+              "art": "Nugget",
+              "url": "nuggets/8-scorm-und-video/",
+              "anker": "videos-in-scorm"
+            },
+            {
+              "titel": "Videos in SCORM-Lerneinheiten",
+              "art": "Anleitung",
+              "url": "openolat/video-panopto/",
+              "anker": "videos-in-scorm-lerneinheiten"
+            }
+          ]
+        },
+        {
+          "id": "folien",
+          "titel": "Folien gestalten",
+          "text": "LaTeX Beamer oder PowerPoint, Grafiken mit TikZ und ein Beispiel aus der Vorlesung.",
+          "stationen": [
+            {
+              "titel": "LaTeX Beamer oder PowerPoint?",
+              "art": "Nugget",
+              "url": "nuggets/9-folien/",
+              "anker": "latex-beamer-oder-powerpoint"
+            },
+            {
+              "titel": "Beamer oder PowerPoint im Überblick",
+              "art": "Überblick",
+              "url": "folien/"
+            },
+            {
+              "titel": "Grafiken mit TikZ als standalone",
+              "art": "Nugget",
+              "url": "nuggets/9-folien/",
+              "anker": "grafiken-mit-tikz-als-standalone"
+            },
+            {
+              "titel": "TikZ-Grafiken Schritt für Schritt",
+              "art": "Anleitung",
+              "url": "folien/tikz-standalone/"
+            },
+            {
+              "titel": "Beispiel: Vorlesungsfolien in Beamer",
+              "art": "Nugget",
+              "url": "nuggets/9-folien/",
+              "anker": "beispiel-vorlesungsfolien-in-beamer"
+            },
+            {
+              "titel": "Beispiel: Technische Mechanik II",
+              "art": "Beispiel",
+              "url": "folien/beispiel-tm2/"
+            }
+          ]
+        },
+        {
+          "id": "agent",
+          "titel": "Mit einem KI-Agenten arbeiten",
+          "text": "Claude Code mit Desktop-App oder Terminal: erst planen lassen, dann prüfen.",
+          "stationen": [
+            {
+              "titel": "Vom Chatbot zum Agenten",
+              "art": "Nugget",
+              "url": "nuggets/3-ki-verstehen/",
+              "anker": "vom-chatbot-zum-agenten"
+            },
+            {
+              "titel": "Claude Code in zehn Minuten installieren",
+              "art": "Nugget",
+              "url": "nuggets/4-fortgeschrittene/",
+              "anker": "claude-code-in-zehn-minuten-installieren"
+            },
+            {
+              "titel": "Schnellstart mit der Desktop-App",
+              "art": "Tutorial",
+              "url": "tutorials/claude-desktop-schnellstart/"
+            },
+            {
+              "titel": "Schnellstart im Terminal",
+              "art": "Tutorial",
+              "url": "tutorials/claude-code-schnellstart/"
+            },
+            {
+              "titel": "Agentisch arbeiten: Ziel, Plan, Prüfung",
+              "art": "Nugget",
+              "url": "nuggets/4-fortgeschrittene/",
+              "anker": "agentisch-arbeiten-ziel-plan-prufung"
+            },
+            {
+              "titel": "Vom Handy aus weitersteuern",
+              "art": "Tutorial",
+              "url": "tutorials/claude-remote-control/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspirieren",
+      "frage": "dich inspirieren lassen?",
+      "titel": "Dich inspirieren lassen",
+      "text": "Fertige Beispiele aus der Lehre, Ideen für die nächste Sitzung und eine Community, die gerade entsteht.",
+      "bild": "<svg viewBox='0 0 120 120' aria-hidden='true' focusable='false'><path d='M54 12l9 33 33 9-33 9-9 33-9-33-33-9 33-9z' class='pf-f1'/><path d='M93 72l4 13 13 4-13 4-4 13-4-13-13-4 13-4z' class='pf-f2 pf-funkeln'/><circle cx='96' cy='24' r='7' class='pf-f2 pf-funkeln pf-spaet'/><circle cx='22' cy='96' r='5' class='pf-f4'/></svg>",
+      "ziele": [
+        {
+          "id": "beispiele",
+          "titel": "Beispiele aus der Lehre",
+          "text": "Fertiges Material zum Anschauen und Nachbauen: Folien aus einer Vorlesung, ein SCORM-Selbsttest, eine Kursvorlage und ein KI-Tutor.",
+          "stationen": [
+            {
+              "titel": "Vorlesungsfolien „Technische Mechanik II“",
+              "art": "Beispiel",
+              "url": "folien/beispiel-tm2/"
+            },
+            {
+              "titel": "SCORM-Beispielpaket zum Ausprobieren",
+              "art": "Beispiel",
+              "url": "openolat/scorm/",
+              "anker": "beispielpaket-zum-ausprobieren"
+            },
+            {
+              "titel": "Kursvorlage „Lehrveranstaltung mit KI“",
+              "art": "Vorlage",
+              "url": "openolat/vorlage/",
+              "anker": "struktur"
+            },
+            {
+              "titel": "Einen KI-Tutor mit Leitplanken bauen",
+              "art": "Nugget",
+              "url": "nuggets/4-fortgeschrittene/",
+              "anker": "einen-ki-tutor-mit-leitplanken-bauen"
+            }
+          ]
+        },
+        {
+          "id": "ideen",
+          "titel": "Ideen für die nächste Sitzung",
+          "text": "Bewährte Einsatzmuster, ein Plan für die erste eigene Veranstaltung und kurze Nuggets, die sich gleich ausprobieren lassen.",
+          "stationen": [
+            {
+              "titel": "KI in der ersten eigenen Veranstaltung",
+              "art": "Nugget",
+              "url": "nuggets/1-einstieg/",
+              "anker": "ki-in-der-ersten-eigenen-veranstaltung"
+            },
+            {
+              "titel": "Bewährte Einsatzmuster",
+              "art": "Leitfaden",
+              "url": "leitfaden/",
+              "anker": "42-bewahrte-einsatzmuster"
+            },
+            {
+              "titel": "Mit eigenen Materialien arbeiten",
+              "art": "Nugget",
+              "url": "nuggets/4-fortgeschrittene/",
+              "anker": "mit-eigenen-materialien-arbeiten"
+            },
+            {
+              "titel": "Weiter stöbern: alle Nuggets",
+              "art": "Überblick",
+              "url": "nuggets/"
+            }
+          ]
+        },
+        {
+          "id": "community",
+          "titel": "Community im Aufbau",
+          "text": "Der Austausch fängt gerade erst an. Hier steht, wie er gedacht ist, wo er stattfinden soll und welche Netzwerke es schon gibt.",
+          "stationen": [
+            {
+              "titel": "Die Community",
+              "art": "Überblick",
+              "url": "community/"
+            },
+            {
+              "titel": "Diskussion",
+              "art": "Community",
+              "url": "community/diskussion/"
+            },
+            {
+              "titel": "Mitglieder",
+              "art": "Community",
+              "url": "community/mitglieder/"
+            },
+            {
+              "titel": "Links zu Netzwerken und Leitlinien",
+              "art": "Community",
+              "url": "community/links/"
+            },
+            {
+              "titel": "Wie es weitergehen soll",
+              "art": "Konzept",
+              "url": "konzept/",
+              "anker": "7-roadmap"
+            }
+          ]
+        },
+        {
+          "id": "mitmachen",
+          "titel": "Selbst etwas beitragen",
+          "text": "Wünsche einreichen, Material teilen, im Wiki mitschreiben oder ein Nugget bauen, gern als eine der Ersten.",
+          "stationen": [
+            {
+              "titel": "Wünsche und Anregungen",
+              "art": "Mitmachen",
+              "url": "community/wuensche/"
+            },
+            {
+              "titel": "Material beitragen",
+              "art": "Mitmachen",
+              "url": "community/dateien/",
+              "anker": "material-beitragen"
+            },
+            {
+              "titel": "Kurse wiederverwenden und als OER teilen",
+              "art": "Nugget",
+              "url": "nuggets/7-fortgeschrittene-themen/",
+              "anker": "kurse-wiederverwenden-und-als-oer-teilen"
+            },
+            {
+              "titel": "Im Wiki mitschreiben",
+              "art": "Mitmachen",
+              "url": "wiki/",
+              "anker": "mitschreiben"
+            },
+            {
+              "titel": "Selbst ein Nugget erstellen",
+              "art": "Mitmachen",
+              "url": "nuggets/",
+              "anker": "selbst-ein-nugget-erstellen"
+            },
+            {
+              "titel": "Ein Tutorial schreiben",
+              "art": "Vorlage",
+              "url": "tutorials/_vorlage/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bereiche": [
+    {
+      "titel": "Nuggets",
+      "url": "nuggets/",
+      "text": "Kurze Präsentationen mit vertonten Videos"
+    },
+    {
+      "titel": "Leitfaden",
+      "url": "leitfaden/",
+      "text": "Grundhaltung, Recht, Didaktik, Prüfungen, mit Literatur"
+    },
+    {
+      "titel": "OpenOLAT",
+      "url": "openolat/",
+      "text": "Kursaufbau, Vorlage, SCORM, Videos über Panopto"
+    },
+    {
+      "titel": "Folien",
+      "url": "folien/",
+      "text": "LaTeX Beamer, PowerPoint, TikZ"
+    },
+    {
+      "titel": "Tutorials",
+      "url": "tutorials/",
+      "text": "Schritt für Schritt mit Claude Code"
+    },
+    {
+      "titel": "Wiki und Glossar",
+      "url": "wiki/",
+      "text": "Begriffe nachschlagen und mitschreiben"
+    },
+    {
+      "titel": "Community",
+      "url": "community/",
+      "text": "Diskussion, Material, Wünsche, Links (im Aufbau)"
+    },
+    {
+      "titel": "Konzept",
+      "url": "konzept/",
+      "text": "Ziele, Bausteine und Roadmap der Plattform"
+    },
+    {
+      "titel": "Hilfe",
+      "url": "hilfe/",
+      "text": "Bedienung und Seitenassistent"
+    }
+  ]
+}

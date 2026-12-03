@@ -25,6 +25,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: mkdocs build --strict -d site
+      - name: Pfad-Variante unter /pfade/ bauen
+        run: mkdocs build --strict -f mkdocs-pfade.yml -d site/pfade
       - name: Keine externen Schriften (Datenschutz)
         run: "! grep -rlE 'fonts.googleapis|fonts.gstatic' site"
       - name: Auf gh-pages veröffentlichen

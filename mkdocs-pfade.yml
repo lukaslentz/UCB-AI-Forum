@@ -1,0 +1,33 @@
+# Verspielte Variante mit pfadbasierter Navigation („Möchtest du … mehr verstehen / eine Idee umsetzen /
+# dich inspirieren lassen“). Gleiche Inhalte wie die klassische Seite (docs/), eigene Startseite und Pfadleiste.
+#   Vorschau:  .venv/Scripts/python -m mkdocs serve -f mkdocs-pfade.yml -a 127.0.0.1:8001
+#   Bauen:     .venv/Scripts/python -m mkdocs build --strict -f mkdocs-pfade.yml
+# Pfade, Ziele und Stationen: pfade/pfade.json (wird beim Bau gegen die erzeugten Seiten geprüft).
+INHERIT: mkdocs.yml
+site_name: KI in der Lehre – Pfade
+site_url: https://lukaslentz.github.io/UCB-AI-Forum/pfade/
+site_dir: site-pfade
+theme:
+  custom_dir: pfade/theme
+  features:
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+hooks:
+  - pfade/hooks.py
+extra_css:
+  - stylesheets/ucb.css
+  - assets/pfade/pfade.css
+extra_javascript:
+  - javascripts/assistent.js
+  - assets/pfade/pfade-daten.js
+  - assets/pfade/pfade.js
+nav:
+  - Start: index.md
+  - Hilfe: hilfe.md
+  - Rechtliches:
+      - Impressum: impressum.md
+      - Datenschutz: datenschutz.md
+      - Barrierefreiheit: barrierefreiheit.md

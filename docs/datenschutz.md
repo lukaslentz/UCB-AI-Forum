@@ -34,7 +34,11 @@ Die Seite selbst setzt **keine Cookies** und verwendet **kein Tracking** (keine 
 werden **nicht** von externen Servern (z. B. Google Fonts) geladen. Technisch notwendige Einstellungen
 (z. B. helles/dunkles Design) und – falls die Repository-Anzeige aktiv ist (Abschnitt 7) – zwischengespeicherte
 Repository-Kennzahlen werden ausschließlich lokal im Speicher Ihres Browsers (localStorage bzw.
-sessionStorage) abgelegt und nicht an uns übertragen.
+sessionStorage) abgelegt und nicht an uns übertragen. Das gilt auch für die Pfad-Ansicht (`/pfade/`): Der
+gewählte Pfad und die besuchten Stationen werden im localStorage, kurzlebige Anzeigezustände (Abschlussmeldung,
+ausgeblendeter Hinweis) im sessionStorage Ihres Browsers gespeichert; nichts davon wird übertragen. Der
+sessionStorage wird beim Schließen des Tabs gelöscht, der localStorage lässt sich über die Browsereinstellungen löschen.
+`[PRÜFEN: Einordnung nach § 25 Abs. 2 TDDDG mit Datenschutzbeauftragter:m abstimmen]`
 `[PRÜFEN: Gilt dies weiterhin, falls Erweiterungen oder eingebettete Inhalte ergänzt werden?]`
 
 ## 4. GitHub Discussions und Issues

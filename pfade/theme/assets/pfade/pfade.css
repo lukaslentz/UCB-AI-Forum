@@ -1,0 +1,393 @@
+/* Pfad-Variante: verspielteres Layout auf Basis von ucb.css (UCB-Grün bleibt Leitfarbe).
+ * Jeder Pfad hat eine eigene Farbe: verstehen = Grün, umsetzen = Orange, inspirieren = UCB-Blau.
+ * Keine externen Schriften oder Ressourcen; Grafiken sind Inline-SVG bzw. data-URIs. */
+
+:root {
+  --pf-bg: #fbf8f2;
+  --pf-flaeche: #ffffff;
+  --pf-text: #1d1d1f;
+  --pf-text-2: #55555b;
+  --pf-linie: rgba(0, 0, 0, 0.09);
+  --pf-schatten: 0 1px 2px rgba(0, 0, 0, 0.06), 0 10px 30px -12px rgba(0, 0, 0, 0.18);
+  --pf-glas: rgba(255, 255, 255, 0.9);
+  --pf-gelb: #ffc53d;
+  --pf-rund: 24px;
+  --pf-feder: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+[data-md-color-scheme="slate"] {
+  --pf-bg: #17191c;
+  --pf-flaeche: #22252a;
+  --pf-text: #f2f2f4;
+  --pf-text-2: #b4b4bb;
+  --pf-linie: rgba(255, 255, 255, 0.1);
+  --pf-schatten: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px -14px rgba(0, 0, 0, 0.7);
+  --pf-glas: rgba(34, 37, 42, 0.92);
+}
+
+/* Pfadfarben: c = Fläche/Grafik, c2 = hell, weich = Hintergrund, text = Schrift (AA), knopf = Knopf mit weißer Schrift */
+.pf-c-verstehen  { --pf-rand: #2f9e44; --pf-fuell: #b2f2bb; --pf-c: #2f9e44; --pf-c2: #b2f2bb; --pf-weich: #ebfbee; --pf-c-text: #1e6428; --pf-knopf: #22742e; }
+.pf-c-umsetzen   { --pf-rand: #c2410c; --pf-fuell: #ffd8a8; --pf-c: #fd7e14; --pf-c2: #ffd8a8; --pf-weich: #fff4e6; --pf-c-text: #9a3f07; --pf-knopf: #c2410c; }
+.pf-c-inspirieren{ --pf-rand: #003b5c; --pf-fuell: #b9d4e6; --pf-c: #003b5c; --pf-c2: #9cc3dc; --pf-weich: #e8f1f7; --pf-c-text: #003b5c; --pf-knopf: #003b5c; }   /* UCB-Blau #003B5C (umwelt-campus.de) */
+[data-md-color-scheme="slate"] .pf-c-verstehen, [data-md-color-scheme="slate"].pf-c-verstehen { --pf-rand: #51cf66; --pf-fuell: #24452c; --pf-c2: #2b8a3e; --pf-weich: #1d2b21; --pf-c-text: #8ce99a; }
+[data-md-color-scheme="slate"] .pf-c-umsetzen, [data-md-color-scheme="slate"].pf-c-umsetzen { --pf-rand: #fd7e14; --pf-fuell: #4a2f17; --pf-c2: #d9480f; --pf-weich: #2f241b; --pf-c-text: #ffc078; }
+[data-md-color-scheme="slate"] .pf-c-inspirieren, [data-md-color-scheme="slate"].pf-c-inspirieren { --pf-rand: #5fa8d3; --pf-fuell: #1c3a4f; --pf-c: #4f9fd0; --pf-c2: #2f6f97; --pf-weich: #172430; --pf-c-text: #9fcbe8; --pf-knopf: #1f6a99; }
+
+/* ---------- Grundlayout ---------- */
+[data-md-color-scheme="default"] { --md-default-bg-color: var(--pf-bg); }
+[data-md-color-scheme="slate"]   { --md-default-bg-color: var(--pf-bg); }
+body { background-color: var(--pf-bg); }
+
+/* Überschriften: freundlich statt Versalien, Akzent als Wellenlinie */
+.md-typeset h1, .md-typeset h2, .md-typeset h3 { text-transform: none; letter-spacing: -0.01em; }
+.md-typeset h1 { font-weight: 800; }
+.md-typeset h2 { font-weight: 750; }
+.md-typeset h1::after {        /* Wellenlinie in der Farbe des aktiven Pfads (sonst UCB-Grün) */
+  width: 64px; height: 10px; border-radius: 0;
+  background: var(--pf-rand, #2f9e44);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 10'%3E%3Cpath d='M2 6q6-6 12 0t12 0 12 0 12 0 12 0' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 0 0 / 64px 10px;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 10'%3E%3Cpath d='M2 6q6-6 12 0t12 0 12 0 12 0 12 0' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 0 0 / 64px 10px;
+}
+/* Inhaltsseiten auf einem Pfad: Zwischenüberschriften in Pfadfarbe */
+body[class*="pf-c-"] .md-typeset h2 { color: var(--pf-c-text); }
+.pf-startseite .md-top { display: none; }   /* würde die Türen überdecken */
+
+/* Kopfleiste: Alle Bereiche */
+.md-header a.pf-alle {
+  flex: none; margin: 0 0.4rem; padding: 0.3rem 0.8rem; border-radius: 999px; white-space: nowrap;
+  font-size: 0.68rem; font-weight: 700; color: var(--md-primary-bg-color); text-decoration: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.6); transition: background-color 0.2s;
+}
+.md-header a.pf-alle:hover, .md-header a.pf-alle:focus-visible { background: rgba(255, 255, 255, 0.18); }
+.md-header a.pf-alle:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.md-header { box-shadow: none; }
+.md-header::after {           /* Wellenkante unter der grünen Kopfleiste */
+  content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 10px; pointer-events: none;
+  background: var(--md-primary-fg-color);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10' preserveAspectRatio='none'%3E%3Cpath d='M0 0h40v2q-10 8-20 0T0 2z' fill='%23298836'/%3E%3C/svg%3E") repeat-x 0 0 / 40px 10px;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10' preserveAspectRatio='none'%3E%3Cpath d='M0 0h40v2q-10 8-20 0T0 2z' fill='%23298836'/%3E%3C/svg%3E") repeat-x 0 0 / 40px 10px;
+}
+.md-typeset .admonition, .md-typeset details { border-radius: 16px; }
+.md-typeset .md-button { border-radius: 999px; text-transform: none; letter-spacing: 0; }
+.md-typeset figure.klick-video, .md-typeset video, .md-typeset img { border-radius: 14px; }
+
+/* ---------- SVG-Bilder ---------- */
+.pf-bild svg, .pf-mini-bild svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.pf-f1 { fill: var(--pf-c); }
+.pf-f2 { fill: var(--pf-c2); }
+.pf-f3 { fill: #fff; }
+.pf-f4 { fill: var(--pf-gelb); }
+.pf-s { fill: none; stroke: var(--pf-c); stroke-width: 6; stroke-linecap: round; }
+.pf-s.pf-hell { stroke: #fff; stroke-width: 5; }
+.pf-strahlen, .pf-flamme, .pf-funkeln { transform-box: fill-box; transform-origin: center; }
+
+/* ---------- Startseite ---------- */
+.md-typeset .pf-start { max-width: 1100px; margin: 0 auto; }
+.pf-held { position: relative; text-align: center; padding: 1.5rem 0 1rem; }
+.pf-held::before {            /* bunte Farbwolken im Hintergrund */
+  content: ""; position: absolute; inset: -2rem 0 auto; height: 22rem; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(closest-side, rgba(47, 158, 68, 0.16), transparent) 10% 30% / 18rem 18rem no-repeat,
+    radial-gradient(closest-side, rgba(253, 126, 20, 0.16), transparent) 52% 0% / 16rem 16rem no-repeat,
+    radial-gradient(closest-side, rgba(0, 59, 92, 0.16), transparent) 90% 40% / 18rem 18rem no-repeat;
+}
+.md-typeset .pf-dachzeile {
+  display: inline-block; margin: 0 0 0.6rem; padding: 0.25rem 0.8rem; border-radius: 999px;
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; color: var(--pf-text-2);
+  background: var(--pf-flaeche); box-shadow: var(--pf-schatten);
+}
+.md-typeset h1.pf-frage {
+  font-size: clamp(2.2rem, 6vw, 3.8rem); line-height: 1.05; margin: 0 0 1.6rem; color: var(--pf-text);
+}
+.md-typeset h1.pf-frage::after { margin-left: auto; margin-right: auto; width: 120px; -webkit-mask-size: 120px 10px; mask-size: 120px 10px; }
+
+.pf-tueren { scroll-margin-top: 4.5rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+.md-typeset a.pf-tuer {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+  padding: 1.6rem 1.3rem 1.3rem; border-radius: 28px; text-align: center; text-decoration: none;
+  color: var(--pf-text); background: var(--pf-weich); border: 2px solid transparent;
+  box-shadow: var(--pf-schatten);
+  transition: transform 0.35s var(--pf-feder), box-shadow 0.25s, opacity 0.25s, border-color 0.2s;
+}
+.md-typeset a.pf-tuer:hover, .md-typeset a.pf-tuer:focus-visible {
+  transform: translateY(-6px) rotate(-1deg); border-color: var(--pf-c);
+  box-shadow: 0 18px 40px -16px var(--pf-c);
+}
+.md-typeset a.pf-tuer:nth-child(2):hover, .md-typeset a.pf-tuer:nth-child(2):focus-visible { transform: translateY(-6px) rotate(1deg); }
+.md-typeset a.pf-tuer:active { transform: translateY(-1px) scale(0.98); }
+.md-typeset a.pf-tuer:focus-visible { outline: 3px solid var(--pf-rand); outline-offset: 3px; }
+.pf-tuer .pf-bild { width: 96px; height: 96px; animation: pf-schweben 2.4s ease-in-out 1; }
+.pf-tuer:nth-child(2) .pf-bild { animation-delay: 0.25s; }
+.pf-tuer:nth-child(3) .pf-bild { animation-delay: 0.5s; }
+.pf-tuer:hover .pf-bild { animation: pf-schweben 2.4s ease-in-out infinite; }
+.pf-tuer:hover .pf-strahlen { animation: pf-pulsen 0.9s ease-in-out infinite; }
+.pf-tuer:hover .pf-flamme { animation: pf-flackern 0.25s ease-in-out infinite alternate; }
+.pf-tuer:hover .pf-funkeln { animation: pf-funkeln 0.8s ease-in-out infinite; }
+.pf-funkeln.pf-spaet { animation-delay: 0.3s !important; }
+.pf-tuer-titel { font-size: 1.35rem; font-weight: 800; line-height: 1.15; color: var(--pf-c-text); min-height: 2.3em; }
+.pf-gewaehlt-modus .pf-tuer-titel { min-height: 0; }
+.pf-tuer-text { font-size: 0.8rem; color: var(--pf-text-2); line-height: 1.45; }
+.pf-tuer-info {
+  margin-top: auto; padding: 0.2rem 0.75rem; border-radius: 999px; font-size: 0.68rem; font-weight: 600;
+  color: var(--pf-c-text); background: var(--pf-flaeche);
+  background-image: linear-gradient(90deg, var(--pf-fuell) calc(var(--pf-anteil, 0) * 100%), transparent 0);
+}
+
+/* gewählte Tür: die anderen treten zurück und werden kompakt */
+.pf-gewaehlt-modus .pf-tueren { gap: 0.8rem; }
+.md-typeset .pf-gewaehlt-modus a.pf-tuer { flex-direction: row; text-align: left; padding: 0.7rem 1rem; border-radius: 20px; }
+.pf-gewaehlt-modus .pf-tuer .pf-bild { width: 44px; height: 44px; flex: none; animation: none; }
+.pf-gewaehlt-modus .pf-tuer-text, .pf-gewaehlt-modus .pf-tuer-info { display: none; }
+.pf-gewaehlt-modus .pf-tuer-titel { font-size: 1.02rem; }
+/* zurückgenommen ohne Opazität (Kontrast bleibt): flach, ohne Fläche, nur feiner Rahmen */
+.md-typeset a.pf-tuer.pf-gedimmt { box-shadow: none; background: transparent; border-color: var(--pf-linie); }
+.md-typeset a.pf-tuer.pf-gedimmt:hover, .md-typeset a.pf-tuer.pf-gedimmt:focus-visible { background: var(--pf-weich); border-color: var(--pf-c); }
+.md-typeset a.pf-tuer.pf-gewaehlt { border-color: var(--pf-c); }
+
+/* Pfad-Bereich */
+.pf-pfad { margin-top: 2.2rem; scroll-margin-top: 5rem; }
+.pf-pfad[hidden] { display: none !important; }
+.pf-js .pf-pfad:not([hidden]) { animation: pf-auftauchen 0.5s var(--pf-feder) both; }
+.pf-pfad-kopf { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1rem; }
+.pf-bild--klein { width: 56px; height: 56px; flex: none; }
+.md-typeset .pf-pfad-kopf h2 { margin: 0; color: var(--pf-c-text); font-size: 1.6rem; }
+.md-typeset .pf-pfad-kopf h2:focus { outline: none; }
+.md-typeset .pf-wohin { margin: 0.1rem 0 0; color: var(--pf-text-2); font-weight: 600; }
+.md-typeset a.pf-zurueck {
+  display: inline-block; margin-bottom: 0.8rem; font-size: 0.75rem; font-weight: 600; color: var(--pf-text-2);
+}
+.md-typeset a.pf-zurueck::before { content: "← "; }
+
+.pf-ziele { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; align-items: stretch; grid-auto-flow: dense; }
+.pf-js .pf-ziel.pf-offen { grid-column: 1 / -1; }
+.md-typeset .pf-ziel a.pf-los { margin-top: auto; align-self: flex-start; }
+.pf-ziel {
+  display: flex; flex-direction: column;
+  position: relative; overflow: hidden; padding: 1.2rem 1.2rem 1.1rem; border-radius: var(--pf-rund);
+  background: var(--pf-flaeche); box-shadow: var(--pf-schatten); border-top: 6px solid var(--pf-c);
+  transition: transform 0.3s var(--pf-feder);
+}
+.pf-js .pf-ziel { animation: pf-auftauchen 0.5s var(--pf-feder) both; }
+.pf-ziel:nth-child(2) { animation-delay: 0.06s; }
+.pf-ziel:nth-child(3) { animation-delay: 0.12s; }
+.pf-ziel:nth-child(4) { animation-delay: 0.18s; }
+.pf-ziel:nth-child(5) { animation-delay: 0.24s; }
+.pf-ziel:hover { transform: translateY(-3px); }
+.pf-ziel::after {             /* Fortschrittsbalken unten */
+  content: ""; position: absolute; left: 0; bottom: 0; height: 5px;
+  width: calc(var(--pf-anteil, 0) * 100%); background: var(--pf-c); transition: width 0.6s ease;
+}
+.md-typeset .pf-ziel h3 { margin: 0 0 0.3rem; font-size: 1.12rem; color: var(--pf-text); }
+.md-typeset .pf-ziel p { margin: 0 0 0.6rem; font-size: 0.78rem; color: var(--pf-text-2); }
+.md-typeset .pf-ziel .pf-ziel-info { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--pf-c-text); }
+.pf-geschafft h3::after {
+  content: "✓ geschafft"; margin-left: 0.5rem; padding: 0.1rem 0.5rem; border-radius: 999px; vertical-align: 0.15em;
+  font-size: 0.62rem; font-weight: 700; color: var(--pf-c-text); background: var(--pf-weich);
+}
+.pf-aufklappen {
+  padding: 0.15rem 0.65rem; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 0.68rem; font-weight: 600; color: var(--pf-c-text);
+  background: var(--pf-weich); border: 1px solid transparent;
+}
+.pf-aufklappen:hover, .pf-aufklappen:focus-visible { border-color: var(--pf-rand); }
+.pf-aufklappen::after { content: " ▾"; display: inline-block; transition: transform 0.25s; }
+.pf-aufklappen[aria-expanded="true"]::after { transform: rotate(180deg); }
+
+/* Stationen als geschwungener Pfad */
+.md-typeset ol.pf-stationen {
+  list-style: none; counter-reset: pf; margin: 0.6rem 0 0.9rem; padding: 0.2rem 0 0.2rem 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 48'%3E%3Cpath d='M12 0q10 12 0 24t0 24' fill='none' stroke='%23999' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'/%3E%3C/svg%3E") 3px 0 / 24px 48px repeat-y;
+}
+.pf-js .pf-ziel:not(.pf-offen) ol.pf-stationen { display: none; }
+.pf-js .pf-ziel.pf-offen ol.pf-stationen { animation: pf-auftauchen 0.4s ease both; }
+.md-typeset ol.pf-stationen li { position: relative; counter-increment: pf; margin: 0; padding: 0.28rem 0 0.28rem 2.4rem; font-size: 0.8rem; }
+.md-typeset ol.pf-stationen li::before {
+  content: counter(pf); position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  width: 1.85rem; height: 1.85rem; display: grid; place-items: center; border-radius: 50%;
+  font-size: 0.7rem; font-weight: 800; color: var(--pf-c-text);
+  background: var(--pf-flaeche); border: 2.5px solid var(--pf-c);
+  transition: transform 0.3s var(--pf-feder);
+}
+.md-typeset ol.pf-stationen li.pf-besucht::before { content: "✓"; color: #fff; background: var(--pf-knopf); border-color: var(--pf-knopf); }
+.md-typeset ol.pf-stationen li:hover::before { transform: translateY(-50%) scale(1.15) rotate(-6deg); }
+.md-typeset ol.pf-stationen a { color: var(--pf-text); text-decoration: none; }
+.md-typeset ol.pf-stationen a:hover, .md-typeset ol.pf-stationen a:focus-visible { color: var(--pf-c-text); text-decoration: underline; }
+.pf-art {
+  display: table; margin: 0 0 0.1rem; padding: 0 0.4rem; border-radius: 6px;
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.02em; color: var(--pf-c-text); background: var(--pf-weich);
+}
+.md-typeset a.pf-los {
+  display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.45rem 1.1rem; border-radius: 999px;
+  font-size: 0.8rem; font-weight: 700; color: #fff; text-decoration: none; background: var(--pf-knopf);
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.18); transition: transform 0.15s, box-shadow 0.15s;
+}
+.md-typeset a.pf-los::after { content: "→"; transition: transform 0.2s var(--pf-feder); }
+.md-typeset a.pf-los:hover, .md-typeset a.pf-los:focus-visible { color: #fff; transform: translateY(-2px); box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18); }
+.md-typeset a.pf-los:hover::after { transform: translateX(4px); }
+.md-typeset a.pf-los:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.18); }
+.md-typeset a.pf-los:focus-visible { outline: 3px solid var(--pf-rand); outline-offset: 3px; }
+
+.pf-bereiche { margin-top: 3rem; scroll-margin-top: 5rem; }
+.md-typeset .pf-bereiche h2 { font-size: 1.3rem; margin: 0 0 0.8rem; text-align: center; }
+.md-typeset ul.pf-bereiche-liste {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0.6rem; margin: 0; padding: 0; list-style: none;
+}
+.md-typeset ul.pf-bereiche-liste li { margin: 0; }
+.md-typeset ul.pf-bereiche-liste a {
+  display: block; height: 100%; padding: 0.7rem 0.9rem; border-radius: 16px; text-decoration: none;
+  color: var(--pf-text); background: var(--pf-flaeche); box-shadow: var(--pf-schatten); border: 2px solid transparent;
+  transition: transform 0.25s var(--pf-feder), border-color 0.2s;
+}
+.md-typeset ul.pf-bereiche-liste a:hover, .md-typeset ul.pf-bereiche-liste a:focus-visible { transform: translateY(-3px); border-color: #2f9e44; }
+.md-typeset ul.pf-bereiche-liste strong { display: block; font-size: 0.85rem; color: var(--md-typeset-a-color); }
+.md-typeset ul.pf-bereiche-liste span { display: block; font-size: 0.72rem; color: var(--pf-text-2); line-height: 1.4; }
+.md-typeset .pf-fuss { margin-top: 3rem; text-align: center; font-size: 0.75rem; color: var(--pf-text-2); }
+
+/* ---------- Pfadleiste auf Inhaltsseiten ---------- */
+.pf-leiste {
+  position: fixed; z-index: 5; left: 50%; bottom: 12px; width: min(980px, calc(100% - 24px));
+  transform: translate(-50%, 140%);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 0.9rem;
+  padding: 0.55rem 0.6rem 0.55rem 0.7rem; border-radius: 22px;
+  background: var(--pf-glas); -webkit-backdrop-filter: saturate(180%) blur(16px); backdrop-filter: saturate(180%) blur(16px);
+  border: 2px solid var(--pf-rand); box-shadow: 0 16px 40px -14px rgba(0, 0, 0, 0.35);
+  color: var(--pf-text); font-size: 0.75rem;
+  transition: transform 0.6s var(--pf-feder);
+}
+.pf-leiste.pf-da, .pf-leiste--klein { transform: translate(-50%, 0); }
+.pf-leiste--klein { width: auto; max-width: calc(100% - 24px); grid-template-columns: auto auto; padding: 0.35rem 0.4rem 0.35rem 0.5rem; }
+body.pf-mit-leiste .md-footer-meta { padding-bottom: 6.5rem; }
+body.pf-mit-leiste-klein .md-footer-meta { padding-bottom: 4.5rem; }
+.pf-recht { margin-bottom: 0.3rem; }
+.pf-recht a { font-weight: 600; }
+.pf-leiste-kopf { display: flex; align-items: center; gap: 0.6rem; min-width: 0; }
+.pf-mini-bild { flex: none; width: 38px; height: 38px; display: block; transition: transform 0.3s var(--pf-feder); }
+a.pf-mini-bild:hover, a.pf-mini-bild:focus-visible { transform: rotate(-8deg) scale(1.1); }
+.pf-leiste-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
+.pf-leiste-ziel { font-weight: 700; color: var(--pf-c-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pf-leiste-station { color: var(--pf-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.pf-punkte { display: flex; align-items: center; gap: 0; margin: 0; padding: 0; list-style: none; position: relative; }
+.pf-punkte::before { content: ""; position: absolute; left: 12px; right: 12px; top: 50%; border-top: 2px dotted var(--pf-rand); opacity: 0.6; }
+.pf-punkte li { position: relative; margin: 0; }
+/* Klickfläche 24 × 24 px (WCAG 2.5.8), sichtbarer Punkt als ::before */
+.pf-punkte a { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; }
+.pf-punkte a::before {
+  content: ""; box-sizing: border-box; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--pf-flaeche); border: 2px solid var(--pf-rand); transition: transform 0.25s var(--pf-feder);
+}
+.pf-punkte li.pf-besucht a::before { background: var(--pf-rand); }   /* besucht: gefüllt; aktuell: größer mit Ring; offen: hohl */
+.pf-punkte li.pf-hier a::before { width: 20px; height: 20px; background: var(--pf-rand); box-shadow: 0 0 0 3px var(--pf-weich); }
+.pf-punkte a:hover::before, .pf-punkte a:focus-visible::before { transform: scale(1.3); }
+.pf-punkte a:focus-visible { outline: 2px solid var(--pf-rand); outline-offset: 0; }
+
+.pf-knoepfe { display: flex; align-items: center; gap: 0.4rem; }
+.pf-leiste-kopf .pf-knopf--uebersicht { flex: none; margin-left: auto; height: 2rem; padding: 0 0.75rem; font-size: 0.72rem; }
+.pf-knopf--uebersicht::before { content: "\2630"; font-weight: 400; }
+.pf-knopf {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.4rem; height: 2.4rem;
+  padding: 0 0.8rem; border-radius: 999px; border: 0; cursor: pointer;
+  font: inherit; font-weight: 700; font-size: 0.8rem; text-decoration: none;
+  color: var(--pf-c-text); background: var(--pf-weich); transition: transform 0.15s, background-color 0.2s;
+}
+.pf-knopf:hover, .pf-knopf:focus-visible { transform: translateY(-2px); }
+.pf-knopf:focus-visible { outline: 3px solid var(--pf-rand); outline-offset: 2px; }
+.pf-knopf--weiter, .pf-knopf--weiter:hover, .pf-knopf--weiter:focus-visible { color: #fff; background: var(--pf-knopf); box-shadow: 0 3px 0 rgba(0, 0, 0, 0.2); }
+.pf-knopf--weiter:active { transform: translateY(2px); box-shadow: none; }
+.pf-kurz { display: none; }
+.pf-knopf--zu { padding: 0; width: 2.4rem; font-size: 1.1rem; color: var(--pf-text-2); background: transparent; }
+.pf-knopf--zu:hover, .pf-knopf--zu:focus-visible { background: var(--pf-linie); }
+.md-typeset .pf-leiste a { text-decoration: none; }
+a.pf-rueckweg { display: flex; align-items: center; gap: 0.5rem; padding-right: 0.4rem; color: var(--pf-c-text); font-weight: 700; text-decoration: none; }
+a.pf-rueckweg .pf-mini-bild { width: 30px; height: 30px; }
+a.pf-rueckweg:hover span:last-child, a.pf-rueckweg:focus-visible span:last-child { text-decoration: underline; }
+
+/* Seitenassistent (ucb.css) über die Pfadleiste heben und verspielter runden */
+.assistent-knopf { border-radius: 999px; text-transform: none; letter-spacing: 0; }
+body.pf-mit-leiste .assistent-knopf, body.pf-mit-leiste-klein .assistent-knopf { font-size: 0; gap: 0; padding: 0.5rem; }
+body.pf-mit-leiste .assistent-knopf span, body.pf-mit-leiste-klein .assistent-knopf span { width: 1.7rem; height: 1.7rem; font-size: 0.9rem; }
+body.pf-mit-leiste .assistent-knopf { bottom: 6.8rem; }
+body.pf-mit-leiste .assistent-panel { bottom: 10rem; max-height: min(34rem, calc(100vh - 15rem)); }
+body.pf-mit-leiste-klein .assistent-knopf { bottom: 4.6rem; }
+body.pf-mit-leiste-klein .assistent-panel { bottom: 7.8rem; max-height: min(34rem, calc(100vh - 12rem)); }
+
+@media screen and (max-width: 44.9375em) {
+  body.pf-mit-leiste .assistent-knopf { bottom: 8.6rem; }
+  body.pf-mit-leiste .assistent-panel { bottom: 11.8rem; max-height: calc(100vh - 17rem); }
+  .pf-tueren { grid-template-columns: 1fr; gap: 0.8rem; }
+  .pf-held::before { display: none; }
+  .md-typeset .pf-start { margin-top: -0.8rem; }
+  .pf-held { padding-top: 0; }
+  .md-typeset .pf-dachzeile { display: none; }
+  .pf-tuer-text { font-size: 0.75rem; line-height: 1.4; }
+  .md-typeset h1.pf-frage { margin-bottom: 1.1rem; }
+  .md-typeset a.pf-tuer {
+    display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 0.9rem; row-gap: 0.25rem;
+    align-items: start; text-align: left; padding: 0.9rem 1rem;
+  }
+  .pf-tuer .pf-bild { width: 56px; height: 56px; grid-row: 1 / span 3; align-self: center; }
+  .pf-tuer-titel { min-height: 0; font-size: 1.2rem; }
+  .pf-tuer-info { margin-top: 0.15rem; justify-self: start; }
+  .md-typeset .pf-gewaehlt-modus a.pf-tuer { grid-template-columns: 36px minmax(0, 1fr); align-items: center; padding: 0.5rem 0.9rem; }
+  .pf-gewaehlt-modus .pf-tuer .pf-bild { width: 36px; height: 36px; grid-row: auto; }
+  .md-header a.pf-alle { padding: 0.25rem 0.6rem; font-size: 0.62rem; }
+  /* Handy: zu eng für 24-px-Ziele; Punkte nur als Anzeige, Sprünge über „Übersicht“ */
+  .pf-punkte a { width: 16px; pointer-events: none; }
+  .pf-punkte a::before { width: 12px; height: 12px; }
+  .pf-punkte li.pf-hier a::before { width: 16px; height: 16px; }
+  .pf-leiste { grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem; row-gap: 0.4rem; bottom: 8px; width: calc(100% - 16px); }
+  .pf-leiste-kopf { grid-column: 1 / -1; }
+  .pf-leiste-station { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .pf-punkte { grid-column: 1; grid-row: 2; gap: 0.15rem; padding-left: 0.2rem; min-width: 0; }
+  .pf-knoepfe { grid-column: 2; grid-row: 2; }
+  .pf-weiter-wort { display: none; }
+  .pf-knoepfe { gap: 0.3rem; }
+  .pf-knopf { min-width: 2rem; height: 2rem; }
+  .pf-knopf--zurueck { padding: 0; width: 2rem; }
+  .pf-knopf--ziel { padding: 0 0.6rem; font-size: 0.72rem; }
+  .pf-knopf--ziel .pf-lang { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .pf-knopf--ziel .pf-kurz { display: inline; }
+  .pf-knopf--zu { width: 2rem; }
+  .pf-leiste { padding-left: 0.55rem; padding-right: 0.45rem; }
+  body.pf-mit-leiste .md-footer-meta { padding-bottom: 8.5rem; }
+}
+
+/* ---------- Konfetti und Hinweise ---------- */
+.pf-konfetti { position: fixed; inset: 0; z-index: 10; pointer-events: none; overflow: hidden; }
+.pf-konfetti i {
+  position: absolute; top: -20px; width: 9px; height: 15px; border-radius: 2px; background: var(--pf-c);
+  animation: pf-fallen 2.4s cubic-bezier(0.25, 0.6, 0.5, 1) forwards;
+}
+.pf-konfetti i:nth-child(3n) { background: var(--pf-gelb); border-radius: 50%; width: 10px; height: 10px; }
+.pf-toast {
+  position: fixed; z-index: 11; left: 50%; bottom: 96px; transform: translateX(-50%);
+  max-width: calc(100% - 32px); padding: 0.7rem 1.2rem; border-radius: 999px;
+  font-size: 0.8rem; font-weight: 700; color: #fff; background: #1d1d1f; box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.5);
+  animation: pf-toast-rein 0.45s var(--pf-feder); transition: opacity 0.5s, transform 0.5s;
+}
+.pf-toast { display: flex; align-items: center; gap: 0.8rem; }
+.pf-toast[class*="pf-c-"] { background: var(--pf-knopf); }
+.pf-toast-knopf {
+  padding: 0.25rem 0.8rem; border-radius: 999px; border: 1.5px solid rgba(255, 255, 255, 0.7); cursor: pointer;
+  font: inherit; font-size: 0.75rem; font-weight: 700; color: #fff; background: transparent;
+}
+.pf-toast-knopf:hover, .pf-toast-knopf:focus-visible { background: rgba(255, 255, 255, 0.18); }
+.pf-toast-knopf:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.pf-toast.pf-weg { opacity: 0; transform: translate(-50%, 20px); }
+
+/* ---------- Bewegungen ---------- */
+@keyframes pf-schweben { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-7px) rotate(2deg); } }
+@keyframes pf-pulsen { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(1.08); } }
+@keyframes pf-flackern { from { transform: scaleY(0.8); } to { transform: scaleY(1.15); } }
+@keyframes pf-funkeln { 0%, 100% { transform: scale(1) rotate(0); } 50% { transform: scale(1.3) rotate(20deg); } }
+@keyframes pf-auftauchen { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes pf-toast-rein { from { opacity: 0; transform: translate(-50%, 14px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@keyframes pf-fallen { to { transform: translateY(110vh) rotate(720deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .pf-start *, .pf-leiste, .pf-leiste *, .pf-toast { animation: none !important; transition: none !important; }
+  .md-typeset a.pf-tuer:hover, .md-typeset a.pf-tuer:focus-visible { transform: none; }
+}
+
+@media print {
+  .pf-leiste, .pf-toast, .pf-konfetti { display: none !important; }
+}
