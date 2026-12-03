@@ -2,7 +2,7 @@
 
 ## Worum es geht
 Informationsplattform für Hochschullehrende zum Einsatz von KI in der Lehre (kein Forum). Statische Website mit MkDocs Material,
-veröffentlicht über GitLab Pages auf gitlab.rlp.net (Betreiber ZDV der Uni Mainz): GITLAB-PAGES-URL. Die Pipeline
+veröffentlicht über GitLab Pages auf gitlab.rlp.net (Betreiber ZDV der Uni Mainz): https://lkln2142908072.pages.gitlab.rlp.net/ki-in-der-lehre/ (eindeutige Pages-Domain bewusst abgeschaltet). Die Pipeline
 `.gitlab-ci.yml` baut bei jedem Push auf `main` beide Fassungen; `site_url` kommt dort aus `CI_PAGES_URL`
 (lokal Standardwert 127.0.0.1). Projekt: https://gitlab.rlp.net/lkln2142908072/ki-in-der-lehre (Remote `origin`). Das frühere GitHub-Repository
 (Remote `github`) wird archiviert; sein Branch `gh-pages` zeigt nur noch eine Hinweisseite mit Weiterleitung.
