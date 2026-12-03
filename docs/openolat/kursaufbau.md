@@ -142,8 +142,7 @@ Je Baustein lassen sich typischerweise festlegen:
 ## 8. Wiederverwenden
 
 - Kurs **kopieren** für das nächste Semester (Inhalte bleiben, Teilnehmende nicht).
-- Kurs **exportieren** (ZIP) zum Teilen mit Kolleg:innen → gerne im Bereich [Dateien & Material](../community/dateien.md)
-  (ohne personenbezogene Daten).
+- Kurs **exportieren** (ZIP) zum Teilen mit Kolleg:innen (ohne personenbezogene Daten).
 - **Tests** als Lernressourcen pflegen und in mehreren Kursen nutzen (Test-Baustein: *Test-Lernressource
   auswählen*). Einzelne **Fragen** im **Fragenpool** sammeln – einem eigenen Bereich (keine Lernressource),
   klassifiziert nach *Fachbereich* und *Schlagworten*; daraus lassen sich Tests erstellen.

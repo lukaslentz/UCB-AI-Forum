@@ -1,6 +1,6 @@
-# KI in der Lehre – Austauschforum
+# KI in der Lehre
 
-Quelltext der Forum-Webseite (MkDocs Material).
+Quelltext der Webseite „KI in der Lehre“ (MkDocs Material).
 
 ## Lokal ansehen
 
@@ -11,35 +11,34 @@ mkdocs serve          # http://127.0.0.1:8000
 
 ## Veröffentlichen
 
-- **GitHub Pages:** Workflow `.github/workflows/pages.yml` baut bei jedem Push auf `main` und veröffentlicht
-  die Seite auf dem Branch `gh-pages` (inkl. `.nojekyll`); GitHub Pages ist auf diesen Branch eingestellt.
-  Adresse: <https://lukaslentz.github.io/UCB-AI-Forum/>.
+- **GitLab Pages (gitlab.rlp.net):** Die Pipeline `.gitlab-ci.yml` baut bei jedem Push auf `main` beide Fassungen
+  (klassisch und Pfad-Variante unter `/pfade/`) und veröffentlicht sie über GitLab Pages.
+  Adresse: siehe *Deploy → Pages* im Projekt (`site_url` wird in der Pipeline aus `CI_PAGES_URL` gesetzt).
+- **Frühere Adresse:** Bis Dezember 2026 lag die Seite auf GitHub Pages (`lukaslentz.github.io/UCB-AI-Forum`);
+  dort steht nur noch eine Hinweisseite mit Weiterleitung auf die neue Adresse. Das GitHub-Repository wird
+  danach archiviert (schreibgeschützt).
 - **Checkliste vor dem Livegang:**
-    - [x] Repository-Adresse eingetragen (`lukaslentz/UCB-AI-Forum`), `site_url` gesetzt.
-    - [ ] Platzhalter `REDAKTION@HOCHSCHULE.DE` (in `docs/community/mitglieder.md`, `wuensche.md`) ersetzen.
-    - [ ] Optional `repo_url` (und `edit_uri`) in `mkdocs.yml` einkommentieren. Achtung: `repo_url` löst einen
-      Abruf von api.github.com im Browser aus – in der Datenschutzerklärung aufnehmen oder `repo_url` weglassen.
-    - [ ] Unter *Issues → Labels* die Labels `wunsch`, `angenommen`, `in Arbeit`, `erledigt`, `abgelehnt` anlegen.
+    - [ ] Platzhalter `REDAKTION@HOCHSCHULE.DE` (u. a. in `docs/index.md`, `docs/hilfe.md`, `docs/wiki/`) ersetzen.
+    - [ ] Optional `repo_url` (und `edit_uri`) in `mkdocs.yml` einkommentieren. Achtung: Material lädt dann
+      Projektkennzahlen über die GitLab-Schnittstelle im Browser – in der Datenschutzerklärung aufnehmen oder weglassen.
     - [ ] [Impressum](docs/impressum.md), [Datenschutz](docs/datenschutz.md) und
       [Barrierefreiheit](docs/barrierefreiheit.md) ausfüllen und mit
-      Justiziariat bzw. Datenschutzbeauftragten abstimmen.
-    - [x] GitHub Pages ist aktiv (Branch `gh-pages` / `(root)`). Falls die Seite nach einer Neueinrichtung fehlt: *Settings → Pages* auf diesen Branch stellen und den Workflow unter *Actions* per „Run workflow“ erneut starten.
-    - [ ] *Settings → General → Features*: *Discussions* aktivieren.
-- **Hochschulserver:** `mkdocs build` und den Ordner `site/` auf den Webserver kopieren.
+      Justiziariat bzw. Datenschutzbeauftragten abstimmen (u. a. Rolle des ZDV Mainz als Betreiber von gitlab.rlp.net).
+    - [ ] Projekt-Sichtbarkeit „Öffentlich“ und *Settings → General → Visibility → Pages* „Everyone“ prüfen.
+- **Anderer Webserver:** `mkdocs build` und den Ordner `site/` auf den Webserver kopieren.
 
 ## Struktur
 
 ```text
 docs/
 ├── index.md, konzept.md
-├── community/   Diskussion, Dateien, Wünsche, Links, Mitglieder
-├── wiki/        Glossar digitale Lehre
+├── wiki/        Glossar digitale Lehre, Links
 ├── leitfaden/   Leitfaden KI in der Lehre + Literatur
 ├── openolat/    Kursaufbau, Vorlage, Checkliste
 ├── nuggets/     Lern-Nuggets (von nuggets/tools/build.py erzeugt, Videos in media/)
 └── tutorials/   Kurz-Tutorials (+ Vorlage)
-data/mitglieder.yml   Mitgliederliste (nur mit Einwilligung)
-material/             geteilte Dateien
+material/             Beispielmaterial (Folien, SCORM-Demo)
 nuggets/              Nugget-Quellen (src/), Theme, Build-Werkzeuge (tools/, siehe nuggets/README.md)
-.github/              Pages-Workflow, Issue-Vorlagen
+pfade/, mkdocs-pfade.yml  Pfad-Variante (siehe CLAUDE.md)
+.gitlab-ci.yml        Pipeline für GitLab Pages
 ```

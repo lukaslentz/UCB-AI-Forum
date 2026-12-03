@@ -1,6 +1,6 @@
 # Links
 
-Kuratierte, möglichst nicht-kommerzielle Angebote. Ergänzungen bitte per [Wunsch](wuensche.md) oder Pull Request.
+Kuratierte, möglichst nicht-kommerzielle Angebote. Ergänzungen bitte per E-Mail an die Redaktion: `REDAKTION@HOCHSCHULE.DE`.
 
 ## Netzwerke & Plattformen
 

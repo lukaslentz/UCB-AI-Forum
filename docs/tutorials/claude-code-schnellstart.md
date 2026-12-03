@@ -190,5 +190,4 @@ Das ist der einfachste Weg, aus einem allgemeinen Agenten **Ihren** Assistenten 
 
 - Glossar: [Agent](../wiki/glossar.md#ki-agent), [Prompt](../wiki/glossar.md#prompt), [MCP](../wiki/glossar.md#mcp)
 - [Leitfaden KI in der Lehre](../leitfaden/index.md) – bevor Sie Material in der Lehre einsetzen
-- Erfahrungen teilen im [Forum](../community/diskussion.md)
 - Offizielle Dokumentation: [code.claude.com/docs](https://code.claude.com/docs)

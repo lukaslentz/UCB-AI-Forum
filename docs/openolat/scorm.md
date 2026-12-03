@@ -21,7 +21,7 @@ einer Beschreibungsdatei (`imsmanifest.xml`). OpenOLAT spielt das Paket im Kursb
 
 ## Beispielpaket zum Ausprobieren
 
-[:material-download: Beispielpaket herunterladen (SCORM 1.2, ca. 52 KB)](../media/downloads/KI-Forum_SCORM-Demo_SCORM12.zip){ .md-button .md-button--primary }
+[:material-download: Beispielpaket herunterladen (SCORM 1.2, ca. 155 KB)](../media/downloads/KI-Forum_SCORM-Demo_SCORM12.zip){ .md-button .md-button--primary }
 [:material-play: Im Browser ansehen](../media/scorm-demo/index.html){ .md-button }
 
 Das Paket enthält drei Inhaltsseiten (Text, TikZ-Grafik als SVG, Video) und einen Test mit fünf Aufgaben:

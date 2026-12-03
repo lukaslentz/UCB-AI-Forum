@@ -8,10 +8,10 @@ title: Start
 <!-- PFADE -->
 
 <div class="pf-fuss" markdown>
-Lieber alles auf einen Blick? [Klassische Ansicht](https://lukaslentz.github.io/UCB-AI-Forum/) ·
+Lieber alles auf einen Blick? [Klassische Ansicht](../) ·
 [Hilfe](hilfe.md) · [Konzept](konzept.md)
 
 [Impressum](impressum.md) · [Datenschutz](datenschutz.md) · [Barrierefreiheit](barrierefreiheit.md)
 
-Die Plattform ist im Aufbau (Pilotphase auf GitHub Pages).
+Die Plattform ist im Aufbau (Pilotphase auf GitLab Pages von gitlab.rlp.net).
 </div>

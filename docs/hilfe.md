@@ -11,8 +11,7 @@ Diese Seite erklärt, wie Sie sich zurechtfinden, Inhalte finden und mitmachen k
 | [Folien](folien/index.md) | LaTeX Beamer oder PowerPoint, TikZ-Grafiken, Beispiel aus der Vorlesung |
 | [Nuggets](nuggets/index.md) | Kurze Lerneinheiten: je fünf Folien und ein vertontes Video von zwei bis vier Minuten |
 | [Tutorials](tutorials/index.md) | Schritt-für-Schritt-Anleitungen, z. B. in 30 Minuten zu Claude Code |
-| [Wiki](wiki/index.md) | Glossar der Fachbegriffe |
-| [Community](community/index.md) | Diskussion, Material, Wünsche, Links |
+| [Wiki](wiki/index.md) | Glossar der Fachbegriffe, kuratierte Links |
 
 Oben wechseln Sie zwischen den Bereichen, links sehen Sie die Seiten des Bereichs, rechts das Inhaltsverzeichnis
 der aktuellen Seite. Auf dem Smartphone öffnet das Menüsymbol (☰) die Navigation.
@@ -60,9 +59,9 @@ Beispieldateien zum Ausprobieren und Weiterverwenden:
 
 ## Mitmachen
 
-- **Fehler gefunden oder etwas fehlt?** → [Wünsche & Anregungen](community/wuensche.md)
-- **Erfahrungen teilen** → [Diskussion](community/diskussion.md)
-- **Material teilen** (ohne personenbezogene Daten) → [Dateien & Material](community/dateien.md)
+- **Fehler gefunden, etwas fehlt oder Material zum Teilen?** → E-Mail an die Redaktion: `REDAKTION@HOCHSCHULE.DE`
+  (Material bitte ohne personenbezogene Daten und mit Angabe der Lizenz).
+- **Selbst schreiben:** [im Wiki mitschreiben](wiki/index.md#mitschreiben), [ein Tutorial schreiben](tutorials/_vorlage.md).
 
 ## Datenschutz
 

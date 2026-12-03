@@ -132,7 +132,7 @@
         await lade();
         const { q, out } = suche(text);
         if (!out || !out.length) {
-          antwort.innerHTML = 'Dazu habe ich auf dieser Website nichts gefunden. Versuchen Sie andere Begriffe, nutzen Sie die Suche oben oder schreiben Sie einen <a href="' + base + 'community/wuensche/">Wunsch</a>.';
+          antwort.innerHTML = 'Dazu habe ich auf dieser Website nichts gefunden. Versuchen Sie andere Begriffe, nutzen Sie die Suche oben oder schreiben Sie der <a href="' + base + 'hilfe/#mitmachen">Redaktion</a>.';
         } else {
           antwort.innerHTML = "<p>Das habe ich dazu gefunden:</p>" + out.map(({ d }) => {
             const seite = d.location.split("#")[0];

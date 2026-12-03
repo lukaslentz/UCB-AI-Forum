@@ -25,7 +25,7 @@ Woran erkenne ich, dass es geklappt hat?
 Ein Satz, der hängen bleibt.
 
 ## Weiter geht's
-Links zum nächsten Tutorial / Glossar / Forum.
+Links zum nächsten Tutorial / Glossar / Leitfaden.
 ```
 
 **Prinzipien:** ein Ziel pro Tutorial · Screenshots nur, wo nötig · jedes Tutorial wird halbjährlich auf Aktualität geprüft.

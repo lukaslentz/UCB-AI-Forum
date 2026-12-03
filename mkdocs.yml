@@ -1,9 +1,10 @@
-site_name: KI in der Lehre – Austauschforum
-site_description: Austausch, Wiki, Leitfäden und Tutorials zum Einsatz von KI in der Hochschullehre
-site_url: https://lukaslentz.github.io/UCB-AI-Forum/
+site_name: KI in der Lehre
+site_description: Wiki, Leitfaden, Nuggets und Tutorials zum Einsatz von KI in der Hochschullehre
+# Adresse der veröffentlichten Seite. In der GitLab-Pipeline aus CI_PAGES_URL gesetzt (siehe .gitlab-ci.yml).
+site_url: !ENV [SITE_URL, 'http://127.0.0.1:8000/']
 docs_dir: docs
 # Für den "Bearbeiten"-Stift auf jeder Seite einkommentieren und anpassen:
-# repo_url: https://github.com/lukaslentz/ucb-ai-forum   # Achtung: löst Abruf von api.github.com aus (siehe Datenschutz)
+# repo_url: https://gitlab.rlp.net/lkln2142908072/ki-in-der-lehre   # Achtung: lädt Kennzahlen über die GitLab-Schnittstelle im Browser (dann in der Datenschutzerklärung aufnehmen)
 # edit_uri: edit/main/docs/
 theme:
   name: material
@@ -51,16 +52,10 @@ markdown_extensions:
 nav:
   - Start: index.md
   - Konzept: konzept.md
-  - Community:
-      - community/index.md
-      - Diskussion: community/diskussion.md
-      - Dateien & Material: community/dateien.md
-      - Wünsche & Anregungen: community/wuensche.md
-      - Links: community/links.md
-      - Mitglieder: community/mitglieder.md
   - Wiki:
       - wiki/index.md
       - Glossar digitale Lehre: wiki/glossar.md
+      - Links: wiki/links.md
   - Leitfaden KI:
       - leitfaden/index.md
       - Literatur: leitfaden/literatur.md

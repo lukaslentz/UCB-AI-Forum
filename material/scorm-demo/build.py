@@ -145,7 +145,7 @@ def main():
 <div class="nav"><button class="knopf" id="neu">Neuer Versuch</button><button class="knopf voll" id="abgeben">Abgeben und auswerten</button></div>
 <div id="ergebnis" hidden></div></div>
 </main>
-<footer><span id="lms"></span> · Beispielpaket des KI-Forums</footer>
+<footer><span id="lms"></span> · Beispielpaket von „KI in der Lehre“</footer>
 <script>window.TEST = {json.dumps(d["test"], ensure_ascii=False)}; window.BESTEHEN = {d["bestehen"]};</script>
 <script src="scorm.js"></script><script src="app.js"></script>
 </body></html>"""

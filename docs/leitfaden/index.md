@@ -149,7 +149,7 @@ Studierende sollen lernen, KI-Ergebnisse zu prüfen, Grenzen zu kennen ([Halluzi
 
 1. Selbst ausprobieren – mit eigenen Materialien, nicht mit Studierendendaten.
 2. Klein anfangen: **eine** Veranstaltung, **ein** Einsatzszenario, danach auswerten.
-3. Erfahrungen hier im [Forum](../community/diskussion.md) teilen.
+3. Erfahrungen mit Kolleg:innen teilen, z. B. im eigenen Fachbereich oder in Netzwerken wie dem [Hochschulforum Digitalisierung](https://hochschulforumdigitalisierung.de/).
 4. Weiterbildung, z. B. [KI-Campus](https://ki-campus.org/), und die [Tutorials](../tutorials/index.md) dieser Seite.
 
 !!! question "Kritische Selbstprüfung vor dem Einsatz"

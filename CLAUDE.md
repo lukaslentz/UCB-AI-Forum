@@ -1,11 +1,13 @@
-# CLAUDE.md – Projektregeln „KI in der Lehre – Austauschforum“
+# CLAUDE.md – Projektregeln „KI in der Lehre“
 
 ## Worum es geht
-Austauschplattform für Hochschullehrende zum Einsatz von KI in der Lehre. Statische Website mit MkDocs Material,
-veröffentlicht über GitHub Pages: https://lukaslentz.github.io/UCB-AI-Forum/ (Workflow `.github/workflows/pages.yml`
-baut bei jedem Push auf `main` und veröffentlicht auf den Branch `gh-pages`). Später Umzug auf einen Hochschulserver.
+Informationsplattform für Hochschullehrende zum Einsatz von KI in der Lehre (kein Forum). Statische Website mit MkDocs Material,
+veröffentlicht über GitLab Pages auf gitlab.rlp.net (Betreiber ZDV der Uni Mainz): GITLAB-PAGES-URL. Die Pipeline
+`.gitlab-ci.yml` baut bei jedem Push auf `main` beide Fassungen; `site_url` kommt dort aus `CI_PAGES_URL`
+(lokal Standardwert 127.0.0.1). Projekt: https://gitlab.rlp.net/lkln2142908072/ki-in-der-lehre (Remote `origin`). Das frühere GitHub-Repository
+(Remote `github`) wird archiviert; sein Branch `gh-pages` zeigt nur noch eine Hinweisseite mit Weiterleitung.
 
-Bereiche: Konzept, Community (Diskussion, Dateien, Wünsche, Links, Mitglieder), Wiki/Glossar, Leitfaden KI in der
+Bereiche: Konzept, Wiki (Glossar, Links), Leitfaden KI in der
 Lehre (mit Literatur), OpenOLAT (inkl. SCORM und Videos über Panopto), Folien, Tutorials, Nuggets (43 kurze
 Präsentationen mit vertonten Videos und Untertiteln), Hilfe (mit Seitenassistent), Rechtliches (Vorlagen mit Platzhaltern).
 
@@ -86,12 +88,12 @@ Vor dem ersten Klonen anlegen; schon synchronisierte Ordner werden dadurch nicht
 .venv/Scripts/python -m mkdocs serve          # Vorschau unter http://127.0.0.1:8000
 .venv/Scripts/python -m mkdocs build --strict # muss ohne Warnungen durchlaufen; Ausgabe in site/ (per .gitignore ausgeschlossen)
 ```
-Jeder Push auf `main` veröffentlicht sofort – vorher `mkdocs build --strict` lokal ausführen. Neue Seiten in `nav`
+Jeder Push auf `main` (nach gitlab.rlp.net) veröffentlicht sofort – vorher `mkdocs build --strict` lokal ausführen. Neue Seiten in `nav`
 in `mkdocs.yml` eintragen (fehlende Einträge meldet `--strict` nicht als Fehler). Neue Tutorials nach
 `docs/tutorials/_vorlage.md` anlegen.
 Keine externen Schriften/Ressourcen einbinden (Datenschutz; der Workflow prüft auf Google Fonts).
 
 ## Offene Punkte vor dem Livegang
-Siehe Checkliste in `README.md` (u. a. Platzhalter `REDAKTION@HOCHSCHULE.DE`, Labels für Wünsche anlegen,
-Discussions aktivieren, `repo_url` nur mit Hinweis in der Datenschutzerklärung, Impressum/Datenschutz/
-Barrierefreiheit ausfüllen und mit Justiziariat bzw. Datenschutzbeauftragten abstimmen). GitHub Pages ist bereits aktiv.
+Siehe Checkliste in `README.md` (u. a. Platzhalter `REDAKTION@HOCHSCHULE.DE`,
+`repo_url` nur mit Hinweis in der Datenschutzerklärung, Impressum/Datenschutz/
+Barrierefreiheit ausfüllen und mit Justiziariat bzw. Datenschutzbeauftragten abstimmen).

@@ -496,7 +496,7 @@
       "id": "inspirieren",
       "frage": "dich inspirieren lassen?",
       "titel": "Dich inspirieren lassen",
-      "text": "Fertige Beispiele aus der Lehre, Ideen für die nächste Sitzung und eine Community, die gerade entsteht.",
+      "text": "Fertige Beispiele aus der Lehre, Ideen für die nächste Sitzung und Wege, selbst etwas beizutragen.",
       "bild": "<svg viewBox='0 0 120 120' aria-hidden='true' focusable='false'><path d='M54 12l9 33 33 9-33 9-9 33-9-33-33-9 33-9z' class='pf-f1'/><path d='M93 72l4 13 13 4-13 4-4 13-4-13-13-4 13-4z' class='pf-f2 pf-funkeln'/><circle cx='96' cy='24' r='7' class='pf-f2 pf-funkeln pf-spaet'/><circle cx='22' cy='96' r='5' class='pf-f4'/></svg>",
       "ziele": [
         {
@@ -532,7 +532,7 @@
         {
           "id": "ideen",
           "titel": "Ideen für die nächste Sitzung",
-          "text": "Bewährte Einsatzmuster, ein Plan für die erste eigene Veranstaltung und kurze Nuggets, die sich gleich ausprobieren lassen.",
+          "text": "Bewährte Einsatzmuster, ein Plan für die erste eigene Veranstaltung, kurze Nuggets zum Ausprobieren und Netzwerke mit weiteren Anregungen.",
           "stationen": [
             {
               "titel": "KI in der ersten eigenen Veranstaltung",
@@ -553,6 +553,11 @@
               "anker": "mit-eigenen-materialien-arbeiten"
             },
             {
+              "titel": "Links zu Netzwerken und Leitlinien",
+              "art": "Links",
+              "url": "wiki/links/"
+            },
+            {
               "titel": "Weiter stöbern: alle Nuggets",
               "art": "Überblick",
               "url": "nuggets/"
@@ -560,54 +565,10 @@
           ]
         },
         {
-          "id": "community",
-          "titel": "Community im Aufbau",
-          "text": "Der Austausch fängt gerade erst an. Hier steht, wie er gedacht ist, wo er stattfinden soll und welche Netzwerke es schon gibt.",
-          "stationen": [
-            {
-              "titel": "Die Community",
-              "art": "Überblick",
-              "url": "community/"
-            },
-            {
-              "titel": "Diskussion",
-              "art": "Community",
-              "url": "community/diskussion/"
-            },
-            {
-              "titel": "Mitglieder",
-              "art": "Community",
-              "url": "community/mitglieder/"
-            },
-            {
-              "titel": "Links zu Netzwerken und Leitlinien",
-              "art": "Community",
-              "url": "community/links/"
-            },
-            {
-              "titel": "Wie es weitergehen soll",
-              "art": "Konzept",
-              "url": "konzept/",
-              "anker": "7-roadmap"
-            }
-          ]
-        },
-        {
           "id": "mitmachen",
           "titel": "Selbst etwas beitragen",
-          "text": "Wünsche einreichen, Material teilen, im Wiki mitschreiben oder ein Nugget bauen, gern als eine der Ersten.",
+          "text": "Im Wiki mitschreiben, ein Nugget bauen, ein Tutorial schreiben oder eigene Kurse als OER teilen.",
           "stationen": [
-            {
-              "titel": "Wünsche und Anregungen",
-              "art": "Mitmachen",
-              "url": "community/wuensche/"
-            },
-            {
-              "titel": "Material beitragen",
-              "art": "Mitmachen",
-              "url": "community/dateien/",
-              "anker": "material-beitragen"
-            },
             {
               "titel": "Kurse wiederverwenden und als OER teilen",
               "art": "Nugget",
@@ -665,12 +626,7 @@
     {
       "titel": "Wiki und Glossar",
       "url": "wiki/",
-      "text": "Begriffe nachschlagen und mitschreiben"
-    },
-    {
-      "titel": "Community",
-      "url": "community/",
-      "text": "Diskussion, Material, Wünsche, Links (im Aufbau)"
+      "text": "Begriffe nachschlagen, kuratierte Links"
     },
     {
       "titel": "Konzept",

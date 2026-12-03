@@ -1,15 +1,9 @@
-# KI in der Lehre – Austauschforum
+# KI in der Lehre
 
 Willkommen! Diese Plattform richtet sich an Lehrende, Mitarbeitende und Interessierte, die
 Künstliche Intelligenz (KI) sinnvoll, reflektiert und rechtssicher in der Hochschullehre einsetzen möchten.
 
 <div class="grid cards" markdown>
-
--   :material-forum-outline: **Diskutieren**
-
-    Fragen stellen, Erfahrungen teilen, Lösungen finden.
-
-    [:octicons-arrow-right-24: Zur Diskussion](community/diskussion.md)
 
 -   :material-book-open-variant: **Wiki**
 
@@ -47,14 +41,9 @@ Künstliche Intelligenz (KI) sinnvoll, reflektiert und rechtssicher in der Hochs
 
     [:octicons-arrow-right-24: Zu den Nuggets](nuggets/index.md)
 
--   :material-lightbulb-on-outline: **Wünsche & Anregungen**
-
-    Was fehlt? Welches Tutorial wünschen Sie sich?
-
-    [:octicons-arrow-right-24: Wunsch einreichen](community/wuensche.md)
-
 </div>
 
 !!! info "Status"
-    Die Plattform befindet sich im Aufbau (Pilotphase auf GitHub Pages). Ein Umzug auf
-    einen Server der Hochschule ist geplant. Hintergrund und Architektur: [Konzept](konzept.md).
+    Die Plattform befindet sich im Aufbau (Pilotphase auf GitLab Pages von gitlab.rlp.net).
+    Hintergrund und Architektur: [Konzept](konzept.md). Fehler gefunden oder etwas fehlt? Schreiben Sie der
+    Redaktion: `REDAKTION@HOCHSCHULE.DE`.

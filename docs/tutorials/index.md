@@ -18,4 +18,4 @@ und endet mit einem **lauffähigen Ergebnis**.
 - Lokale Sprachmodelle (Ollama) für datensensible Aufgaben
 - Quizfragen für OpenOLAT (QTI) mit KI erstellen
 
-→ [Eigenes Thema vorschlagen](../community/wuensche.md) · [Vorlage für neue Tutorials](_vorlage.md)
+→ Eigenes Thema vorschlagen: E-Mail an die Redaktion (`REDAKTION@HOCHSCHULE.DE`) · [Vorlage für neue Tutorials](_vorlage.md)

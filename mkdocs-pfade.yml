@@ -5,7 +5,7 @@
 # Pfade, Ziele und Stationen: pfade/pfade.json (wird beim Bau gegen die erzeugten Seiten geprüft).
 INHERIT: mkdocs.yml
 site_name: KI in der Lehre – Pfade
-site_url: https://lukaslentz.github.io/UCB-AI-Forum/pfade/
+site_url: !ENV [SITE_URL_PFADE, 'http://127.0.0.1:8001/']
 site_dir: site-pfade
 theme:
   custom_dir: pfade/theme

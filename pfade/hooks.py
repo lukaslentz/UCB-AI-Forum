@@ -27,7 +27,7 @@ def _href(pid, zid, i, st):
 def _startseite(d):
     e = html.escape
     t = ['<div class="pf-start">', '<section class="pf-held" aria-labelledby="pf-frage">',
-         '<p class="pf-dachzeile">KI in der Lehre – Austauschforum</p>',
+         '<p class="pf-dachzeile">KI in der Lehre</p>',
          '<h1 id="pf-frage" class="pf-frage">Möchtest du …</h1>', '<div class="pf-tueren">']
     for p in d["pfade"]:
         n = sum(len(z["stationen"]) for z in p["ziele"])
@@ -94,7 +94,7 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
             "Wer lieber direkt zu einem Bereich springt, nutzt „Alle Bereiche“ oben in der Kopfleiste. Auf großen "
             "Bildschirmen steht rechts das Inhaltsverzeichnis der aktuellen Seite. Besuchte Stationen merkt sich nur Ihr eigener "
             "Browser. Impressum, Datenschutz und Barrierefreiheit sind unten auf jeder Seite verlinkt; die "
-            "[klassische Ansicht](https://lukaslentz.github.io/UCB-AI-Forum/) zeigt alle Bereiche als Menü."))
+            "[klassische Ansicht](../../) zeigt alle Bereiche als Menü."))
     return markdown
 
 

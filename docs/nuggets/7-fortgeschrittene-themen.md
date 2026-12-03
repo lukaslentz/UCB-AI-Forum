@@ -88,7 +88,7 @@ KI-Regeln, KI-generierte Tests, Analytics, Barrierefreiheit und OER.
 
 ## Kurse wiederverwenden und als OER teilen
 
-*Kurse kopieren, exportieren und mit offener Lizenz ohne personenbezogene Daten teilen.* · 5 Folien · 2:16 min
+*Kurse kopieren, exportieren und mit offener Lizenz ohne personenbezogene Daten teilen.* · 5 Folien · 2:19 min
 
 <video controls preload="none" width="100%" src="../media/7-fortgeschrittene-themen/05-kurse-wiederverwenden-oer.mp4"><track kind="captions" srclang="de" label="Deutsch" src="../media/7-fortgeschrittene-themen/05-kurse-wiederverwenden-oer.vtt" default></video>
 
@@ -101,7 +101,7 @@ KI-Regeln, KI-generierte Tests, Analytics, Barrierefreiheit und OER.
 
     **Folie 3:** So gehen Sie vor. Erstens: Öffnen Sie im Kurs das Menü Administration. Zweitens: Mit Inhalt exportieren laden Sie eine Archivdatei herunter. Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken. Drittens: Mit Kopieren legen Sie eine Kopie für das nächste Semester an. Viertens: Vergeben Sie einen neuen Titel mit dem passenden Semester und bestätigen Sie mit Kopieren; im Demokurs brechen wir hier ab.
 
-    **Folie 4:** Für das Teilen als offenes Bildungsmaterial gilt eine kurze Checkliste. Geben Sie eine Lizenz an, zum Beispiel Creative Commons Namensnennung in Version 4. Teilen Sie nur Material, an dem Sie die Rechte haben. Entfernen Sie alle personenbezogenen Daten wie Namen, Forenbeiträge und Abgaben. Legen Sie offen, wo KI geholfen hat. Und dann teilen Sie Ihren Kurs im Forum dieser Seite im Bereich Dateien und Material.
+    **Folie 4:** Für das Teilen als offenes Bildungsmaterial gilt eine kurze Checkliste. Geben Sie eine Lizenz an, zum Beispiel Creative Commons Namensnennung in Version 4. Teilen Sie nur Material, an dem Sie die Rechte haben. Entfernen Sie alle personenbezogenen Daten wie Namen, Forenbeiträge und Abgaben. Legen Sie offen, wo KI geholfen hat. Und dann teilen Sie Ihren Kurs, zum Beispiel über ein OER-Portal wie Twillo, oder schicken Sie ihn der Redaktion dieser Seite.
 
-    **Folie 5:** Zum Mitnehmen: Gute Lehre wird besser, wenn man sie teilt, offen lizenziert, ohne personenbezogene Daten und mit einem ehrlichen Hinweis auf den Einsatz von KI. Damit sind Sie am Ende dieser Nugget-Reihe angekommen. Vielen Dank fürs Mitmachen. Erzählen Sie uns im Forum, was bei Ihnen funktioniert hat und was nicht. Wir freuen uns auf den Austausch.
+    **Folie 5:** Zum Mitnehmen: Gute Lehre wird besser, wenn man sie teilt, offen lizenziert, ohne personenbezogene Daten und mit einem ehrlichen Hinweis auf den Einsatz von KI. Damit sind Sie am Ende dieser Nugget-Reihe angekommen. Vielen Dank fürs Mitmachen. Schreiben Sie der Redaktion, was bei Ihnen funktioniert hat und was nicht. Wir freuen uns auf Ihre Rückmeldung.
 

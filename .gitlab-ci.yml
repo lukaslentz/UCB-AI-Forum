@@ -1,0 +1,23 @@
+# Baut die Seite „KI in der Lehre“ (klassisch und Pfad-Variante unter /pfade/) und veröffentlicht sie über GitLab Pages.
+# Läuft bei jedem Push auf den Standardbranch (main). Die Adresse kommt aus CI_PAGES_URL, damit site_url
+# auch mit eindeutiger Pages-Domain stimmt (Projekt → Deploy → Pages).
+# Die Nuggets baut die Pipeline nicht: sie werden lokal erzeugt und unter docs/nuggets/ mit committet.
+
+pages:
+  image: python:3.12-slim
+  stage: deploy
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  variables:
+    PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  cache:
+    key: pip
+    paths: [.cache/pip]
+  script:
+    - pip install -r requirements.txt
+    - SITE_URL="${CI_PAGES_URL%/}/" mkdocs build --strict -d public
+    - SITE_URL_PFADE="${CI_PAGES_URL%/}/pfade/" mkdocs build --strict -f mkdocs-pfade.yml -d public/pfade
+    # Keine externen Schriften (Datenschutz)
+    - if grep -rlE 'fonts.googleapis|fonts.gstatic' public; then echo "Externe Schriften gefunden"; exit 1; fi
+  artifacts:
+    paths: [public]

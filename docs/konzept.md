@@ -1,7 +1,7 @@
 # Konzept
 
-Dieses Dokument beschreibt, wie das Forum aufgebaut ist, welche Technik dahintersteckt,
-wo die Grenzen der Pilotlösung liegen und wie ein späterer Umzug auf einen Hochschulserver aussehen kann.
+Dieses Dokument beschreibt, wie die Plattform aufgebaut ist, welche Technik dahintersteckt,
+wo die Grenzen der Pilotlösung liegen und wie sie weiter ausgebaut werden kann.
 
 ## 1. Ziele und Zielgruppen
 
@@ -17,71 +17,66 @@ wo die Grenzen der Pilotlösung liegen und wie ein späterer Umzug auf einen Hoc
 
 ## 2. Bausteine
 
-| Baustein | Zweck | Umsetzung in der Pilotphase (GitHub) | Umsetzung später (Hochschulserver) |
+| Baustein | Zweck | Umsetzung in der Pilotphase (gitlab.rlp.net) | Umsetzung später |
 |---|---|---|---|
-| **Startseite & Inhalte** | Orientierung | MkDocs Material, gebaut per GitHub Actions, ausgeliefert über GitHub Pages | identischer statischer Build auf beliebigem Webserver |
-| **Diskussion** | Fragen, Austausch | GitHub Discussions, optional per *giscus* unter Seiten eingebettet | Discourse, Forum im LMS (OpenOLAT) oder Matrix/Mattermost |
-| **Dateien** | Material tauschen | Ordner `material/` im Repository, große Dateien als Release-Anhänge oder Link auf Hochschul-Cloud | Hochschul-Cloud (z. B. Nextcloud), OpenOLAT-Ordner, Repositorium |
-| **Wünsche & Anregungen** | Ideen sammeln, priorisieren | GitHub Issues mit Formular-Vorlage, Abstimmung per 👍 | Ticketsystem / Forum-Kategorie |
-| **Links** | Kuratierte Linkliste | Markdown-Seite | unverändert |
-| **Mitgliederliste** | Wer ist ansprechbar? | YAML-Datei, Einträge nur auf eigenen Wunsch (Pull Request oder Formular) | Nutzerprofile des Forums / SSO |
+| **Startseite & Inhalte** | Orientierung | MkDocs Material, gebaut per GitLab CI, ausgeliefert über GitLab Pages | identischer statischer Build auf beliebigem Webserver |
+| **Austausch** | Fragen, Erfahrungen | vorerst kein eigener Bereich; Kontakt per E-Mail an die Redaktion | Discourse, Forum im LMS (OpenOLAT) oder Matrix/Mattermost |
+| **Material** | Beispiele und Vorlagen | Ordner `material/` im Repository, von der Redaktion gepflegt | Hochschul-Cloud (z. B. Nextcloud), OpenOLAT-Ordner, Repositorium |
+| **Links** | Kuratierte Linkliste | Markdown-Seite im Wiki | unverändert |
 | **Wiki** | Begriffe, Grundlagen | Markdown-Seiten in diesem Projekt (versioniert, reviewbar) | unverändert |
 | **Tutorials** | Kurze, einprägsame Anleitungen | Markdown mit einheitlicher Vorlage, optional kurze Videos | unverändert, Videos auf Hochschul-Videoplattform |
 | **Leitfaden & OpenOLAT** | Kuratierte Orientierung | Markdown | unverändert |
 
 ## 3. Kritische Einordnung der Pilotlösung
 
-!!! warning "GitHub Pages ist kein Forum"
-    GitHub Pages liefert **nur statische Seiten** aus. Es gibt keine Anmeldung, keine Datenbank
-    und keine Uploads. Alles Interaktive (Diskussion, Wünsche, Dateien) läuft daher über
-    GitHub-Funktionen *neben* der Seite. Das hat Konsequenzen:
+!!! warning "Eine statische Seite, kein Forum"
+    GitLab Pages liefert **nur statische Seiten** aus. Es gibt keine Anmeldung, keine Datenbank
+    und keine Uploads. Einen Austauschbereich hat die Seite deshalb in der Pilotphase nicht. Das hat Konsequenzen:
 
-- **Hürde GitHub-Konto:** Wer mitdiskutieren will, braucht ein GitHub-Konto. Für technikferne
-  Kolleg:innen ist das eine echte Einstiegshürde – genau die Zielgruppe, die man erreichen möchte.
-- **Datenschutz:** GitHub ist ein US-Dienst (Microsoft). Für eine *freiwillige* Fachcommunity
-  mit öffentlichen Beiträgen ist das vertretbar, für personenbezogene Daten von Studierenden,
-  Prüfungsunterlagen oder interne Dokumente **nicht**. Das sollte mit dem/der Datenschutzbeauftragten
-  der Hochschule abgestimmt werden, bevor aktiv geworben wird. Bereits das Aufrufen der Seite auf
-  GitHub Pages überträgt IP-Adressen an GitHub; [Impressum](impressum.md) und
-  [Datenschutzerklärung](datenschutz.md) sind vor Veröffentlichung erforderlich.
-- **Öffentlichkeit:** Ein öffentliches Repository ist weltweit lesbar. Private Repositories
-  schalten GitHub Pages im Free-Tarif nicht frei bzw. verhindern Mitarbeit Externer.
+- **Kein Austausch auf der Seite:** Rückmeldungen, Wünsche und Material laufen vorerst per E-Mail über die
+  Redaktion. Das ist niedrigschwellig, aber nicht öffentlich und skaliert nicht.
+- **Mitschreiben nur mit Konto:** Direkt im Projekt ändern (Merge Request) kann nur, wer sich über
+  login.rlp.net anmelden kann, also Angehörige der rheinland-pfälzischen Hochschulen. Alle anderen schicken
+  Vorschläge an die Redaktion.
+- **Datenschutz:** gitlab.rlp.net betreibt das Zentrum für Datenverarbeitung (ZDV) der Johannes
+  Gutenberg-Universität Mainz für die Rechenzentrumsallianz Rheinland-Pfalz. Betrieben wird der Dienst also von einer
+  Hochschule in Rheinland-Pfalz; Serverstandort und Vertragsgrundlage sind mit dem ZDV zu klären. Beim Aufruf der Seite verarbeitet der Betreiber trotzdem IP-Adressen;
+  [Impressum](impressum.md) und [Datenschutzerklärung](datenschutz.md) sind vor Veröffentlichung erforderlich.
+- **Öffentlichkeit:** Projekt und Seite sind öffentlich und weltweit lesbar. Keine internen Dokumente,
+  Prüfungsunterlagen oder personenbezogenen Daten von Studierenden ins Repository.
 - **Dateitausch:** Git ist für Quelltext und Text gemacht, nicht für viele große Binärdateien
-  (Videos, große PDFs). Dateien > 50 MB sind problematisch, > 100 MB werden abgelehnt.
+  (Videos, große PDFs). Große Dateien gehören in die Hochschul-Cloud oder auf die Videoplattform.
 
-**Empfehlung:** Die Pilotphase auf GitHub nutzen, um **Inhalte** (Wiki, Leitfaden, Tutorials)
-aufzubauen und Struktur zu testen. Für den **echten Austausch** mit breiter Beteiligung
-mittelfristig auf eine Lösung mit Hochschul-Login (Shibboleth/SSO) wechseln.
+**Empfehlung:** Die Pilotphase nutzen, um **Inhalte** (Wiki, Leitfaden, Tutorials, Nuggets) aufzubauen und
+die Struktur zu testen. Für den **echten Austausch** mit breiter Beteiligung mittelfristig eine Plattform mit
+Hochschul-Login (Shibboleth/SSO) wählen.
 
 ## 4. Architektur
 
 ```text
- Autor:innen ──(Markdown, Pull Request)──► GitHub-Repository
-                                              │
-                                    GitHub Actions (mkdocs build)
-                                              │
-                                              ▼
-                                   statische HTML-Seite (GitHub Pages)
-                                              │
-      ┌───────────────────────┬───────────────┼────────────────────┐
-      ▼                       ▼               ▼                    ▼
- GitHub Discussions     GitHub Issues    material/ + Releases   data/mitglieder.yml
- (Diskussion)           (Wünsche)        (Dateien)              (Mitgliederliste)
+ Autor:innen ──(Markdown, Merge Request)──► Projekt auf gitlab.rlp.net
+                                                  │
+                                       GitLab CI (mkdocs build)
+                                                  │
+                                                  ▼
+                                    statische HTML-Seite (GitLab Pages)
+
+ Rückmeldungen, Wünsche, Material ──(E-Mail)──► Redaktion
 ```
 
 Alle Inhalte liegen als **Markdown** vor. Das ist die wichtigste Entscheidung für die Umzugsfähigkeit:
 Markdown ist herstellerunabhängig, versionierbar und lässt sich in nahezu jedes andere System übernehmen.
+Die Pilotphase lief zunächst auf GitHub Pages und ist im Dezember 2026 auf gitlab.rlp.net umgezogen.
 
-## 5. Umzug auf den Hochschulserver
+## 5. Weiterer Ausbau
 
-1. **Statischer Teil:** `mkdocs build` erzeugt den Ordner `site/`. Dieser wird 1:1 auf einen
-   Webserver (Apache/nginx) kopiert. Aufwand: gering.
-2. **Diskussion:** Empfohlen wird [Discourse](https://www.discourse.org/) (Open Source, SSO-fähig,
+1. **Statischer Teil:** `mkdocs build` erzeugt den Ordner `site/`. Dieser lässt sich 1:1 auf jeden
+   Webserver (Apache/nginx) kopieren, falls die Seite einmal von GitLab Pages wegzieht. Aufwand: gering.
+2. **Austausch:** Empfohlen wird [Discourse](https://www.discourse.org/) (Open Source, SSO-fähig,
    Kategorien, Moderation) oder – wenn kein Zusatzsystem gewünscht ist – ein offener OpenOLAT-Kurs
-   mit Forum. Bestehende GitHub-Diskussionen können exportiert, aber kaum automatisch migriert werden;
-   realistisch ist ein „Neustart“ mit Übernahme der wichtigsten Threads als Wiki-Einträge.
-3. **Dateien:** Umzug in Hochschul-Cloud oder OpenOLAT-Ordner.
-4. **Mitglieder:** Über Profile im Forum mit SSO; die YAML-Liste entfällt.
+   mit Forum.
+3. **Material:** Umzug großer oder vieler Dateien in Hochschul-Cloud oder OpenOLAT-Ordner.
+4. **Mitwirkende:** Über Profile im Forum mit SSO, sobald es eines gibt.
 
 !!! warning "Risiko: Supportende von Material for MkDocs"
     Material for MkDocs erreicht am 05.05.2027 das Supportende. Alternativen: Umstieg auf den
@@ -90,7 +85,7 @@ Markdown ist herstellerunabhängig, versionierbar und lässt sich in nahezu jede
 
 ## 6. Redaktion und Moderation
 
-- **Redaktionsteam** (2–4 Personen) prüft Pull Requests, pflegt Leitfaden und Glossar.
+- **Redaktionsteam** (2–4 Personen) prüft Merge Requests und Zuschriften, pflegt Leitfaden und Glossar.
 - **Vier-Augen-Prinzip** für Leitfaden und Rechtsthemen.
 - **Aktualität:** Jede Seite trägt ein Datum „Stand“. KI-Werkzeuge ändern sich schnell –
   Tutorials sollten mindestens halbjährlich geprüft werden.
@@ -101,9 +96,9 @@ Markdown ist herstellerunabhängig, versionierbar und lässt sich in nahezu jede
 ## 7. Roadmap
 
 - [x] Grundstruktur, Wiki, Leitfaden, OpenOLAT-Bereich, erstes Tutorial
-- [x] Eigenes Repository anlegen, GitHub Pages aktivieren
-- [ ] GitHub Discussions aktivieren
+- [x] Eigenes Repository anlegen, Seite veröffentlichen (zuerst GitHub Pages)
+- [x] Umzug auf gitlab.rlp.net (GitLab Pages)
 - [ ] Abstimmung mit Datenschutz und Rechenzentrum
 - [ ] 5–10 weitere Tutorials (Prompting, Prüfungen, Feedback mit KI, lokale Modelle …)
 - [ ] Erste Community-Runde (z. B. Online-Sprechstunde, monatlich)
-- [ ] Entscheidung Zielplattform (Discourse vs. OpenOLAT-Forum) und Umzug
+- [ ] Entscheidung über eine Austauschplattform (Discourse vs. OpenOLAT-Forum)

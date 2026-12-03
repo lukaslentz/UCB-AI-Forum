@@ -1,8 +1,8 @@
 {
  "video": "05-kurse-wiederverwenden-oer.mp4",
  "vtt": "05-kurse-wiederverwenden-oer.vtt",
- "dauer": 136.033203,
- "hash": "43d7e69c99d6",
+ "dauer": 139.303203,
+ "hash": "f82636ae4a10",
  "titel": "Kurse wiederverwenden und als OER teilen",
  "beschreibung": "Kurse kopieren, exportieren und mit offener Lizenz ohne personenbezogene Daten teilen.",
  "folien": 5,
@@ -10,8 +10,8 @@
   "Willkommen zum letzten Nugget dieser Reihe. Ein gut gebauter Kurs steckt voller Arbeit, und es wäre schade, ihn nach einem Semester liegen zu lassen. Sie erfahren, wie Sie einen Kurs für das nächste Semester kopieren, wie Sie ihn exportieren und worauf Sie achten, wenn Sie ihn als offenes Bildungsmaterial mit Kolleginnen und Kollegen teilen.",
   "Es gibt zwei Wege. Kopieren nutzen Sie für das nächste Semester. Inhalte und Struktur bleiben erhalten, die Teilnehmenden werden nicht übernommen, und Sie passen nur Termine und Details an. Exportieren erzeugt eine Archivdatei, die andere Lehrende in ihr eigenes OpenOLAT importieren können. Tests sind in OpenOLAT ohnehin eigene Lernressourcen, und Fragen pflegen Sie im Fragenpool. Dann können Sie sie in mehreren Kursen verwenden und gezielt teilen.",
   "So gehen Sie vor. Erstens: Öffnen Sie im Kurs das Menü Administration. Zweitens: Mit Inhalt exportieren laden Sie eine Archivdatei herunter. Prüfen Sie vorher, ob irgendwo personenbezogene Daten stecken. Drittens: Mit Kopieren legen Sie eine Kopie für das nächste Semester an. Viertens: Vergeben Sie einen neuen Titel mit dem passenden Semester und bestätigen Sie mit Kopieren; im Demokurs brechen wir hier ab.",
-  "Für das Teilen als offenes Bildungsmaterial gilt eine kurze Checkliste. Geben Sie eine Lizenz an, zum Beispiel Creative Commons Namensnennung in Version 4. Teilen Sie nur Material, an dem Sie die Rechte haben. Entfernen Sie alle personenbezogenen Daten wie Namen, Forenbeiträge und Abgaben. Legen Sie offen, wo KI geholfen hat. Und dann teilen Sie Ihren Kurs im Forum dieser Seite im Bereich Dateien und Material.",
-  "Zum Mitnehmen: Gute Lehre wird besser, wenn man sie teilt, offen lizenziert, ohne personenbezogene Daten und mit einem ehrlichen Hinweis auf den Einsatz von KI. Damit sind Sie am Ende dieser Nugget-Reihe angekommen. Vielen Dank fürs Mitmachen. Erzählen Sie uns im Forum, was bei Ihnen funktioniert hat und was nicht. Wir freuen uns auf den Austausch."
+  "Für das Teilen als offenes Bildungsmaterial gilt eine kurze Checkliste. Geben Sie eine Lizenz an, zum Beispiel Creative Commons Namensnennung in Version 4. Teilen Sie nur Material, an dem Sie die Rechte haben. Entfernen Sie alle personenbezogenen Daten wie Namen, Forenbeiträge und Abgaben. Legen Sie offen, wo KI geholfen hat. Und dann teilen Sie Ihren Kurs, zum Beispiel über ein OER-Portal wie Twillo, oder schicken Sie ihn der Redaktion dieser Seite.",
+  "Zum Mitnehmen: Gute Lehre wird besser, wenn man sie teilt, offen lizenziert, ohne personenbezogene Daten und mit einem ehrlichen Hinweis auf den Einsatz von KI. Damit sind Sie am Ende dieser Nugget-Reihe angekommen. Vielen Dank fürs Mitmachen. Schreiben Sie der Redaktion, was bei Ihnen funktioniert hat und was nicht. Wir freuen uns auf Ihre Rückmeldung."
  ],
  "klick": [
   "7-fortgeschrittene-themen/05-kurs-kopieren"

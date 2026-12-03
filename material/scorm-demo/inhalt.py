@@ -3,7 +3,7 @@
 # Gebaut wird mit:  python build.py
 {
 'titel': 'Demo: Normalspannung im Zugstab',
-'kurz': r'Beispielpaket des KI-Forums: Inhalt mit Grafik und Video, danach ein Test mit '
+'kurz': r'Beispielpaket von „KI in der Lehre“: Inhalt mit Grafik und Video, danach ein Test mit '
         r'ausgelosten Zahlenwerten. Bestanden ab 80 Prozent.',
 'bestehen': 0.8,          # Punkteschwelle im Paket (zusätzlich in OpenOLAT einstellbar)
 
