@@ -4,7 +4,7 @@
 #   Bauen:     .venv/Scripts/python -m mkdocs build --strict -f mkdocs-pfade.yml
 # Pfade, Ziele und Stationen: pfade/pfade.json (wird beim Bau gegen die erzeugten Seiten geprüft).
 INHERIT: mkdocs.yml
-site_name: KI in der Lehre – Pfade
+site_name: KI in der Lehre
 site_url: !ENV [SITE_URL_PFADE, 'http://127.0.0.1:8001/']
 site_dir: site-pfade
 theme:
