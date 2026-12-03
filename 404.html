@@ -18,15 +18,15 @@
 <body>
 <main>
   <h1>Diese Seite ist umgezogen</h1>
-  <p>„KI in der Lehre – Austauschforum“ finden Sie jetzt unter<br>
+  <p>„KI in der Lehre“ finden Sie jetzt unter<br>
     <a id="ziel" href="https://lkln2142908072.pages.gitlab.rlp.net/ki-in-der-lehre/">https://lkln2142908072.pages.gitlab.rlp.net/ki-in-der-lehre/</a></p>
   <p>Bitte aktualisieren Sie Ihre Lesezeichen. Sie werden in wenigen Sekunden weitergeleitet.</p>
 </main>
 <script>
-  // Gleiche Unterseite an der neuen Adresse öffnen (z. B. /UCB-AI-Forum/leitfaden/ → https://lkln2142908072.pages.gitlab.rlp.net/ki-in-der-lehre/ leitfaden/)
+  // Gleiche Unterseite an der neuen Adresse öffnen (alte /pfade/-Adressen: Pfad-Ansicht ist jetzt die Hauptseite)
   (function () {
     var neu = "https://lkln2142908072.pages.gitlab.rlp.net/ki-in-der-lehre/";
-    var rest = location.pathname.replace(/^\/UCB-AI-Forum\/?/i, "");
+    var rest = location.pathname.replace(/^\/UCB-AI-Forum\/?/i, "").replace(/^pfade\/?/i, "").replace(/^community\/links\//i, "wiki/links/");
     var ziel = neu + rest + location.search + location.hash;
     document.getElementById("ziel").href = ziel;
     setTimeout(function () { location.replace(ziel); }, 4000);
